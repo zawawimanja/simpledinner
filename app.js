@@ -2957,6 +2957,168 @@ const RECIPES = [
       "Kalau suka lebih pekat dan berlemak-lemak, tambah 2 sudu besar santan di akhir."
     ],
     "chefTip": "Dhal lagi sedap esok — rasa rempah akan menyerap dan teksturnya makin pekat. Simpan tanpa tempering, kemudian buat tempering baru masa nak makan supaya wanginya masih hidup."
+  },
+  {
+    "id": "sup-kentang-lobak-merah",
+    "name": "Sup Kentang Lobak Merah Air Jernih (Ala Kantin)",
+    "category": "bubur",
+    "categoryLabel": "🥣 Geng Bubur & Sup",
+    "time": "20 minit",
+    "gear": "1 Periuk",
+    "bannerIcon": "🍲",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #fbbf24 0%, #15803d 100%)",
+    "desc": "Kentang dan lobak merah direneh dalam air jernih bergaram bersama bawang putih, saderi dan kacang panjang sampai empuk. Kuah ringan beraroma lada putih, habis hirup sampai titisan terakhir tanpa setitik minyak goreng.",
+    "vibe": "Panas, ringan, kuah jernih manisan sayur semula jadi. Perut kenyang tapi badan rasa kosong berat.",
+    "cravingCall": "Lunch dah berat sangat, malam ni tekak nak benda berkuah panas tapi tak nak tambah lemak lagi.",
+    "pantryTags": ["kentang", "sayur", "bawang"],
+    "ingredients": [
+      "2 biji kentang sederhana (kupas, belah 4 atau dadu besar)",
+      "2 biji lobak merah (hiris serong tebal)",
+      "Segenggam kacang panjang (potong 3cm) — atau 1 cawan sayur biji campur beku",
+      "3 ulas bawang putih (ketuk kasar, jangan hiris)",
+      "1/2 biji bawang Holland (belah 4) atau 1 inci bawang besar",
+      "2 batang saderi (potong 2cm) + sedikit daun sup",
+      "1 1/2 liter air (air kosong + secubit garam pun cukup; stok sayur/jagung kalau ada)",
+      "1/2 sudu kecil serbuk lada putih & garam secukup rasa",
+      "Pilihan: 1 sudu kecil minyak masak untuk menumis, atau kosongkan terus"
+    ],
+    "steps": [
+      "Masukkan air/stok ke periuk bersama bawang putih ketuk dan bawang Holland. Didihkan atas api sederhana.",
+      "Masukkan kentang dan lobak merah dulu (dia lebih lambat empuk). Reneh 10 minit sampai cucuk garfu mudah tembus.",
+      "Masukkan kacang panjang / sayur biji dan saderi. Reneh 5 minit lagi — sayur kena kekal sedikit rangup, jangan lembik.",
+      "Perasakan garam dan lada putih. Kalau nak ada wangi tumis, panaskan 1 sudu kecil minyak di kuali kecil, goreng bawang putih hiris 20 saat sampai wangi lalu curah ke dalam sup.",
+      "Matikan api, tabur daun sup. Hidang panas dalam mangkuk dalam — tanpa nasi, cicah pun tak perlu."
+    ],
+    "chefTip": "Rahsia kuah kantin yang manis semula jadi: reneh kentang & lobak merah perlahan-lahan jangan api kuat. Kanji kentang akan keluar sikit dan pekatkan kuah tanpa tepung atau santan."
+  },
+  {
+    "id": "sup-bendi-tomato-jernih",
+    "name": "Sup Bendi Tomato Kuah Jernih (Bilis Optional)",
+    "category": "bubur",
+    "categoryLabel": "🥣 Geng Bubur & Sup",
+    "time": "12 minit",
+    "gear": "1 Periuk Kecil",
+    "bannerIcon": "🫛",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #34d399 0%, #b91c1c 100%)",
+    "desc": "Bendi dan tomato dibelah direneh dalam air bawang putih sampai kuah jadi masam-manis segar. Sedikit ikan bilis bagi rasa gurih — tapi buang terus pun masih ada lega. Sayur kekal hijau rangup, tak lembik.",
+    "vibe": "Kuah masam segar tomato, bendi licin bergetah natural, hirup sampai habis",
+    "cravingCall": "Nak sup Melayu asli yang ringan, tanpa ayam tanpa daging, siap sebelum air pun sejuk.",
+    "pantryTags": ["sayur", "bawang", "bilis"],
+    "ingredients": [
+      "8-10 bendi (buang hujung, belah dua atau biarkan utuh)",
+      "2 biji tomato (belah 6)",
+      "3 ulas bawang putih (ketuk) & 1 bawang merah hiris",
+      "1/2 cawan ikan bilis (OPTIONAL — buang kalau nak sepenuhnya sayur)",
+      "750 ml air",
+      "Garam, secubit lada sulah & sedikit halia hiris",
+      "Pilihan: 1 sudu kecil minyak untuk menumis bilis, atau reneh terus tanpa minyak"
+    ],
+    "steps": [
+      "Kalau guna bilis: sangai bilis dalam periuk kering 1 minit sampai wangi, angkat ketepikan.",
+      "Tuang air dalam periuk yang sama, masukkan bawang putih ketuk, bawang merah dan halia. Didihkan.",
+      "Masukkan tomato, reneh 4 minit sampai tomato pecah dan kuah bertukar kemerahan masam manis.",
+      "Masukkan bendi, reneh 3-4 minit je — bendi cepat lembik, jangan lebih 5 minit.",
+      "Perasakan garam dan lada. Hidang panas dengan bilis sangai ditabur atas (atau kosongkan untuk versi sayur tulen)."
+    ],
+    "chefTip": "Bendi jadi berlendir kalau reneh lama. Masuk paling akhir, api sederhana, 3-4 minit cukup — masih rangup dan warnanya kekal hijau."
+  },
+  {
+    "id": "brokoli-tauhu-tumis-kicap",
+    "name": "Brokoli Tauhu Tumis Bawang Putih Kicap",
+    "category": "lauk",
+    "categoryLabel": "🥬 Geng Sayur & Lauk Sihat",
+    "time": "8 minit",
+    "gear": "1 Kuali Leper",
+    "bannerIcon": "🥦",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #16a34a 0%, #78350f 100%)",
+    "desc": "Bunga brokoli dan tauhu firm dipotong dadu dimasak dalam kuali dengan sedikit minyak, bawang putih banyak dan kicap cair. Luar tauhu berkerak perang, dalam masih lembut, brokoli kekal rangup hijau.",
+    "vibe": "Kering beraroma bawang putih, masin manis kicap, protein tanpa daging",
+    "cravingCall": "Nak lauk kering macam kedai tapi tanpa ayam, tanpa goreng rendam minyak.",
+    "pantryTags": ["sayur", "bawang"],
+    "ingredients": [
+      "1 kepala brokoli (dipecah kecil, rendam air garam 5 minit & toskan KERING)",
+      "2 keping tauhu firm (potong dadu 2cm, tekan dengan tisu buang air)",
+      "5 ulas bawang putih (hiris nipis — jangan segan)",
+      "2 sudu besar kicap cair + 1 sudu kecil kicap pekat",
+      "1 sudu besar minyak masak sahaja",
+      "Secubit lada hitam & 1 cili hijau hiris (pilihan)",
+      "Sedikit air (3 sudu besar) untuk kukus brokoli"
+    ],
+    "steps": [
+      "Panaskan 1 sudu besar minyak api sederhana. Susun dadu tauhu, jangan kacau 3 minit sampai bawah berkerak perang, lalu balikkan.",
+      "Angkat tauhu ketepikan sekejap. Dalam kuali yang sama masukkan bawang putih hiris, goreng 30 saat sampai wangi (jangan sampai hitam pahit).",
+      "Masukkan brokoli, kacau 1 minit lalu tuang 3 sudu besar air dan tutup kuali 2 minit — wap masak batang, kekal rangup.",
+      "Masukkan tauhu semula, curah kicap cair + pekat dan lada hitam. Kacau pantas 1 minit sampai kuah kering melekat.",
+      "Angkat terus. Kalau ada kicap pekat melekat di dasar kuali tu yang paling sedap — jangan cuci dulu."
+    ],
+    "chefTip": "Dua benda wajib: tauhu kena ditekan kering sebelum masuk kuali (kalau tidak dia hancur bukan berkerak), dan brokoli jangan direneh air lama — wap 2 minit je."
+  },
+  {
+    "id": "sup-sayur-beku-bening",
+    "name": "Sup Sayur Beku Kuah Bening (Tanpa Ayam)",
+    "category": "bubur",
+    "categoryLabel": "🥣 Geng Bubur & Sup",
+    "time": "8 minit",
+    "gear": "1 Periuk Kecil",
+    "bannerIcon": "🧊",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #60a5fa 0%, #15803d 100%)",
+    "desc": "Segenggam sayur biji campur beku (lobak merah, jagung, peas) terus masuk air reneh bawang putih — tanpa kupas, tanpa potong, tanpa buang ke luar. Kuah jernih, sayur manis sebab dibeku waktu paling segar.",
+    "vibe": "Panas ringan, zero kerja dapur, sayur manis semula jadi",
+    "cravingCall": "Balik penat, tak ada daging ayam tapi perut nak benda berkuah dan ada isi untuk dikunyah.",
+    "pantryTags": ["sayur", "bawang"],
+    "ingredients": [
+      "2 cawan sayur campur beku (lobak merah, jagung, peas)",
+      "3 ulas bawang putih (ketuk kasar)",
+      "1/2 bawang besar (belah 4) & 1 inci halia ketuk (pilihan)",
+      "800 ml air + secubit garam",
+      "1 batang saderi (potong 2cm) atau sedikit daun sup",
+      "Secubit lada putih & 1/2 sudu kecil kicap cair untuk gurih",
+      "Pilihan: 1 biji telur dipukul — jadi sup telur jagung dalam 1 minit"
+    ],
+    "steps": [
+      "Didihkan air bersama bawang putih ketuk, bawang besar dan halia atas api sederhana (3 minit untuk naik bau).",
+      "Masukkan sayur beku terus dari freezer — jangan defrost. Reneh 5 minit sampai lobak merah lembut di luar.",
+      "Masukkan saderi, perasakan garam, lada putih dan kicap cair (sedikit je, untuk gurih bukan warna).",
+      "Kalau nak kenyang: kecilkan api, tuang telur pukul perlahan sambil kacau satu arah jadi riben lembut. 1 minit, terus matikan api.",
+      "Tuang dalam mangkuk, tabur daun sup. Hidang kosong tanpa nasi."
+    ],
+    "chefTip": "Sayur beku dah diblanch sebelum dibeku, jadi dia cepat sangat lembut. Lebih 6 minit reneh dan jagung jadi tawar serta lobak merah hancur — 5 minit je cukup."
+  },
+  {
+    "id": "kacang-panjang-lobak-tumis-putih",
+    "name": "Kacang Panjang Lobak Merah Tumis Bawang Putih (Ala Kantin Cina)",
+    "category": "lauk",
+    "categoryLabel": "🥬 Geng Sayur & Lauk Sihat",
+    "time": "7 minit",
+    "gear": "1 Kuali Leper",
+    "bannerIcon": "🥬",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #4ade80 0%, #ea580c 100%)",
+    "desc": "Kacang panjang dan lobak merah serong dimasak api besar sekejap dengan bawang putih dan sedikit minyak — sama persis lauk sayur yang ada atas pinggan kantin. Rangup, berkilat, masin manis nipis.",
+    "vibe": "Rangup krup-krup, wangi bawang putih, minyak setitik je",
+    "cravingCall": "Nak sayur goreng kantin yang rangup tu tapi versi tak serap minyak dan tanpa daging.",
+    "pantryTags": ["sayur", "bawang"],
+    "ingredients": [
+      "2 genggam kacang panjang (potong 4cm)",
+      "1 biji lobak merah (hiris serong nipis)",
+      "4 ulas bawang putih (hiris nipis)",
+      "1/2 bawang besar (hiris hulan) & 1 cili merah/hijau serong",
+      "1 sudu besar minyak masak",
+      "1 sudu kecil kicap cair + secubit garam & lada sulah",
+      "Pilihan: 1 sudu kecil sos tiram untuk lebih berkilat"
+    ],
+    "steps": [
+      "Panaskan kuali atas api BESAR 1 minit sampai benar-benar panas, baru tuang minyak.",
+      "Masukkan bawang putih dan bawang besar, kacau 20 saat sampai wangi (jangan tunggu perang gelap — pahit).",
+      "Masukkan lobak merah dulu, tumis 1 minit, kemudian kacang panjang. Kacau pantas 2 minit — sayur kena berbunyi.",
+      "Curah kicap cair (dan sos tiram kalau guna) ke tepi kuali bukan atas sayur, kacau 30 saat sampai kering berkilat.",
+      "Masukkan cili serong, matikan api dan angkat terus. Kekal rangup hijau, jangan biarkan dalam kuali panas."
+    ],
+    "chefTip": "Rahsia kedai: kuali kena panas betul sebelum sayur masuk, dan semua bahan kena KERING basuhan. Sayur basah = suhu jatuh = sayur reneh dan lembik, bukan tumis."
   }
 ];
 const HEALTH_METRICS = {
@@ -2984,6 +3146,11 @@ const HEALTH_METRICS = {
   "lempeng-pisang-kampung": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Buah pisang asli kaya serat prebiotik, dimasak tanpa minyak goreng. Lembut dan berkhasiat." },
   "chawanmushi-telur": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "100% tanpa minyak! Telur kukus protein tulen, licin & paling mesra perut malam." },
   "sup-telur-enoki-panas": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Sup bening jernih: cendawan enoki segar & telur. Zero minyak, mudah dihadam sebelum tidur." },
+  "sup-kentang-lobak-merah": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Reneh air jernih, tanpa santan & tanpa goreng. Kentang-lobak-kacang panjang: serat, kalium dan vitamin A padu, kalori paling rendah geng sup." },
+  "sup-bendi-tomato-jernih": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Zero minyak kalau buang bilis. Tomato beri likopen & bendi tinggi serat + folat; kuah jernih paling ringan untuk perut sebelum tidur." },
+  "sup-sayur-beku-bening": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Sayur dibeku waktu paling segar, jadi vitamin kekal. Tiada minyak, tiada daging; telur pilihan menaikkan protein tanpa kalori kosong." },
+  "brokoli-tauhu-tumis-kicap": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein tauhu lengkap + serat brokoli, hanya 1 sudu besar minyak dan tak digoreng rendam. Rendah karbo, kenyang lama." },
+  "kacang-panjang-lobak-tumis-putih": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Tumis api besar 7 minit — sayur kekal rangup, vitamin C kurang hilang. 1 sudu minyak je, jauh lebih ringan dari lauk kantin berminyak." },
   "telur-separuh-masak-kopitiam": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "100% protein tulen tanpa minyak! Paling mesra perut, senang hadam dan tidur nyenyak." },
   "keledek-madu-microwave": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Ubi asli tinggi serat & antioksidan. Manis semula jadi madu tanpa sebarang gula proses." },
   "bubur-oat-savoury": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Oat bijirin penuh tinggi serat + telur goyang. Kenyang lena tanpa bebankan pencernaan." },
