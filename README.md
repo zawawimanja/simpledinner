@@ -8,7 +8,7 @@ Direka untuk menyelesaikan dilema *"pening nak makan apa lewat malam"*: tick bah
 
 ## 🌟 Ciri-Ciri Utama
 
-1. **🧺 "Check Dapur" (Pantry Filter)** — 29 chip bahan (telur, roti, kentang, bawang, ayam, sardin, bilis, pasta, dll). Menu ditapis **OR**: cukup satu bahan yang kau ada.
+1. **🧺 "Check Dapur" (Pantry Filter)** — 31 chip bahan (telur, roti, kentang, bawang, ayam, sardin, bilis, pasta, nestum, tempe, dll). Menu ditapis **OR**: cukup satu bahan yang kau ada.
 2. **🌱 Tapis Tahap Kesihatan** — 🟢 Bagus & Sihat / 🟡 Sederhana / 🔴 Kurang Sihat. Setiap menu ada nota gizi ringkas (sebab label dan cadangan penambahbaikan).
 3. **🗂️ 13 Tab Kategori** — semua menu boleh dicapai ikut geng makanan, bukan sekadar "semua".
 4. **📋 Resipi Pantas** — fokus 100% pada terus masak: **Kenapa Tekak Kau Nak Benda Ni**, **Perkakas Minima** (Air Fryer / 1 Periuk / Microwave), **Bahan Minimum** dan **langkah ekspres**.
@@ -38,7 +38,7 @@ Direka untuk menyelesaikan dilema *"pening nak makan apa lewat malam"*: tick bah
 ## 🛠️ Teknologi
 
 - **HTML5 & Vanilla CSS3** — midnight dark mode, glassmorphism, responsif sepenuhnya untuk telefon.
-- **Vanilla JavaScript** — data `RECIPES` (104 menu) dan `HEALTH_METRICS` serta logik render/tapis dalam `app.js`. Tiada framework, tiada CDN.
+- **Vanilla JavaScript** — data `RECIPES` (113 menu) dan `HEALTH_METRICS` serta logik render/tapis dalam `app.js`. Tiada framework, tiada CDN.
 - **Web Audio API** — sintesis bunyi "tick" ringkas semasa interaksi.
 
 ---

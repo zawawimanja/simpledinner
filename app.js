@@ -2966,7 +2966,7 @@ const RECIPES = [
     "time": "20 minit",
     "gear": "1 Periuk",
     "bannerIcon": "🍲",
-    "image": "",
+    "image": "images/sup_kentang_lobak.jpg",
     "bannerGradient": "linear-gradient(135deg, #fbbf24 0%, #15803d 100%)",
     "desc": "Kentang dan lobak merah direneh dalam air jernih bergaram bersama bawang putih, saderi dan kacang panjang sampai empuk. Kuah ringan beraroma lada putih, habis hirup sampai titisan terakhir tanpa setitik minyak goreng.",
     "vibe": "Panas, ringan, kuah jernih manisan sayur semula jadi. Perut kenyang tapi badan rasa kosong berat.",
@@ -3000,7 +3000,7 @@ const RECIPES = [
     "time": "12 minit",
     "gear": "1 Periuk Kecil",
     "bannerIcon": "🫛",
-    "image": "",
+    "image": "images/sup_bendi_tomato.jpg",
     "bannerGradient": "linear-gradient(135deg, #34d399 0%, #b91c1c 100%)",
     "desc": "Bendi dan tomato dibelah direneh dalam air bawang putih sampai kuah jadi masam-manis segar. Sedikit ikan bilis bagi rasa gurih — tapi buang terus pun masih ada lega. Sayur kekal hijau rangup, tak lembik.",
     "vibe": "Kuah masam segar tomato, bendi licin bergetah natural, hirup sampai habis",
@@ -3032,7 +3032,7 @@ const RECIPES = [
     "time": "8 minit",
     "gear": "1 Kuali Leper",
     "bannerIcon": "🥦",
-    "image": "",
+    "image": "images/brokoli_tauhu_kicap.jpg",
     "bannerGradient": "linear-gradient(135deg, #16a34a 0%, #78350f 100%)",
     "desc": "Bunga brokoli dan tauhu firm dipotong dadu dimasak dalam kuali dengan sedikit minyak, bawang putih banyak dan kicap cair. Luar tauhu berkerak perang, dalam masih lembut, brokoli kekal rangup hijau.",
     "vibe": "Kering beraroma bawang putih, masin manis kicap, protein tanpa daging",
@@ -3064,7 +3064,7 @@ const RECIPES = [
     "time": "8 minit",
     "gear": "1 Periuk Kecil",
     "bannerIcon": "🧊",
-    "image": "",
+    "image": "images/sup_sayur_campur.jpg",
     "bannerGradient": "linear-gradient(135deg, #60a5fa 0%, #15803d 100%)",
     "desc": "Segenggam sayur biji campur beku (lobak merah, jagung, peas) terus masuk air reneh bawang putih — tanpa kupas, tanpa potong, tanpa buang ke luar. Kuah jernih, sayur manis sebab dibeku waktu paling segar.",
     "vibe": "Panas ringan, zero kerja dapur, sayur manis semula jadi",
@@ -3096,7 +3096,7 @@ const RECIPES = [
     "time": "7 minit",
     "gear": "1 Kuali Leper",
     "bannerIcon": "🥬",
-    "image": "",
+    "image": "images/kacang_panjang_lobak.jpg",
     "bannerGradient": "linear-gradient(135deg, #4ade80 0%, #ea580c 100%)",
     "desc": "Kacang panjang dan lobak merah serong dimasak api besar sekejap dengan bawang putih dan sedikit minyak — sama persis lauk sayur yang ada atas pinggan kantin. Rangup, berkilat, masin manis nipis.",
     "vibe": "Rangup krup-krup, wangi bawang putih, minyak setitik je",
@@ -3119,9 +3119,299 @@ const RECIPES = [
       "Masukkan cili serong, matikan api dan angkat terus. Kekal rangup hijau, jangan biarkan dalam kuali panas."
     ],
     "chefTip": "Rahsia kedai: kuali kena panas betul sebelum sayur masuk, dan semua bahan kena KERING basuhan. Sayur basah = suhu jatuh = sayur reneh dan lembik, bukan tumis."
+  },
+  {
+    "id": "telur-rebus-simpan-ais",
+    "name": "Telur Rebus Hock Chew Simpan Ais (Protein Siap Grab)",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "12 minit (untuk 6 biji)",
+    "gear": "1 Periuk + Peti Ais",
+    "bannerIcon": "🥚",
+    "image": "images/telur_rebus_ais.jpg",
+    "bannerGradient": "linear-gradient(135deg, #fde68a 0%, #a3a3a3 100%)",
+    "desc": "Enam biji telur direneh 9 minit, kejutan air ais, kupas sekali dan masuk bekas dalam peti ais. Jadilah simpanan protein sejuk yang tinggal ko grab masa lapar tengah malam — tanpa masak, tanpa minyak, tanpa godaan maggi.",
+    "vibe": "Kuning lembap keemasan, putih gebu, sejuk dari peti ais, tabur kicap/lada hitam je",
+    "cravingCall": "Perut keroncongan pukul 11 tapi ko tak nak masak dan tak nak buka pek goreng-goreng.",
+    "pantryTags": ["telur"],
+    "ingredients": [
+      "6 biji telur gred A/B (suhu bilik lebih baik — kurang retak)",
+      "Air secukupnya untuk tenggelam semua telur",
+      "1 mangkuk air ais (kejutan selepas rebus)",
+      "Kicap cair / kicap masin untuk cicah",
+      "Lada sulah putih & sedikit garam",
+      "Pilihan: serbuk cili atau sambal tumis nipis untuk kuah"
+    ],
+    "steps": [
+      "Susun telur dalam periuk, tuang air sejuk sampai tenggelam 2cm atasnya. Jangan keluar dari peti ais terus — biar suhu bilik dulu 10 minit supaya tak retak.",
+      "Didihkan atas api sederhana, sebaik mula mendidih kecilkan api dan Reneh TEPAT 9 minit (masa mula kira bila air dah berbuih).",
+      "Sementara tunggu, sediakan mangkuk air ais. Angkat telur 9 minit dan masuk terus dalam ais — 5 minit. Ini yang stop kuning jadi hijau kelabu.",
+      "Ketek kulit bawah air mengalir (retakkan semua permukaan, baru kupas licin).",
+      "Susun dalam bekas bertutup, simpan peti ais bahagian atas. Tahan 4-5 hari. Grab 2 biji masa lapar, tabur lada sulah dan cicah kicap."
+    ],
+    "chefTip": "9 minit dari air mendidih = kuning lembap tak berkapur. 12 minit baru jadi telur rebus penuh. Kalau ko memang benci kuning cair, 11 minit cukup — tapi jangan lebih 13, kalau tidak belerang naik dan kuning jadi hijau serta bau."
+  },
+  {
+    "id": "shakshuka-telur-tomato",
+    "name": "Shakshuka Telur Tomato (1 Kuali, Tanpa Roti)",
+    "category": "lauk",
+    "categoryLabel": "🥬 Geng Sayur & Lauk Sihat",
+    "time": "15 minit",
+    "gear": "1 Kuali Leper Bertutup",
+    "bannerIcon": "🍳",
+    "image": "images/shakshuka_tomato.jpg",
+    "bannerGradient": "linear-gradient(135deg, #dc2626 0%, #b45309 100%)",
+    "desc": "Tomato masak ditumis bersama bawang, bawang putih dan serbuk paprika sampai jadi kuah pekat masam manis, kemudian dua biji telur dipecah terus ke dalam lubang kuah dan masak bertutup. Dimakan terus dari kuali dengan sudu — tanpa roti, tanpa nasi.",
+    "vibe": "Kuah tomato padu, telur separuh masak meleleh, suapan terakhir kuah + kuning campur",
+    "cravingCall": "Nak lauk telur yang ada rasa kuat dan berkuah, tapi bukan goreng dan bukan kari.",
+    "pantryTags": ["telur", "sayur", "bawang"],
+    "ingredients": [
+      "4 biji tomato masak (belah 4) atau 1 tin tomato chopped",
+      "2 biji telur",
+      "1/2 bawang besar (hiris nipis) & 3 ulas bawang putih (cincang)",
+      "1/2 lada merah/bell pepper (hiris jari) — pilihan, untuk manis",
+      "1 sudu kecil serbuk paprika + 1/4 sudu kecil jintan manis",
+      "1 sudu besar minyak masak sahaja",
+      "Garam, lada hitam, sedikit cili serpih",
+      "Pilihan: segenggam bayam/kangkung masuk akhir, atau cendawan hiris"
+    ],
+    "steps": [
+      "Panaskan 1 sudu besar minyak, tumis bawang 3 minit sampai layu manis, kemudian bawang putih + paprika + jintan 30 saat sahaja (jangan hangus — pahit).",
+      "Masukkan tomato (dan lada merah), remas-remas dengan sudu 6-8 minit sampai tomato pecah dan kuah mula pekat berminyak di tepi.",
+      "Perasakan garam, lada hitam dan cili serpih. Kalau kuah terlalu pekat, tambah 2 sudu besar air.",
+      "Buat 2 lubang dengan belakang sudu, pecahkan telur dalam setiap lubang. Jangan kacau. Tutup kuali, api KECIL 4-5 minit sampai putih telur set tapi kuning masih goyang.",
+      "Angkat terus, tabur daun sup/pudina kalau ada. Makan dengan sudu dari kuali — tanpa roti, tanpa nasi."
+    ],
+    "chefTip": "Tomato kena masak betul (lembap bila ditekan) baru kuah manis semula jadi tanpa gula. Kalau tomato kau pucat, masuk 1 sudu kecil tomato paste masa tumis bawang — dia bagi warna dan kedalaman."
+  },
+  {
+    "id": "telur-kukus-sayur",
+    "name": "Telur Kukus Sayur (Chawanmushi Ada Isi Hijau)",
+    "category": "bubur",
+    "categoryLabel": "🥣 Geng Bubur & Sup",
+    "time": "12 minit",
+    "gear": "Pengukus / Microwave + Mangkuk",
+    "bannerIcon": "🍮",
+    "image": "images/telur_kukus_sayur.jpg",
+    "bannerGradient": "linear-gradient(135deg, #fef3c7 0%, #16a34a 100%)",
+    "desc": "Telur dikocok bersama air stok dan dikukus perlahan sampai jadi kastard lembut, tapi diisi bendi, lobak merah dan cendawan di dalamnya — so setiap sudu ada sayur. Tiada minyak, tiada goreng, paling mesra perut sebelum tidur.",
+    "vibe": "Licin bergetar macam puding masin, isi sayur rangup dalam kelembapan telur",
+    "cravingCall": "Nak makan malam yang lembut dan hangat tapi ada serat sayur, bukan telur goreng berminyak.",
+    "pantryTags": ["telur", "sayur", "bawang", "cendawan"],
+    "ingredients": [
+      "2 biji telur",
+      "3/4 cawan air stok suam (atau air + secubit kiub pati ayam/bilis)",
+      "2 bendi (belah dua memanjang) & 1/2 lobak merah hiris nipis serong",
+      "2-3 keping cendawan (hiris) atau sekangkung jagung manis",
+      "1 sudu kecil kicap cair + secubit garam",
+      "Pilihan: isi ayam rebus suir / bilis sangai untuk lagi kenyang"
+    ],
+    "steps": [
+      "Kocok telur bersama kicap cair dan garam, JANGAN sampai berbuih banyak. Tuang air stok suam, kacau perlahan.",
+      "Tapis bancuhan ke dalam mangkuk tahan panas (penapis teh pun cukup) — ini rahsia tekstur licin tanpa rongga.",
+      "Susun bendi, lobak merah dan cendawan di dalam mangkuk; dia akan terapung cantik bila siap.",
+      "Kukus api LEMBUH 10-12 minit, atau microwave kuasa 40% selama 3-4 minit (kacau 30 saat setiap minit kalau ragu-ragu). Permukaan set, tengah masih bergoyang sedikit.",
+      "Angkat, tabur daun sup dan titisan minyak bijan. Hidang panas-panas dengan sudu, tanpa nasi."
+    ],
+    "chefTip": "Musuh utama telur kukus ialah api kuat — bila mendidih bergelora dia jadi berliang dan kasar macam span. Api lembuh atau microwave kuasa rendah je. Nisbah 1 telur : 1/2 cawan air ialah paling selamat."
+  },
+  {
+    "id": "timun-jepun-ketuk-bijan",
+    "name": "Timun Jepun Ketuk Minyak Bijan (Pai Huang Gua)",
+    "category": "salad",
+    "categoryLabel": "🥗 Geng Salad Fresh",
+    "time": "3 minit",
+    "gear": "Pisau / Rolling Pin & Mangkuk",
+    "bannerIcon": "🥒",
+    "image": "images/timun_jepun_ketuk.jpg",
+    "bannerGradient": "linear-gradient(135deg, #15803d 0%, #047857 100%)",
+    "desc": "Timun Jepun sejuk diketuk kasar dengan belakang pisau hingga merekah, dipatahkan dan digaulkan dengan minyak bijan wangi, secubit garam, bawang putih cincang dan biji bijan. Tekstur krup-krup sejuk berair, zero rasa kelat.",
+    "vibe": "Sejuk meletup dalam mulut, wangi minyak bijan, pedas manja cili serpih",
+    "cravingCall": "Nak mengunyah kudapan sejuk tengah malam yang rangup berair tapi zero kalori rasa bersalah.",
+    "pantryTags": [
+      "salad",
+      "bawang"
+    ],
+    "ingredients": [
+      "1-2 batang timun Jepun (simpan dalam peti sejuk dulu)",
+      "1-2 ulas bawang putih (cincang halus)",
+      "1 sudu kecil minyak bijan tulen",
+      "1 sudu kecil kicap cair (atau secubit garam)",
+      "1/2 sudu kecil biji bijan sangai / cili flakes (pilihan)"
+    ],
+    "steps": [
+      "Letak timun Jepun sejuk atas papan pemotong, ketuk permukaan dengan belakang pisau lebar atau lesung batu perlahan-lahan sampai merekah berderai (jangan hancur lumat).",
+      "Patah-patahkan atau potong kasar serong — permukaan merekah yang tak rata ni rahsia sos minyak bijan meresap masuk sampai ke dalam.",
+      "Masukkan timun ke dalam mangkuk, masukkan bawang putih cincang, kicap cair, dan minyak bijan.",
+      "Gaul rata 10 saat, tabur bijan sangai atau cili flakes. Terus makan sejuk-sejuk — rangupnya tak boleh bincang!"
+    ],
+    "chefTip": "Jangan potong timun guna pisau potong lurus rata. Ketuk bagi merekah (smashed) — permukaan kasar yang merekah tu perangkap minyak bijan & kicap supaya setiap gigitan rasa bersalut sedap."
+  },
+  {
+    "id": "ice-plant-kristal-sejuk",
+    "name": "Crystal Ice Plant Sejuk Titisan Lemon (Pokok Ais)",
+    "category": "salad",
+    "categoryLabel": "🥗 Geng Salad Fresh",
+    "time": "2 minit",
+    "gear": "Mangkuk & Piring Saji",
+    "bannerIcon": "❄️",
+    "image": "images/ice_plant_kristal.jpg",
+    "bannerGradient": "linear-gradient(135deg, #065f46 0%, #0284c7 100%)",
+    "desc": "Sayur kristal pokok ais yang tular — permukaan daun dipenuhi butiran cecair jernih semula jadi. Dimakan mentah sejuk bersama perahan segar jus lemon dan minyak zaitun/bijan. Rasa masin mineral ringan, berdesir cair dalam mulut tanpa rasa kelat langsung.",
+    "vibe": "Rasa berdesir 'pop' dalam mulut, sejuk berair macam ais, masin segar semula jadi",
+    "cravingCall": "Nak rasa tekstur ajaib meletup macam kaviar sayur yang segar sejuk.",
+    "pantryTags": [
+      "sayur",
+      "salad"
+    ],
+    "ingredients": [
+      "1 pek kecil Crystal Ice Plant segar (cuci lembut & toskan)",
+      "1 hiris limau nipis atau lemon segar",
+      "1 sudu kecil minyak zaitun dara atau minyak bijan",
+      "Pilihan: sos salad bijan sangai (roasted sesame) untuk cicah"
+    ],
+    "steps": [
+      "Basuh Crystal Ice Plant di bawah air mengalir secara lembut supaya butiran kristal ais semula jadinya tidak pecah.",
+      "Rendam sekejap dalam mangkuk air berais 2 minit untuk maksimumkan kerangupan, kemudian toskan di atas tisu dapur.",
+      "Susun di atas piring sejuk, perahkan beberapa titis jus lemon dan renjiskan minyak zaitun atau minyak bijan.",
+      "Ambil guna tangan atau penyepit, kunyah mentah-mentah. Boleh cicah sedikit sos roasted sesame kalau suka berkrim."
+    ],
+    "chefTip": "Pokok ais ada rasa garam mineral semula jadi dalam vesikel kristalnya, jadi JANGAN tambah garam lagi. Cukup sedikit asid lemon untuk naikkan kesegaran air di dalamnya."
+  },
+  {
+    "id": "kacang-manis-snap-peas-mentah",
+    "name": "Sugar Snap Peas Mentah Rendam Ais & Cicah Bijan",
+    "category": "salad",
+    "categoryLabel": "🥗 Geng Salad Fresh",
+    "time": "3 minit",
+    "gear": "Mangkuk Air Batu",
+    "bannerIcon": "🫛",
+    "image": "images/snap_peas_mentah.jpg",
+    "bannerGradient": "linear-gradient(135deg, #166534 0%, #15803d 100%)",
+    "desc": "Kacang manis rangup segar (sugar snap peas) yang dibuang urat tepi dan direndam dalam air ais. Dimakan mentah rangup krup-krup dengan rasa manis berair macam buah, zero kelat, dicicah bersama sos bijan sangai atau mayo.",
+    "vibe": "Krup-krup padat berisi, manis semula jadi kacang muda, lemak sos bijan",
+    "cravingCall": "Nak mengunyah kudapan rangup manis yang boleh makan macam kerepek tapi 100% sayur segar.",
+    "pantryTags": [
+      "sayur",
+      "salad"
+    ],
+    "ingredients": [
+      "150g sugar snap peas (kacang manis muda)",
+      "1 mangkuk air sejuk + ketulan ais",
+      "1-2 sudu besar sos roasted sesame (Kewpie) atau mayo lemon",
+      "Secubit biji bijan sangai untuk hiasan"
+    ],
+    "steps": [
+      "Patahkan tangkai atas kacang dan tarik ke bawah untuk membuang urat serat di kedua-dua belah sisi kelongsong kacang.",
+      "Campakkan ke dalam mangkuk air berais selama 3-5 minit. Air ais akan menegangkan sel kacang menjadikannya ultra rangup bila digigit.",
+      "Angkat dan lap kering dengan tisu dapur.",
+      "Hidang dalam mangkuk bersama mangkuk kecil sos bijan sangai di sebelah untuk dicicah sambil lepak malam."
+    ],
+    "chefTip": "Pastikan beli sugar snap peas (kelongsong gemuk membuncit berisi kacang), bukan snow peas (kacang parang leper). Snap peas ada dinding tebal yang berair dan sangat manis dimakan mentah."
+  },
+  {
+    "id": "batang-brokoli-crispy-ais",
+    "name": "Batang Brokoli Jejari Krup-Krup Rendam Ais",
+    "category": "salad",
+    "categoryLabel": "🥗 Geng Salad Fresh",
+    "time": "5 minit",
+    "gear": "Pengupas Kulit (Peeler) & Pisau",
+    "bannerIcon": "🥦",
+    "image": "images/batang_brokoli_ais.jpg",
+    "bannerGradient": "linear-gradient(135deg, #059669 0%, #10b981 100%)",
+    "desc": "Bahagian batang brokoli yang ramai orang selalu buang, dikupas tebal kulit luarnya sehingga tinggal teras isi hijau muda yang lutsinar. Dihiris jejari dan direndam ais batu — rasa manis sejuk rangup sebiji macam sengkuang cina, sifar kelat.",
+    "vibe": "Rangup manis macam sengkuang, berair sejuk, sedap kunyah tak henti",
+    "cravingCall": "Nak snek sayur bajet yang ada di dapur tapi rasa macam kudapan premium Jepun.",
+    "pantryTags": [
+      "sayur",
+      "salad"
+    ],
+    "ingredients": [
+      "1-2 batang brokoli (guna baki batang bila dah potong bunganya)",
+      "1 mangkuk air ais batu",
+      "Secubit garam halus & lada hitam hancur",
+      "Pilihan: 1 sudu kecil mayo Kewpie atau pencicah kicap cili"
+    ],
+    "steps": [
+      "Gunakan peeler atau pisau untuk kupas lapisan kulit luar batang brokoli yang berserat keras sehingga nampak isi tengahnya yang putih kehijauan cerah.",
+      "Hiris batang menjadi bentuk jejari mancis (baton) atau kepingan bulat nipis.",
+      "Rendam hirisan dalam mangkuk air ais batu selama 5 minit — hirisan akan melengkung rangup dan serap kesejukan.",
+      "Toskan air, taburkan secubit garam halus dan lada hitam segar, atau cicah mayo. Kunyah mentah sambil layan movie!"
+    ],
+    "chefTip": "Kunci utama ialah kupas kulit luar sampai betul-betul habis serat kerasnya. Isi tengah teras brokoli ialah bahagian paling manis dalam seluruh pokok brokoli — manis semula jadi tanpa setitik gula."
+  },
+  {
+    "id": "nestum-panas-susu-pisang",
+    "name": "Nestum Panas Susu Pisang (Original, Tak Tambah Gula)",
+    "category": "bubur",
+    "categoryLabel": "🥣 Geng Bubur & Sup",
+    "time": "3 minit",
+    "gear": "1 Mug & Microwave / Periuk Kecil",
+    "bannerIcon": "🥣",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #fde68a 0%, #b45309 100%)",
+    "desc": "Nestum Original (bukan 3-in-1) dimasak dengan susu panas sampai pekat berkrim, kemudian digaul dengan pisang masak yang dilenyek. Kita tak tambah gula pasir — manis datang dari pisang. Minuman bijirin panas yang lembut dan mengenyangkan sebelum tidur.",
+    "vibe": "Panas, lembut, manis pisang semula jadi, wangi bijirin sangai",
+    "cravingCall": "Tekak nak minuman panas berkrim yang manis natural tanpa rasa bersalah sebelum tidur.",
+    "pantryTags": [
+      "nestum",
+      "susu",
+      "pisang"
+    ],
+    "ingredients": [
+      "3 sudu besar Nestum Original (bukan 3-in-1)",
+      "200 ml susu UHT / susu cair (full cream atau low fat)",
+      "1 biji pisang masak (lenyek kasar)",
+      "Secubit kayu manis (pilihan)",
+      "Air panas secukupnya jika nak lebih cair"
+    ],
+    "steps": [
+      "Masukkan Nestum Original dan susu ke dalam mug besar. Kacau sebati dulu sebelum panaskan supaya tak berketul.",
+      "Panaskan dalam microwave 60–90 saat (atau masak atas periuk kecil api sederhana, kacau sentiasa sampai naik wap). Jangan biarkan mendidih melimpah.",
+      "Lenyek pisang dalam mug, tuang Nestum panas atasnya dan kacau sampai pekat berkrim.",
+      "Tabur secubit kayu manis dan minum panas-panas. Kalau nak lebih pekat, tambah 1 sudu Nestum lagi."
+    ],
+    "chefTip": "Nestum Original dah ada sedikit gula & malt, jadi tak perlu tambah gula pasir. Pisang masak bagi manis semula jadi. Elak 3-in-1 — dia ada krimer & gula lebih banyak, kalori naik tanpa rasa kenyang."
+  },
+  {
+    "id": "tempe-goreng-kunyit-air-fryer",
+    "name": "Tempe Goreng Kunyit Rangup (Air Fryer)",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "10 minit",
+    "gear": "Air Fryer / Kuali Leper",
+    "bannerIcon": "🫘",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #f59e0b 0%, #78350f 100%)",
+    "desc": "Tempe hiris nipis diperap kunyit, garam dan bawang putih, kemudian digoreng air fryer sampai rangup keemasan. Protein soya murah yang siap dalam 10 minit — makan dengan nasi panas atau cicah kicap/sambal.",
+    "vibe": "Rangup luar, lembut dalam, wangi kunyit",
+    "cravingCall": "Nak lauk protein simple yang rangup, murah dan tak perlu berdiri lama depan kuali.",
+    "pantryTags": [
+      "tempe",
+      "bawang"
+    ],
+    "ingredients": [
+      "1 papan tempe (potong hiris 0.5 cm)",
+      "1 sudu kecil serbuk kunyit",
+      "1/2 sudu kecil garam halus",
+      "1 ulas bawang putih (dititik, pilihan)",
+      "1 sudu besar air",
+      "Sedikit minyak untuk sapu / sembur"
+    ],
+    "steps": [
+      "Gaul tempe dengan kunyit, garam, bawang putih dan air sampai rata. Perap 5 minit.",
+      "Susun tempe dalam bakul air fryer, sapu atau sembur sedikit minyak.",
+      "Masak 180°C selama 8–10 minit, terbalikkan separuh masa sampai rangup keemasan.",
+      "Hidang panas dengan nasi atau cicah kicap / sambal."
+    ],
+    "chefTip": "Jangan rendam tempe dalam air — cukup 1 sudu besar untuk lekatkan rempah. Kalau guna kuali, guna minyak nipis dan api sederhana supaya kunyit tak hangus."
   }
 ];
 const HEALTH_METRICS = {
+  "timun-jepun-ketuk-bijan": {"level":"bagus","label":"🟢 Bagus & Sihat","desc":"Super rendah kalori (~35 kcal), hidrasi tinggi, serat segar tak terjejas haba dan wangi minyak bijan berlemak sihat."},
+  "ice-plant-kristal-sejuk": {"level":"bagus","label":"🟢 Bagus & Sihat","desc":"Tinggi mineral semula jadi, serat larut & antioksidan, tanpa kolesterol. Melegakan tekak sebelum tidur."},
+  "kacang-manis-snap-peas-mentah": {"level":"bagus","label":"🟢 Bagus & Sihat","desc":"Kaya vitamin C & serat manis semula jadi, indeks glisemik rendah dan mengenyangkan tanpa membebankan perut."},
+  "batang-brokoli-crispy-ais": {"level":"bagus","label":"🟢 Bagus & Sihat","desc":"Teras serat larut prebiotik terbaik untuk usus, vitamin C utuh tanpa rosak haba, kalori sifar rasa bersalah."},
   "korean-corn-cheese": {"level":"medium","label":"🟡 Sederhana","desc":"Kudapan bertenaga penuh kalsium keju & serat jagung, nikmati secara santai."},
   "puding-jagung-kastard": {"level":"bagus","label":"🟢 Bagus & Sihat","desc":"Jagung + telur + susu, dikukus tanpa minyak dan TANPA gula tambahan. Manis dari jus jagung asli."},
   "wedges-kentang-berempah": {"level":"medium","label":"🟡 Sederhana (Medium)","desc":"Kentang asli kaya kalium & serat; air fryer kurangkan minyak berbanding fries rendam goreng."},
@@ -3133,15 +3423,15 @@ const HEALTH_METRICS = {
   "sup-jagung-telur-sutera": {"level":"bagus","label":"🟢 Bagus & Sihat","desc":"Rendah kalori, zero minyak goreng, protein telur mudah hadam dan melegakan sistem penghadaman."},
   "nasi-jagung-butter-wangi": {"level":"medium","label":"🟡 Sederhana","desc":"Karbohidrat bertenaga dengan serat bijirin jagung, wangi mentega tanpa sebarang bahan pengawet tiruan."},
 
-  "kacang-pool-daging-kisar": {"level":"bagus","label":"🟢 Bagus & Sihat","desc":"Tinggi zat besi, protein daging kisar asli & serat sayur biji serta kacang panggang."},
+  "kacang-pool-daging-kisar": {"level":"medium","label":"🟡 Sederhana","desc":"Protein & zat besi padu, tapi ada daging kisar berlemak, baked beans bergula dan 2 keping roti disapu mentega. Versi ringan: buang roti, kurangkan separuh daging dan tambah sayur biji."},
   "roti-puri-kembung-daging-kisar": {"level":"medium","label":"🟡 Sederhana","desc":"Doh gandum digoreng segar, kenyang bertenaga bersama lauk daging kisar berempah."},
   "sloppy-joe-daging-kisar": {"level":"medium","label":"🟡 Sederhana","desc":"Tinggi protein daging lembu tulen dan serat sayur campur, sos tomato bervitamin C."},
   "cottage-pie-bujang": {"level":"bagus","label":"🟢 Bagus & Sihat","desc":"Karbohidrat sihat kentang lenyek, kalsium keju & protein lengkap daging kisar."},
-  "cheesy-mushroom-omelette": {"level":"bagus","label":"🟢 Bagus & Sihat","desc":"Super protein telur & antioksidan cendawan butang, zero minyak terpakai."},
+  "cheesy-mushroom-omelette": {"level":"medium","label":"🟡 Sederhana","desc":"Protein telur & cendawan memang bagus, tapi ada 1 sudu besar mentega + 1 keping keju cheddar — kalori padat. Versi ringan: kuali non-stick, ganti keju dengan taburan daun sup dan lada hitam."},
   "fluffy-pancakes-mentega-madu": {"level":"medium","label":"🟡 Sederhana","desc":"Sarapan manis santai buatan sendiri tanpa pengawet, madu asli membekalkan tenaga segera."},
   "one-pan-english-breakfast": {"level":"medium","label":"🟡 Sederhana","desc":"Hidangan lengkap seimbang protein telur, serat kekacang dan roti karbohidrat."},
 
-  "telur-hancur-mentega": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "100% protein tulen & mentega sihat, zero bahan proses, sangat mudah dihadam sebelum tidur." },
+  "telur-hancur-mentega": { level: "medium", label: "🟡 Sederhana", desc: "Protein telur memang bersih, tapi 1 sudu besar mentega/marjerin tambah ~100 kcal tanpa mengenyangkan. Versi ringan: kuali non-stick, kacau api kecil tanpa lemak, atau guna 1 sudu kecil minyak zaitun." },
   "telur-dadar-bawang-karamel": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Bawang merah antioksidan & protein telur segar, cepat kenyang dan menyihatkan badan." },
   "lempeng-pisang-kampung": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Buah pisang asli kaya serat prebiotik, dimasak tanpa minyak goreng. Lembut dan berkhasiat." },
   "chawanmushi-telur": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "100% tanpa minyak! Telur kukus protein tulen, licin & paling mesra perut malam." },
@@ -3151,6 +3441,9 @@ const HEALTH_METRICS = {
   "sup-sayur-beku-bening": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Sayur dibeku waktu paling segar, jadi vitamin kekal. Tiada minyak, tiada daging; telur pilihan menaikkan protein tanpa kalori kosong." },
   "brokoli-tauhu-tumis-kicap": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein tauhu lengkap + serat brokoli, hanya 1 sudu besar minyak dan tak digoreng rendam. Rendah karbo, kenyang lama." },
   "kacang-panjang-lobak-tumis-putih": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Tumis api besar 7 minit — sayur kekal rangup, vitamin C kurang hilang. 1 sudu minyak je, jauh lebih ringan dari lauk kantin berminyak." },
+  "telur-rebus-simpan-ais": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "1 biji = ~75 kcal & 6g protein lengkap, zero minyak, zero bahan proses. Simpan 6 biji dalam peti ais dan ko ada penyelamat lapar yang tak naikkan berat." },
+  "shakshuka-telur-tomato": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Tomato masak beri likopen, 1 sudu besar minyak untuk 2 porsi, dan dimakan tanpa roti/nasi. Rendah karbo tapi kuah padu rasa." },
+  "telur-kukus-sayur": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Dikukus tanpa setitik minyak pun, sayur masuk di dalamnya. Lembut, mudah dihadam dan ada serat — paling mesra untuk makan lewat malam." },
   "telur-separuh-masak-kopitiam": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "100% protein tulen tanpa minyak! Paling mesra perut, senang hadam dan tidur nyenyak." },
   "keledek-madu-microwave": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Ubi asli tinggi serat & antioksidan. Manis semula jadi madu tanpa sebarang gula proses." },
   "bubur-oat-savoury": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Oat bijirin penuh tinggi serat + telur goyang. Kenyang lena tanpa bebankan pencernaan." },
@@ -3198,7 +3491,7 @@ const HEALTH_METRICS = {
   "roti-bom-ayam-cincang": { level: "medium", label: "🟡 Sederhana (Medium)", desc: "Protein ayam cincang mengenyangkan. Guna air fryer untuk kurangkan minyak." },
   "roti-sambal-bilis": { level: "medium", label: "🟡 Sederhana (Medium)", desc: "Bilis kaya kalsium & telur protein, tapi sambal berminyak. Makan sederhana." },
   "club-sandwich-3-tingkat": { level: "medium", label: "🟡 Sederhana (Medium)", desc: "Protein & sayur segar lengkap, tapi 3 keping roti & mayo agak berat." },
-  "egg-in-a-hole": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Hanya roti & telur dengan sedikit mentega. Protein tulen, ringkas & seimbang." },
+  "egg-in-a-hole": { level: "medium", label: "🟡 Sederhana", desc: "2 keping roti Gardenia + mentega = karbo & lemak mendahului telurnya. Versi ringan: bakar roti tanpa mentega, dan tambah timun atau tomato hiris di tepi supaya ada serat." },
   "roti-bakar-kari-daging": { level: "medium", label: "🟡 Sederhana (Medium)", desc: "Guna semula lauk sedia ada, protein daging tinggi. Kuah kari berlemak, ambil sikit." },
   "puding-roti-jimat": { level: "medium", label: "🟡 Sederhana (Medium)", desc: "Susu & telur berkhasiat, dikukus tanpa minyak. Gula boleh dikurangkan." },
   "roti-peanut-butter-pisang": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Lemak sihat kacang, kalium & serat pisang. Tenaga tahan lama tanpa goreng." },
@@ -3227,7 +3520,9 @@ const HEALTH_METRICS = {
   "salad-timun-yogurt-limau": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Kalium & serat dari timun-tomato, protein dan kalsium yoghurt. Tanpa mayo berlemak tepu, tanpa dimasak." },
   "salad-buah-yogurt-madu": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Vitamin C, kalium & serat dari buah asli + probiotik yoghurt. Madu secubit kecil sahaja." },
   "pasta-tomato-tuna-bawang": { level: "medium", label: "🟡 Sederhana (Medium)", desc: "Tuna omega-3 + likopena tomato + cendawan, tanpa krim keju. Pasta putih karbo halus — tambah sayur lagi seimbang." },
-  "dhal-kacang-lentis-reneh": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein & serat tumbuhan, indeks glisemik rendah, zat besi dan folat. Hanya 1 sudu minyak untuk tempering." }
+  "dhal-kacang-lentis-reneh": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein & serat tumbuhan, indeks glisemik rendah, zat besi dan folat. Hanya 1 sudu minyak untuk tempering." },
+  "nestum-panas-susu-pisang": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Nestum Original = bijirin gandum penuh, beras & jagung; resipi ni tak tambah gula pasir, manis dari pisang. Susu bagi protein & kalsium, pisang bagi kalium & serat. Pilihan lebih ringan daripada 3-in-1 yang ada krimer & gula lebih tinggi." },
+  "tempe-goreng-kunyit-air-fryer": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Tempe soya berfermentasi tinggi protein & serat, air fryer guna minyak minimum. Sumber protein murah; jaga sedikit garam/kicap kalau makan dengan nasi." }
 };
 RECIPES.forEach(recipe => {
   recipe.health = HEALTH_METRICS[recipe.id] || {
