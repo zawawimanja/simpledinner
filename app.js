@@ -3026,7 +3026,7 @@ const RECIPES = [
   },
   {
     "id": "brokoli-tauhu-tumis-kicap",
-    "name": "Brokoli Tauhu Tumis Bawang Putih Kicap",
+    "name": "Brokoli & Tauhu Pok Tumis Bawang Putih Kicap",
     "category": "lauk",
     "categoryLabel": "🥬 Geng Sayur & Lauk Sihat",
     "time": "8 minit",
@@ -3034,13 +3034,13 @@ const RECIPES = [
     "bannerIcon": "🥦",
     "image": "images/brokoli_tauhu_kicap.jpg",
     "bannerGradient": "linear-gradient(135deg, #16a34a 0%, #78350f 100%)",
-    "desc": "Bunga brokoli dan tauhu firm dipotong dadu dimasak dalam kuali dengan sedikit minyak, bawang putih banyak dan kicap cair. Luar tauhu berkerak perang, dalam masih lembut, brokoli kekal rangup hijau.",
-    "vibe": "Kering beraroma bawang putih, masin manis kicap, protein tanpa daging",
-    "cravingCall": "Nak lauk kering macam kedai tapi tanpa ayam, tanpa goreng rendam minyak.",
+    "desc": "Bunga brokoli rangup dan tauhu pok berongga (bukan tauhu putih lembik) dibelah dua dimasak dalam kuali dengan sedikit minyak, bawang putih banyak dan kicap cair. Kulit tauhu pok garing di luar dan rongga dalamnya menyerap kuah kicap bawang putih, manakala brokoli kekal rangup hijau.",
+    "vibe": "Kering beraroma bawang putih, tauhu pok serap kuah kicap, protein tanpa daging",
+    "cravingCall": "Nak lauk kering macam kedai yang kenyal sedap serap kuah kicap tanpa tauhu putih tawar.",
     "pantryTags": ["sayur", "bawang"],
     "ingredients": [
       "1 kepala brokoli (dipecah kecil, rendam air garam 5 minit & toskan KERING)",
-      "2 keping tauhu firm (potong dadu 2cm, tekan dengan tisu buang air)",
+      "6–8 biji tauhu pok coklat berongga (belah dua supaya serap kicap)",
       "5 ulas bawang putih (hiris nipis — jangan segan)",
       "2 sudu besar kicap cair + 1 sudu kecil kicap pekat",
       "1 sudu besar minyak masak sahaja",
@@ -3048,13 +3048,13 @@ const RECIPES = [
       "Sedikit air (3 sudu besar) untuk kukus brokoli"
     ],
     "steps": [
-      "Panaskan 1 sudu besar minyak api sederhana. Susun dadu tauhu, jangan kacau 3 minit sampai bawah berkerak perang, lalu balikkan.",
-      "Angkat tauhu ketepikan sekejap. Dalam kuali yang sama masukkan bawang putih hiris, goreng 30 saat sampai wangi (jangan sampai hitam pahit).",
+      "Panaskan 1 sudu besar minyak api sederhana. Masukkan tauhu pok yang dibelah dua, panggang permukaan dalamnya 2 minit sampai garing sedikit, lalu ketepikan.",
+      "Dalam kuali yang sama masukkan bawang putih hiris, goreng 30 saat sampai wangi (jangan sampai hitam pahit).",
       "Masukkan brokoli, kacau 1 minit lalu tuang 3 sudu besar air dan tutup kuali 2 minit — wap masak batang, kekal rangup.",
-      "Masukkan tauhu semula, curah kicap cair + pekat dan lada hitam. Kacau pantas 1 minit sampai kuah kering melekat.",
+      "Masukkan tauhu pok semula, curah kicap cair + pekat dan lada hitam. Kacau pantas 1 minit sampai tauhu pok menyedut kuah kicap.",
       "Angkat terus. Kalau ada kicap pekat melekat di dasar kuali tu yang paling sedap — jangan cuci dulu."
     ],
-    "chefTip": "Dua benda wajib: tauhu kena ditekan kering sebelum masuk kuali (kalau tidak dia hancur bukan berkerak), dan brokoli jangan direneh air lama — wap 2 minit je."
+    "chefTip": "Guna tauhu pok (tauhu coklat berongga yang biasa buat tauhu bergedil), bukan tauhu putih lembik. Bila belah dua dan panggang sekejap, dia jadi span yang sedut semua rasa bawang putih & kicap!"
   },
   {
     "id": "sup-sayur-beku-bening",
@@ -3405,6 +3405,318 @@ const RECIPES = [
       "Hidang panas dengan nasi atau cicah kicap / sambal."
     ],
     "chefTip": "Jangan rendam tempe dalam air — cukup 1 sudu besar untuk lekatkan rempah. Kalau guna kuali, guna minyak nipis dan api sederhana supaya kunyit tak hangus."
+  },
+  {
+    "id": "tauhu-bergedil-air-fryer",
+    "name": "Tauhu Bergedil Rangup Air Fryer + Sambal Kicap Padu",
+    "category": "frozen",
+    "categoryLabel": "🥟 Geng Frozen Kuih",
+    "time": "10 minit",
+    "gear": "Air Fryer / Kuali Leper",
+    "bannerIcon": "🥟",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #d97706 0%, #78350f 100%)",
+    "desc": "Tauhu bergedil (guna tauhu pok coklat berongga yang disumbat kentang lenyek berempah atau pek frozen sedia ada) dibakar dalam Air Fryer sampai kulit luarnya garing berkerak dan isi kentangnya panas gebu. Wajib banjir dengan sambal kicap cili padi bawang putih.",
+    "vibe": "Kulit tauhu pok garing krup-krap, inti kentang empuk wangi bawang goreng, sambal kicap pedas manis",
+    "cravingCall": "Teringin tauhu bergedil pasar malam yang penuh inti kentang, bukan tauhu putih lembik.",
+    "pantryTags": ["frozenkuih", "kentang", "telur"],
+    "ingredients": [
+      "5–6 biji Tauhu Bergedil frozen (atau tauhu pok coklat disumbat kentang lenyek + bawang goreng)",
+      "1 biji telur (dipukul dengan secubit garam — jika nak celup salut telur)",
+      "3 sudu besar kicap manis + 4 biji cili padi + 1 ulas bawang putih ketuk (untuk sambal kicap ekspres)",
+      "Perahan setengah biji limau kasturi"
+    ],
+    "steps": [
+      "Susun tauhu bergedil terus dalam bakul Air Fryer (boleh celup telur pukul dulu jika suka bersalut telur).",
+      "Bakar pada suhu 180°C selama 8–10 minit sampai kulit tauhu pok garing keemasan dan inti kentang panas berasap.",
+      "Sementara menunggu, lenyek cili padi dan bawang putih ketuk dalam mangkuk kecil bersama kicap manis dan perahan limau kasturi.",
+      "Angkat tauhu bergedil panas-panas, tuang atau cicah sambal kicap banyak-banyak."
+    ],
+    "chefTip": "Kalau buat sendiri ekspres: gunting pangkah atas tauhu pok coklat, sumbat lebihan mashed potato yang digaul lada sulah & bawang goreng, terus masuk Air Fryer 8 minit!"
+  },
+  {
+    "id": "tauhu-pok-sumbat-telur-air-fryer",
+    "name": "Tauhu Pok Sumbat Telur Berempah (Air Fryer 8 Minit)",
+    "category": "kudap",
+    "categoryLabel": "🍟 Geng Kudap & Goreng",
+    "time": "8 minit",
+    "gear": "Air Fryer",
+    "bannerIcon": "🧆",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #f59e0b 0%, #92400e 100%)",
+    "desc": "Poket tauhu pok coklat digunting muncungnya, kemudian dituang bancuhan telur pukul bersama hirisan bawang, sosej atau daging kisar, dan dibakar dalam Air Fryer. Luar garing macam keropok, dalam penuh telur gebu berempah.",
+    "vibe": "Garing kenyal di luar, telur gebu berempah penuh di dalam, zero bau tauhu putih",
+    "cravingCall": "Nak kudapan tinggi protein yang rasa macam murtabak / bergedil mini tapi siap 8 minit dalam Air Fryer.",
+    "pantryTags": ["telur", "bawang", "sosej"],
+    "ingredients": [
+      "5–6 biji tauhu pok coklat berongga (gunting sedikit bahagian atas untuk buat poket)",
+      "2 biji telur (dipukul dalam cawan bermuncung supaya senang tuang)",
+      "1/2 biji bawang merah / daun bawang & 1 batang sosej (dicincang halus)",
+      "Secubit serbuk kari / lada sulah & garam",
+      "Sos cili atau sambal kicap untuk cicah"
+    ],
+    "steps": [
+      "Gunting sedikit bahagian atas tauhu pok coklat dan tekan lembut ruang dalamnya supaya terbuka seperti poket.",
+      "Campurkan telur pukul, hirisan bawang, sosej cincang, garam dan serbuk kari dalam cawan.",
+      "Berdirikan tauhu pok dalam bakul Air Fryer, kemudian tuang bancuhan telur masuk ke dalam setiap poket (kira-kira 3/4 penuh).",
+      "Masak dalam Air Fryer 180°C selama 8 minit sehingga telur kembang masak sempurna dan kulit tauhu pok garing.",
+      "Hidang panas bersama sos cili atau sambal kicap."
+    ],
+    "chefTip": "Jangan isi telur sampai melimpah penuh kerana telur akan mengembang semasa dimasak dalam Air Fryer. Isi 3/4 poket dah cukup ngam."
+  },
+  {
+    "id": "tauhu-pok-gunting-crispy",
+    "name": "Tauhu Pok Gunting Crispy Berempah (Air Fryer 5 Minit)",
+    "category": "kudap",
+    "categoryLabel": "🍟 Geng Kudap & Goreng",
+    "time": "5 minit",
+    "gear": "Air Fryer",
+    "bannerIcon": "🔥",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #fbbf24 0%, #b45309 100%)",
+    "desc": "Tauhu pok coklat digunting tiga segi kecil, digaul secubit serbuk kari atau lada sulah dan dibakar 5 minit dalam Air Fryer. Teksturnya bertukar jadi kudapan super rangup krup-krap macam keropok kulit.",
+    "vibe": "Krup-krap ringan, wangi rempah kari, sedap cicah sos cili atau sambal kicap",
+    "cravingCall": "Mulut gatal nak mengunyah benda rangup masin panas depan TV dalam masa 5 minit.",
+    "pantryTags": ["kudap"],
+    "ingredients": [
+      "6–8 biji tauhu pok coklat (gunting jadi 4 bahagian tiga segi setiap satu)",
+      "1/2 sudu kecil serbuk kari atau serbuk paprika / cili",
+      "Secubit garam halus & lada sulah",
+      "Sos cili / mayonis / sambal kicap untuk cicah"
+    ],
+    "steps": [
+      "Gunting tauhu pok coklat kepada potongan tiga segi saiz sekali suap.",
+      "Masukkan ke dalam bakul Air Fryer dan bakar pada suhu 190°C selama 5 minit (goncang bakul pada minit ke-3).",
+      "Sebaik keluar masa masih panas, tabur secubit garam dan serbuk kari lalu goncang rata.",
+      "Cicah dengan sos cili atau sambal kicap."
+    ],
+    "chefTip": "Gunting tauhu pok supaya bahagian berongga dalamnya terdedah kepada angin panas Air Fryer — itu yang buat dia garing menyeluruh dalam 5 minit."
+  },
+  {
+    "id": "nestum-telur-goyang-savoury",
+    "name": "Nestum Telur Goyang Savoury (Ala Bubur 3 Minit)",
+    "category": "bubur",
+    "categoryLabel": "🥣 Geng Bubur & Sup",
+    "time": "3 minit",
+    "gear": "1 Mug & Air Panas / Microwave",
+    "bannerIcon": "🥣",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #facc15 0%, #a16207 100%)",
+    "desc": "Siapa sangka Nestum Original boleh jadi bubur savoury? Bancuh Nestum dengan air mendidih sampai kembang pekat, titikkan kicap cair, lada sulah dan minyak bijan, kemudian pecahkan sebiji telur separuh masak di atasnya. Rasa lemak masin persis bubur ayam ekspres!",
+    "vibe": "Panas berlemak masin, kuning telur cair meleleh gaul bijirin lembut, siap 3 minit",
+    "cravingCall": "Lapar nak bubur panas masin berlemak tengah malam tapi malas nak reneh beras 30 minit.",
+    "pantryTags": ["nestum", "telur"],
+    "ingredients": [
+      "4 sudu besar Nestum Original (bukan 3-in-1)",
+      "150–180 ml air panas mendidih",
+      "1 biji telur (buat telur separuh masak atau panaskan bersama dalam microwave 45 saat)",
+      "1 sudu kecil kicap cair / kicap manis",
+      "Secubit lada sulah putih & setitik minyak bijan / bawang goreng (pilihan)"
+    ],
+    "steps": [
+      "Masukkan 4 sudu besar Nestum Original ke dalam mangkuk atau mug, tuang air panas mendidih dan kacau sampai kembang pekat macam bubur.",
+      "Pecahkan 1 biji telur di tengah-tengah Nestum panas (jika nak telur separuh masak, masuk microwave 40–50 saat; atau guna telur separuh masak sedia ada).",
+      "Renjiskan kicap cair, tabur lada sulah putih dan bawang goreng di atasnya.",
+      "Pecahkan kuning telur goyang, gaul rata dengan Nestum panas dan hirup."
+    ],
+    "chefTip": "Wajib guna Nestum Original dalam pek/tin merah (kepingan bijirin kosong), bukan pek 3-in-1 bergula. Bila kena kicap, lada sulah dan kuning telur, rasa malt dia bertukar jadi umami macam bubur!"
+  },
+  {
+    "id": "roti-koyak-banjir-susu-nestum",
+    "name": "Roti Gardenia Koyak Banjir Susu & Nestum Panas",
+    "category": "roti",
+    "categoryLabel": "🍞 Geng Roti Gardenia",
+    "time": "3 minit",
+    "gear": "1 Mangkuk & Air Panas / Microwave",
+    "bannerIcon": "🍞",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #fef08a 0%, #ca8a04 100%)",
+    "desc": "Dua keping roti putih dikoyak-koyak masuk dalam mangkuk, kemudian dicurah bancuhan susu panas dan Nestum Original yang pekat wangi. Roti menyerap kuah susu bijirin sampai jadi lembut gebu — suap panas-panas terus mengantuk.",
+    "vibe": "Roti lembut lencun susu panas, wangi kepingan Nestum, comfort food zaman sekolah",
+    "cravingCall": "Nak benda manis suam yang paling lembut untuk dikunyah sebelum tarik selimut.",
+    "pantryTags": ["roti", "nestum", "susu"],
+    "ingredients": [
+      "2 keping roti putih Gardenia (koyak saiz suapan)",
+      "3 sudu besar Nestum Original",
+      "200 ml susu UHT panas (atau air panas + 1 sudu susu pekat/tepung)",
+      "Secubit kecil marjerin Planta di atasnya (pilihan untuk aroma lemak masin)"
+    ],
+    "steps": [
+      "Koyak-koyakkan 2 keping roti Gardenia dan susun dalam mangkuk.",
+      "Tabur 3 sudu besar Nestum Original rata di atas potongan roti.",
+      "Tuang susu panas mendidih ke atas roti dan Nestum. Biarkan 30 saat supaya roti kembang menyerap susu.",
+      "Jika suka aroma lemak masin, calitkan sedikit marjerin Planta di tengahnya dan makan panas-panas dengan sudu."
+    ],
+    "chefTip": "Jangan kacau hancur roti tu; biar dia meresap sendiri selama 30 saat supaya setiap suapan masih ada tekstur bantal roti yang gebu."
+  },
+  {
+    "id": "pisang-lenyek-salut-nestum",
+    "name": "Pisang Masak Salut Nestum Rangup (2 Minit)",
+    "category": "lenyek",
+    "categoryLabel": "🥔 Geng Lenyek & Empuk",
+    "time": "2 minit",
+    "gear": "1 Pinggan & Garpu (Tanpa Masak)",
+    "bannerIcon": "🍌",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #fde047 0%, #eab308 100%)",
+    "desc": "Pisang masak ranum dihiris atau dilenyek kasar dengan garpu, kemudian ditabur tebal dengan kepingan Nestum Original kering. Manis semula jadi pisang yang melekit memegang kepingan Nestum yang rangup krup-krap — zero masak, zero gula tambahan.",
+    "vibe": "Lembut manis pisang bertemu krup-krap bijirin Nestum wangi, siap 2 minit tanpa api",
+    "cravingCall": "Malas nak buka dapur langsung tapi perut minta makanan manis mengenyangkan yang sihat.",
+    "pantryTags": ["pisang", "nestum"],
+    "ingredients": [
+      "1–2 biji pisang masak ranum (pisang berangan / cavendish / emas)",
+      "3 sudu besar Nestum Original kering",
+      "Pilihan: 1 sudu susu segar atau yoghurt untuk lembapkan sedikit"
+    ],
+    "steps": [
+      "Kupas pisang dan potong bulat tebal atau tekan kasar menggunakan garpu di atas pinggan.",
+      "Taburkan 3 sudu besar Nestum Original terus di atas pisang supaya kepingan bijirin melekat pada permukaan pisang yang lembap.",
+      "Suap terus masa Nestum masih rangup krup-krap! (Atau masuk Air Fryer 3 minit 180°C jika suka pisang suam karamel)."
+    ],
+    "chefTip": "Makan terus sebaik tabur Nestum supaya dapat kontras tekstur pisang lembut dan Nestum yang masih garing."
+  },
+  {
+    "id": "tempe-bilis-goreng-kicap-pedas",
+    "name": "Tempe & Ikan Bilis Goreng Kicap Pedas Bawang",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "10 minit",
+    "gear": "Air Fryer + 1 Kuali Kecil",
+    "bannerIcon": "🫘",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #d97706 0%, #451a03 100%)",
+    "desc": "Tempe hiris nipis dan segenggam ikan bilis digaringkan dulu dalam Air Fryer (jimat minyak & tak meletup), kemudian digaul kilat 1 minit dalam kuali bersama bawang merah hiris, cili padi dan kicap manis sehingga bersalut berkilat.",
+    "vibe": "Rangup masin bilis, kenyal gurih tempe, manis pedas kicap bawang",
+    "cravingCall": "Nak lauk nasi panas paling padu yang rangup, masin-manis-pedas dan kenyang lama.",
+    "pantryTags": ["tempe", "bilis", "bawang"],
+    "ingredients": [
+      "1 papan tempe (hiris nipis atau dadu kecil)",
+      "1 genggam ikan bilis (bilas & toskan kering)",
+      "1 biji bawang besar / merah (hiris bulat)",
+      "4–5 biji cili padi (ketuk atau hiris serong)",
+      "2 sudu besar kicap manis & 1 sudu kecil minyak masak"
+    ],
+    "steps": [
+      "Masukkan hirisan tempe dan ikan bilis ke dalam Air Fryer (sembur sedikit minyak). Bakar 180°C selama 8 minit sampai kedua-duanya garing.",
+      "Panaskan 1 sudu kecil minyak dalam kuali, tumis bawang hiris dan cili padi selama 1 minit sampai naik bau.",
+      "Masukkan tempe dan bilis garing tadi, terus renjiskan kicap manis di sekeliling kuali.",
+      "Kacau pantas 30 saat atas api besar dan terus angkat supaya tempe serta bilis kekal rangup."
+    ],
+    "chefTip": "Rahsia tempe & bilis tak lemau bila kena kicap: tutup api sebaik kicap masuk dan gaul pantas tanpa tambah air langsung."
+  },
+  {
+    "id": "tempe-penyet-sambal-gesek",
+    "name": "Tempe Penyet Air Fryer Sambal Gesek Bawang Putih",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "10 minit",
+    "gear": "Air Fryer & Lesung / Mangkuk",
+    "bannerIcon": "🌶️",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #ef4444 0%, #78350f 100%)",
+    "desc": "Tempe potong tebal diperap kunyit garam dan dibakar dalam Air Fryer sampai luar garing dan dalam masih empuk berasap, kemudian dipenyet kasar di atas sambal gesek cili padi bawang putih dan perahan limau kasturi.",
+    "vibe": "Pedas berapi wangi bawang putih & limau, tempe panas empuk serap sambal",
+    "cravingCall": "Mengidam pedas-pedas menyengat ala ayam penyet waktu malam tapi nak versi ringan dan pantas.",
+    "pantryTags": ["tempe", "bawang"],
+    "ingredients": [
+      "1 papan tempe (potong 4 keping tebal, kelar sedikit permukaannya)",
+      "1/2 sudu kecil serbuk kunyit & garam halus",
+      "5–6 biji cili padi merah/hijau & 2 ulas bawang putih",
+      "1 sudu kecil minyak panas & perahan 1 biji limau kasturi"
+    ],
+    "steps": [
+      "Gaul kepingan tempe bersama kunyit dan garam. Masukkan juga cili padi dan bawang putih di tepi bakul Air Fryer.",
+      "Masak dalam Air Fryer 180°C selama 8–10 minit (keluarkan cili & bawang putih pada minit ke-5 supaya tak kering).",
+      "Tumbuk atau lenyek cili padi dan bawang putih tadi bersama secubit garam dan sedikit minyak, kemudian perah limau kasturi.",
+      "Letakkan tempe panas di atas sambal dan penyet kasar menggunakan anak lesung atau belakang sudu."
+    ],
+    "chefTip": "Bakar cili padi dan bawang putih sekali dalam Air Fryer selama 4–5 minit — bau wangi bawang putih bakar buat sambal gesek rasa macam kedai penyet ori tanpa perlu goreng minyak!"
+  },
+  {
+    "id": "telur-dadar-tempe-rangup",
+    "name": "Telur Dadar Tempe Hiris Rangup (Kenyang Tanpa Nasi)",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "6 minit",
+    "gear": "1 Kuali Leper",
+    "bannerIcon": "🍳",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #f59e0b 0%, #b45309 100%)",
+    "desc": "Tempe dihiris nipis macam batang mancis, digoreng garing sekejap dengan bawang dan cili, kemudian dicurah bancuhan 2 biji telur pukul. Hasilnya telur dadar tebal yang penuh tekstur kacang tempe — makan ratah cicah sos/kicap pun dah kenyang.",
+    "vibe": "Tepi telur garing berenda, dalam penuh kepingan tempe kenyal gurih, tinggi protein",
+    "cravingCall": "Nak makan telur dadar panas tapi nak yang tebal, ada gigitan padu dan terus kenyang tanpa masak nasi.",
+    "pantryTags": ["telur", "tempe", "bawang"],
+    "ingredients": [
+      "2 biji telur",
+      "1/2 papan tempe (hiris halus memanjang macam batang mancis)",
+      "1/2 biji bawang merah & 2 biji cili padi (hiris nipis)",
+      "Secubit garam, lada sulah & 1 sudu besar minyak masak"
+    ],
+    "steps": [
+      "Panaskan 1 sudu besar minyak dalam kuali leper. Masukkan hirisan tempe halus dan goreng 2–3 minit sampai keemasan.",
+      "Masukkan bawang hiris dan cili padi, kacau 30 saat sampai wangi dan ratakan tempe memenuhi dasar kuali.",
+      "Pukul 2 biji telur bersama garam dan lada sulah, kemudian tuang rata menutupi tempe di dalam kuali.",
+      "Masak 1–2 minit sampai bawah garing, terbalikkan sekejap dan sedia dihidang panas-panas."
+    ],
+    "chefTip": "Hiris tempe senipis mungkin supaya ia cepat garing dalam 2 minit dan menyatu kemas di dalam telur dadar tanpa terburai."
+  },
+  {
+    "id": "bilis-bawang-cili-limau",
+    "name": "Ikan Bilis Bawang Cili Padi Perah Limau (4 Minit)",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "4 minit",
+    "gear": "1 Kuali Kecil / Air Fryer",
+    "bannerIcon": "🐟",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #fb923c 0%, #9a3412 100%)",
+    "desc": "Lauk legenda penyelamat dapur bujang: segenggam ikan bilis digoreng garing, digaul dengan hirisan bawang besar yang manis layu dan cili padi ketuk, kemudian diperah asam limau kasturi masa masih berasap. Makan dengan nasi panas dan kicap memang tak pandang kiri kanan.",
+    "vibe": "Masin rangup bilis, manis bawang layu, pedas masam limau kasturi pembuka selera",
+    "cravingCall": "Ada nasi lebih tapi tak ada lauk — nak benda paling laju yang buat nasi sepinggan licin.",
+    "pantryTags": ["bilis", "bawang"],
+    "ingredients": [
+      "1 genggam penuh ikan bilis (kopek & bilas cepat, toskan kering)",
+      "1 biji bawang besar / bawang holland (hiris bulat tebal)",
+      "5 biji cili padi (hiris atau ketuk)",
+      "1 biji limau kasturi / limau nipis",
+      "1 sudu besar minyak masak"
+    ],
+    "steps": [
+      "Panaskan minyak dalam kuali (atau guna Air Fryer 180°C 6 minit), goreng ikan bilis sehingga garing keemasan.",
+      "Tolak bilis ke tepi kuali, masukkan hirisan bawang besar dan cili padi. Kacau 45 saat sahaja supaya bawang layu manis tapi masih rangup.",
+      "Matikan api terus, angkat ke dalam piring dan perah jus limau kasturi di atasnya semasa masih panas.",
+      "Gaul rata dan makan bersama nasi putih panas serta renjisan kicap."
+    ],
+    "chefTip": "Perah limau selepas api dimatikan dan bilis sudah diangkat supaya ikan bilis kekal rangup krup-krap dan aroma limau naik segar."
+  },
+  {
+    "id": "tuna-tin-bawang-limau",
+    "name": "Tuna Tin Perah Limau, Bawang & Cili Padi (Zero Masak)",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "2 minit",
+    "gear": "1 Mangkuk & Sudu (Tanpa Masak)",
+    "bannerIcon": "🥫",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #38bdf8 0%, #0369a1 100%)",
+    "desc": "Buka setin tuna (dalam air mineral atau minyak zaitun), toskan dan gaul terus dengan hirisan bawang merah segar, cili padi dan perahan jus limau nipis tanpa setitik mayonis. Lauk protein tinggi yang segar, masam-pedas macam kerabu tuna ekspres.",
+    "vibe": "Segar masam-pedas, tinggi protein bersih, zero kuali dan zero minyak goreng",
+    "cravingCall": "Nak lauk protein tinggi untuk ratah atau makan dengan nasi/roti dalam 2 minit tanpa buka api.",
+    "pantryTags": ["tuna", "bawang"],
+    "ingredients": [
+      "1 tin tuna ketul (Flakes/Chunks dalam air atau minyak zaitun — toskan)",
+      "1 biji bawang merah kecil (hiris nipis)",
+      "3–4 biji cili padi (hiris halus)",
+      "Perahan 1 biji limau kasturi atau separuh limau nipis",
+      "Secubit lada hitam"
+    ],
+    "steps": [
+      "Buka tin tuna, tapis keluar lebihan air atau minyaknya dan masukkan isi tuna ke dalam mangkuk.",
+      "Masukkan hirisan bawang merah, cili padi dan secubit lada hitam.",
+      "Perah jus limau kasturi / limau nipis dengan banyaknya, kemudian gaul kasar menggunakan garpu.",
+      "Sedia dimakan terus dengan nasi panas, roti bakar atau diratah bersama hirisan timun."
+    ],
+    "chefTip": "Asid daripada perahan limau menghilangkan terus rasa hanyir tuna tin dan memberikan rasa segar ala kerabu Thai tanpa perlu sebarang sos berkalori tinggi."
   }
 ];
 const HEALTH_METRICS = {
@@ -3439,7 +3751,7 @@ const HEALTH_METRICS = {
   "sup-kentang-lobak-merah": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Reneh air jernih, tanpa santan & tanpa goreng. Kentang-lobak-kacang panjang: serat, kalium dan vitamin A padu, kalori paling rendah geng sup." },
   "sup-bendi-tomato-jernih": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Zero minyak kalau buang bilis. Tomato beri likopen & bendi tinggi serat + folat; kuah jernih paling ringan untuk perut sebelum tidur." },
   "sup-sayur-beku-bening": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Sayur dibeku waktu paling segar, jadi vitamin kekal. Tiada minyak, tiada daging; telur pilihan menaikkan protein tanpa kalori kosong." },
-  "brokoli-tauhu-tumis-kicap": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein tauhu lengkap + serat brokoli, hanya 1 sudu besar minyak dan tak digoreng rendam. Rendah karbo, kenyang lama." },
+  "brokoli-tauhu-tumis-kicap": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein tauhu pok + serat brokoli, hanya 1 sudu besar minyak dan tak digoreng rendam. Rendah karbo, kenyang lama." },
   "kacang-panjang-lobak-tumis-putih": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Tumis api besar 7 minit — sayur kekal rangup, vitamin C kurang hilang. 1 sudu minyak je, jauh lebih ringan dari lauk kantin berminyak." },
   "telur-rebus-simpan-ais": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "1 biji = ~75 kcal & 6g protein lengkap, zero minyak, zero bahan proses. Simpan 6 biji dalam peti ais dan ko ada penyelamat lapar yang tak naikkan berat." },
   "shakshuka-telur-tomato": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Tomato masak beri likopen, 1 sudu besar minyak untuk 2 porsi, dan dimakan tanpa roti/nasi. Rendah karbo tapi kuah padu rasa." },
@@ -3522,7 +3834,18 @@ const HEALTH_METRICS = {
   "pasta-tomato-tuna-bawang": { level: "medium", label: "🟡 Sederhana (Medium)", desc: "Tuna omega-3 + likopena tomato + cendawan, tanpa krim keju. Pasta putih karbo halus — tambah sayur lagi seimbang." },
   "dhal-kacang-lentis-reneh": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein & serat tumbuhan, indeks glisemik rendah, zat besi dan folat. Hanya 1 sudu minyak untuk tempering." },
   "nestum-panas-susu-pisang": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Nestum Original = bijirin gandum penuh, beras & jagung; resipi ni tak tambah gula pasir, manis dari pisang. Susu bagi protein & kalsium, pisang bagi kalium & serat. Pilihan lebih ringan daripada 3-in-1 yang ada krimer & gula lebih tinggi." },
-  "tempe-goreng-kunyit-air-fryer": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Tempe soya berfermentasi tinggi protein & serat, air fryer guna minyak minimum. Sumber protein murah; jaga sedikit garam/kicap kalau makan dengan nasi." }
+  "tempe-goreng-kunyit-air-fryer": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Tempe soya berfermentasi tinggi protein & serat, air fryer guna minyak minimum. Sumber protein murah; jaga sedikit garam/kicap kalau makan dengan nasi." },
+  "tauhu-bergedil-air-fryer": { level: "medium", label: "🟡 Sederhana", desc: "Dimasak guna Air Fryer jauh lebih rendah minyak daripada goreng rendam pasar malam. Tauhu pok beri protein & kentang beri tenaga; hadkan sambal kicap jika mahu kurangkan gula & garam." },
+  "tauhu-pok-sumbat-telur-air-fryer": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Gabungan protein telur & tauhu pok yang dibakar dalam Air Fryer tanpa goreng minyak. Sangat mengenyangkan dan rendah karbohidrat halus." },
+  "tauhu-pok-gunting-crispy": { level: "medium", label: "🟡 Sederhana", desc: "Alternatif keropok malam yang jauh lebih tinggi protein dan rendah karbohidrat; dibakar kering dalam Air Fryer tanpa tambahan minyak." },
+  "nestum-telur-goyang-savoury": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Nestum Original bijirin penuh digabung dengan 1 biji telur tinggi protein tanpa setitik minyak goreng. Mudah hadam, rendah kalori dan menenangkan perut lewat malam." },
+  "roti-koyak-banjir-susu-nestum": { level: "medium", label: "🟡 Sederhana", desc: "Kombinasi karbohidrat roti putih, bijirin Nestum dan kalsium susu panas. Sangat selesa untuk tidur, cuma kawal kuantiti jika tak mahu kalori karbo berganda." },
+  "pisang-lenyek-salut-nestum": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Manis 100% daripada buah pisang sebenar kaya kalium & serat prebiotik, ditambah bijirin Nestum Original tanpa gula pasir atau minyak." },
+  "tempe-bilis-goreng-kicap-pedas": { level: "medium", label: "🟡 Sederhana", desc: "Tinggi protein tumbuhan (tempe) serta kalsium (ikan bilis), dan digaringkan dalam Air Fryer. Kicap manis dan bilis agak tinggi sodium, jadi sesuai dimakan berpada-pada." },
+  "tempe-penyet-sambal-gesek": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Tempe bakar Air Fryer kaya protein & probiotik serat, dipadankan dengan sambal gesek bawang putih & cili segar yang hampir sifar minyak." },
+  "telur-dadar-tempe-rangup": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Kombo dua sumber protein lengkap (telur + tempe berfermentasi) yang buat perut kenyang lama tanpa perlu nasi putih yang banyak." },
+  "bilis-bawang-cili-limau": { level: "medium", label: "🟡 Sederhana", desc: "Ikan bilis kaya kalsium & protein, bawang dan limau kasturi beri antioksidan & vitamin C. Bilis tinggi garam semula jadi, jadi tak perlu tambah garam lagi." },
+  "tuna-tin-bawang-limau": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein bersih tinggi omega-3 tanpa sebarang mayonis atau minyak goreng. Bawang merah dan perahan limau segar membantu penghadaman waktu malam." }
 };
 RECIPES.forEach(recipe => {
   recipe.health = HEALTH_METRICS[recipe.id] || {
