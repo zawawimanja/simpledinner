@@ -1,0 +1,16 @@
+{
+  "name": "simpledinner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Resepi Malam — Comfort Food Malam Mudah",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node -c server.js && node -c app.js",
+    "lint": "node -c server.js && node -c app.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

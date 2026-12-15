@@ -216,7 +216,7 @@ const RECIPES = [
     desc: "Alternatif congee terpantas: oat dimasak masin gurih macam bubur nasi Cina, pekat berkrim bersama telur separuh masak meleleh.",
     vibe: "Super lembut, menenangkan perut, siap 4 minit!",
     cravingCall: "Tekak nak rasa hangat, masin gurih dan licin tanpa perlu tunggu beras kembang.",
-    pantryTags: ["nasi", "telur", "mentega", "bawang"],
+    pantryTags: ["oat", "telur", "mentega", "bawang"],
     ingredients: [
       "1/2 cawan oat segera (instant / rolled oat)",
       "1 1/4 cawan air atau sup stok ayam",
@@ -441,20 +441,21 @@ const RECIPES = [
     vibe: "Segar, berkrim sejuk, menyejukkan tekak malam",
     cravingCall: "Nak makanan yang rasa segar, tak berminyak tapi ada rasa lemak berkrim yang memuaskan.",
     pantryTags: ["telur"],
+    kidFriendly: true,
     ingredients: [
       "2 biji telur rebus",
       "1 1/2 sudu besar mayonis (Kewpie / regular)",
       "1/2 sudu kecil susu segar",
-      "Secubit garam & lada hitam kasar",
+      "Secubit garam (lada hitam kasar untuk dewasa sahaja)",
       "Sedikit hirisan daun bawang / timun jepun"
     ],
     steps: [
       "Kupas telur rebus, masukkan dalam mangkuk dan lenyek kasar guna garfu.",
-      "Campurkan mayonis, sedikit susu, garam dan lada hitam.",
+      "Campurkan mayonis, sedikit susu dan secubit garam (asingkan bahagian anak sebelum tambah lada hitam).",
       "Gaul sebati sampai dapat tekstur berkrim gebu dengan sedikit ketulan telur.",
       "Tabur daun bawang dan makan terus sejuk-sejuk suam!"
     ],
-    chefTip: "Guna telur rebus sedia ada di peti sejuk, 2 minit dah siap semangkuk salad berkrim mewah."
+    chefTip: "Guna telur rebus sedia ada di peti sejuk, 2 minit dah siap semangkuk salad berkrim mewah. Untuk anak 3+ tahun, skip lada hitam supaya tak pedas."
   },
   {
     id: "mushroom-soup-telur",
@@ -843,7 +844,7 @@ const RECIPES = [
     desc: "Kepingan roti dibakar garing hingga krup-krap, dimakan bersama gabungan 'fusion' luar biasa: limpahan kuah baked beans yang manis masin dan sup krim cendawan pekat. Mewah dan mengenyangkan!",
     vibe: "Krup krap, manis tomato masin kacang, dan lemak berkrim cendawan",
     cravingCall: "Nak gabungkan lauk tin yang ada kat dapur jadi satu hidangan mewah ala-ala kafe gaya Inggeris (English Breakfast).",
-    pantryTags: ["roti", "sardin", "cendawan"],
+    pantryTags: ["roti", "bakedbeans", "cendawan"],
     ingredients: [
       "2-3 keping roti putih / gandum",
       "Setengah tin Baked Beans",
@@ -1018,20 +1019,21 @@ const RECIPES = [
     vibe: "Lembut gebu berkrim macam kastard sutera, aroma mentega wangi meleleh",
     cravingCall: "Nak makanan berkhasiat yang hangat, empuk dan terus siap dalam 1 minit bila lapar tengah malam.",
     pantryTags: ["telur", "mentega"],
+    kidFriendly: true,
     ingredients: [
       "2 biji telur ayam",
-      "1 sudu besar mentega / marjerin Planta wangi",
+      "1 sudu besar mentega / marjerin Planta wangi (atau 1 sudu kecil untuk versi lebih ringan)",
       "Secubit garam halus",
-      "Sedikit serbuk lada hitam kasar"
+      "Pilihan dewasa: sedikit serbuk lada hitam kasar"
     ],
     steps: [
       "Pecahkan telur ke dalam mangkuk kecil, kocok ringan dengan garfu bersama secubit garam.",
       "Cairkan mentega atas kuali leper kecil dengan api paling kecil (low heat).",
-      "Tuang telur, tolak perlahan-lahan dari tepi ke tengah kuali selama 40–50 saat sehingga berlipat lembut.",
-      "Tutup api semasa telur masih basah berkrim (ia akan terus masak dengan sisa haba kuali).",
-      "Tabur lada hitam dan suap terus panas-panas dari pinggan!"
+      "Tuang telur, tolak perlahan-lahan dari tepi ke tengah kuali selama 40–50 saat sehingga berlipat lembut (masak penuh jika untuk anak kecil).",
+      "Tutup api semasa telur lembut berkrim.",
+      "Hidang panas-panas; asingkan bahagian anak sebelum tabur lada hitam."
     ],
-    chefTip: "Jangan biar telur kering keras di kuali; angkat masa masih basah berkrim (runny) supaya teksturnya kekal selembut sutera hotel!"
+    chefTip: "Jangan biar telur kering keras di kuali; angkat masa lembut berkrim. Untuk anak 3+ tahun, masak hingga set elok (tak cair mentah) dan skip lada hitam."
   },
   {
     id: "telur-dadar-bawang-karamel",
@@ -1295,66 +1297,6 @@ const RECIPES = [
       "Sapu padat atas roti Gardenia, tutup dan potong segi tiga."
     ],
     chefTip: "Toskan minyak tuna betul-betul kering supaya adunan mayo pekat dan tak membuatkan roti Gardenia lembik berair."
-  },
-  {
-    id: "nasi-bujang-telur-kicap",
-    name: "Nasi Bujang Telur Mata Kicap Cili Padi",
-    category: "maggi",
-    categoryLabel: "🍜 Geng Maggi & Nasi Impit",
-    time: "4 minit",
-    gear: "1 Kuali Goreng",
-    bannerIcon: "🍳",
-    image: "images/nasi_bujang.jpg",
-    bannerGradient: "linear-gradient(135deg, #b45309 0%, #451a03 100%)",
-    desc: "Nasi panas-panas ditimpa telur mata tepi garing keemasan dengan kuning cair meletup, disiram kicap manis tebal dan ketukan cili padi perah limau. Menu legend penyelamat lapar 3 pagi!",
-    vibe: "Kuning telur meleleh, kicap manis pedas masam terangkat",
-    cravingCall: "Lapar tahap gaban tapi malas masak rumit — nak nasi telur kicap terpaling nikmat.",
-    pantryTags: ["nasi", "telur"],
-    ingredients: [
-      "1 mangkuk nasi putih panas",
-      "1 biji telur segar",
-      "2 sudu besar kicap manis tebal (Kicap Kipas Udang)",
-      "3 biji cili padi (ketuk / hiris)",
-      "1/2 biji limau kasturi",
-      "Minyak untuk menggoreng"
-    ],
-    steps: [
-      "Panaskan minyak agak banyak dalam kuali sampai berasap sikit.",
-      "Pecahkan telur, goreng api besar sampai tepi garing garing kecoklatan tapi kuning telur masih goyang.",
-      "Angkat telur dan letakkan terus di atas nasi putih panas.",
-      "Siram kicap manis tebal, tabur hirisan cili padi dan perah limau kasturi di atas telur. Gaul suap terus!"
-    ],
-    chefTip: "Guna minyak betul-betul panas masa goreng telur supaya tepi telur jadi garing 'crispy lace' sementara kuning kat tengah kekal meleleh."
-  },
-  {
-    id: "nasi-goreng-butter-egg",
-    name: "Nasi Goreng Mentega Telur Goyang (5 Minit)",
-    category: "maggi",
-    categoryLabel: "🍜 Geng Maggi & Nasi Impit",
-    time: "5 minit",
-    gear: "1 Kuali Goreng",
-    bannerIcon: "🧈",
-    image: "images/nasi_goreng_butter.jpg",
-    bannerGradient: "linear-gradient(135deg, #eab308 0%, #854d0e 100%)",
-    desc: "Nasi sejuk ditumis kuali dengan mentega wangi, bawang putih cincang dan lada hitam tumbuk, dihidang bersama telur goyang di atas. Harum berlemak zero perasa rumit!",
-    vibe: "Aroma mentega wangi berasap, lembut gurih berlada",
-    cravingCall: "Ada nasi sejuk baki semalam, nak tumis wangi-wangi dengan mentega sekejap.",
-    pantryTags: ["nasi", "telur", "mentega", "bawang"],
-    ingredients: [
-      "1 mangkuk nasi sejuk (leraikan)",
-      "1 sudu besar mentega tulen / Planta",
-      "2 ulas bawang putih (cincang)",
-      "1 biji telur",
-      "1/2 sudu teh serbuk lada hitam",
-      "Secubit garam & daun bawang"
-    ],
-    steps: [
-      "Cairkan mentega dalam kuali, tumis bawang putih hingga kekuningan dan berbau wangi.",
-      "Masukkan nasi sejuk, garam dan lada hitam. Kacau kilat api besar 2 minit hingga nasi sebati beraroma mentega.",
-      "Tolakkan nasi ke tepi kuali, pecahkan telur di ruang kosong. Biar telur separa masak, baru kuis gaul dengan nasi.",
-      "Angkat dan tabur sedikit lada hitam ekstra."
-    ],
-    chefTip: "Guna nasi sejuk dari peti ais supaya butiran nasi berderai cantik dan serap mentega tanpa jadi lekit."
   },
   {
     id: "maggi-goreng-basah",
@@ -2085,7 +2027,8 @@ const RECIPES = [
     "pantryTags": [
       "daging",
       "roti",
-      "telur"
+      "telur",
+      "bakedbeans"
     ],
     "ingredients": [
       "150g Daging kisar Ramly (ditoskan minyaknya)",
@@ -2293,7 +2236,8 @@ const RECIPES = [
     "pantryTags": [
       "telur",
       "roti",
-      "mentega"
+      "mentega",
+      "bakedbeans"
     ],
     "ingredients": [
       "1-2 biji telur ayam",
@@ -2380,41 +2324,6 @@ const RECIPES = [
       "Tutup api, renjis beberapa titik minyak bijan dan lada sulah. Hidang panas berasap!"
     ],
     "chefTip": "Jangan tuang telur masa kuah tengah mendidih buak-buak besar — kecilkan api dulu dan kacau laju supaya telur tak berketul kasar macam telur rebus."
-  },
-  {
-    "id": "nasi-jagung-butter-wangi",
-    "name": "Nasi Jagung Butter Wangi Rice Cooker",
-    "category": "nasi",
-    "categoryLabel": "🍚 Geng Nasi & Karbo",
-    "time": "15 minit",
-    "gear": "Periuk Nasi (Rice Cooker)",
-    "bannerIcon": "🍚",
-    "image": "images/nasi_jagung_butter.jpg",
-    "bannerGradient": "linear-gradient(135deg, #f59e0b 0%, #b45309 100%)",
-    "desc": "Beras dimasak bersama sebutir-butir jagung manis, sebuku mentega wangi dan secubit stok ayam di dalam rice cooker. Nasi kuning berkilat harum, manis berlemak, ratah begitu sahaja pun dah terangkat!",
-    "vibe": "Aroma wangi mentega menembusi segenap ruang dapur, nasi gebu bersalut jus jagung manis.",
-    "cravingCall": "Bosan nasi putih kosong, nak nasi berperisa yang wangi mewah tapi cuma campak semua dalam rice cooker.",
-    "pantryTags": [
-      "jagung",
-      "mentega",
-      "nasi"
-    ],
-    "ingredients": [
-      "2 cawan beras (dibersihkan macam biasa)",
-      "1 tin jagung manis (toskan air)",
-      "1-2 sudu besar mentega / Planta wangi",
-      "1/2 kiub pati ayam (dihancurkan)",
-      "Air secukupnya mengikut sukatan beras biasa",
-      "Secubit garam halus"
-    ],
-    "steps": [
-      "Masukkan beras yang dah dibasuh dan air mengikut sukatan memasak nasi biasa ke dalam periuk rice cooker.",
-      "Masukkan jagung manis, hancuran kiub pati ayam, secubit garam dan letak mentega di atas beras.",
-      "Kacau sedikit bagi sebati, tutup periuk dan tekan butang Cook.",
-      "Bila butang bertukar ke Warm, buka penutup dan gembur-gemburkan nasi perlahan-lahan dengan senduk supaya mentega dan jagung rata.",
-      "Senduk ke dalam pinggan, makan panas-panas bersama telur mata atau lauk kegemaran!"
-    ],
-    "chefTip": "Mentega yang mencair bersama kanji beras semasa mendidih mengelakkan butiran nasi daripada melekat dan memberi kilauan emas yang sangat menyelerakan!"
   },
   {
     "id": "puding-jagung-kastard",
@@ -2551,7 +2460,7 @@ const RECIPES = [
     "desc": "Sisa mashed potato kelmarin dibentuk jadi batang kroket, diguli oat kisar dan celup telur, kemudian dibakar air fryer dengan semburan minyak nipis. Luar rangup keemasan, dalam lembut berlemak kentang \u2014 tanpa goreng rendam minyak.",
     "vibe": "Kulit oat garing keemasan, inti kentang lemak lembut cair di lidah",
     "cravingCall": "Ada mashed potato lebihan semalam sayang nak buang, nak ubah jadi snek garing tapi taknak repot goreng minyak banyak.",
-    "pantryTags": ["kentang", "telur"],
+    "pantryTags": ["kentang", "telur", "oat"],
     "ingredients": [
       "1-2 cawan mashed potato lebihan (sejuk peti sejuk supaya mudah dibentuk)",
       "1/2 cawan oat penuh (dikisar kasar jadi serbuk)",
@@ -2581,7 +2490,7 @@ const RECIPES = [
     "desc": "Pisang ranum dilenyek, digaul bersama oat penuh, telur dan sedikit susu, kemudian dikukus sehingga jadi puding gebu manis semula jadi. Zero gula halus, zero tepung kasar \u2014 dessert sihat yang tetap mengenyangkan.",
     "vibe": "Manis pisang semula jadi, tekstur oat kenyal mengenyang, bau wangi bila dibuka penutup pengukus",
     "cravingCall": "Nak dessert lembut manis tapi hati kecik tahu ia tinggi gula. Cari versi sihat yang tetap sedap dan tak buat rasa bersalah.",
-    "pantryTags": ["pisang", "telur", "nasi"],
+    "pantryTags": ["pisang", "telur", "oat"],
     "ingredients": [
       "2 biji pisang ranum (dilenyek lumat \u2014 makin hitam kulit, makin manis)",
       "1 cawan oat penuh (rolled oats, dikisar kasar kalau suka halus)",
@@ -2612,7 +2521,7 @@ const RECIPES = [
     "desc": "Keledek oranye dilek halus jadi bahan utama (bukan susu), digaul bersama telur dan oat kisar kemudian dikukus sampai SET PADU. Jadi blok pejal yang boleh diiris kiub dan dipegang \u2014 manis bumi semula jadi ubi, tanpa setitik gula.",
     "vibe": "Padat berisi, manis tanah keledek asli, wangi kukusan dan gebu bila digigit",
     "cravingCall": "Nak puding yang betul-betul ada isi dan mengenyangkan \u2014 bukan cuma susu beku \u2014 tapi tetap pejal boleh potong kiub.",
-    "pantryTags": ["ubi", "telur", "tepung"],
+    "pantryTags": ["ubi", "telur", "tepung", "oat"],
     "ingredients": [
       "2 cawan keledek/ubi rebus (dilenyek halus sampai sejuk)",
       "2 biji telur",
@@ -2842,6 +2751,7 @@ const RECIPES = [
     "vibe": "Sejuk rangup berair, masam manis ringan, nafas terasa bersih",
     "cravingCall": "Nak sesuatu fresh dan renyah dalam pinggan untuk melunakkan menu berat, tanpa rasa bersalah.",
     "pantryTags": ["sayur", "salad", "bawang", "susu"],
+    "kidFriendly": true,
     "ingredients": [
       "1 timun besar (dihiris bulat nipis atau dikiub)",
       "2 biji tomato (dipotong)",
@@ -2849,16 +2759,16 @@ const RECIPES = [
       "3 sudu besar yoghurt plain tanpa gula",
       "1 sudu kecil jus limau nipis, secubit garam & lada",
       "Daun ketumbar / daun pudina",
-      "Pilihan: serbuk cili atau paprika untuk taburan"
+      "Pilihan: serbuk cili atau paprika untuk taburan (skip untuk anak)"
     ],
     "steps": [
       "Tabur sedikit garam pada hirisan timun, perap 5 minit kemudian toskan airnya.",
       "Kacau yoghurt + jus limau + garam + lada sampai jadi dressing licin.",
       "Gaul timun, tomato dan bawang dengan dressing, tekan lembut supaya rasa masuk.",
       "Sejukkan 5 minit dalam peti (atau hidang terus kalau tak tahan).",
-      "Tabur daun ketumbar / pudina dan sedikit serbuk cili sebelum hidang."
+      "Tabur daun ketumbar / pudina. Untuk dewasa, boleh tabur sedikit serbuk cili selepas bahagian anak diasingkan."
     ],
-    "chefTip": "Toskan air timun selepas digaram = kunci salad tidak berair dan dressing tidak cair. Tiada yoghurt? Guna 1 sudu kecil minyak zaitun + limau nipis + setitik madu, sama sedap dan lebih ringan."
+    "chefTip": "Toskan air timun selepas digaram = kunci salad tidak berair dan dressing tidak cair. Untuk anak 3+ tahun, skip serbuk cili — timun segar + yoghurt plain memang sedap sejuk. Tiada yoghurt? Guna 1 sudu kecil minyak zaitun + limau nipis + setitik madu."
   },
   {
     "id": "salad-buah-yogurt-madu",
@@ -2937,7 +2847,7 @@ const RECIPES = [
     "desc": "Kacang lentis direneh dengan kunyit, halia dan bawang sampai lembut dan pekat, kemudian disiram tempering bawang putih, cili kering dan daun kari bergoreng. Protein tumbuhan paling murah yang mengenyangkan macam makan daging.",
     "vibe": "Pekat lembut keemasan, wangi daun kari & kunyit, masin gurih menenangkan",
     "cravingCall": "Nak lauk berisi yang bukan daging dan bukan goreng, tapi tetap buat kenyang lama dan puas hati.",
-    "pantryTags": ["kacang", "bawang", "nasi", "roti"],
+    "pantryTags": ["kacang", "bawang", "roti"],
     "ingredients": [
       "1 cawan kacang lentis merah/kuning (dibasuh & ditoskan)",
       "4 cawan air",
@@ -3134,22 +3044,23 @@ const RECIPES = [
     "vibe": "Kuning lembap keemasan, putih gebu, sejuk dari peti ais, tabur kicap/lada hitam je",
     "cravingCall": "Perut keroncongan pukul 11 tapi ko tak nak masak dan tak nak buka pek goreng-goreng.",
     "pantryTags": ["telur"],
+    "kidFriendly": true,
     "ingredients": [
-      "6 biji telur gred A/B (suhu bilik lebih baik — kurang retak)",
+      "6 biji telur ayam gred A/B (atau 10-12 biji telur puyuh untuk anak kecil)",
       "Air secukupnya untuk tenggelam semua telur",
       "1 mangkuk air ais (kejutan selepas rebus)",
-      "Kicap cair / kicap masin untuk cicah",
+      "Kicap cair / kicap manis untuk cicah",
       "Lada sulah putih & sedikit garam",
-      "Pilihan: serbuk cili atau sambal tumis nipis untuk kuah"
+      "Pilihan dewasa: serbuk cili atau sambal tumis nipis"
     ],
     "steps": [
       "Susun telur dalam periuk, tuang air sejuk sampai tenggelam 2cm atasnya. Jangan keluar dari peti ais terus — biar suhu bilik dulu 10 minit supaya tak retak.",
-      "Didihkan atas api sederhana, sebaik mula mendidih kecilkan api dan Reneh TEPAT 9 minit (masa mula kira bila air dah berbuih).",
-      "Sementara tunggu, sediakan mangkuk air ais. Angkat telur 9 minit dan masuk terus dalam ais — 5 minit. Ini yang stop kuning jadi hijau kelabu.",
-      "Ketek kulit bawah air mengalir (retakkan semua permukaan, baru kupas licin).",
-      "Susun dalam bekas bertutup, simpan peti ais bahagian atas. Tahan 4-5 hari. Grab 2 biji masa lapar, tabur lada sulah dan cicah kicap."
+      "Didihkan atas api sederhana, sebaik mula mendidih kecilkan api dan reneh 9 minit (kuning lembap dewasa) atau 11–12 minit penuh untuk anak kecil (telur puyuh cukup 4–5 minit).",
+      "Sementara tunggu, sediakan mangkuk air ais. Angkat telur dan masuk terus dalam ais — 5 minit supaya mudah kupas.",
+      "Ketuk kulit bawah air mengalir, kupas licin dan simpan dalam bekas bertutup (tahan 4–5 hari).",
+      "Untuk anak, potong kecil / belah empat (tanpa cili) sebagai snek protein sebelum keluar makan atau waktu malam."
     ],
-    "chefTip": "9 minit dari air mendidih = kuning lembap tak berkapur. 12 minit baru jadi telur rebus penuh. Kalau ko memang benci kuning cair, 11 minit cukup — tapi jangan lebih 13, kalau tidak belerang naik dan kuning jadi hijau serta bau."
+    "chefTip": "9 minit = kuning lembap, 11–12 minit = telur rebus penuh (lebih selamat untuk anak 3+ tahun; potong kecil sebelum makan atau guna telur puyuh rebus 4–5 minit yang lebih comel dan senang kunyah)."
   },
   {
     "id": "shakshuka-telur-tomato",
@@ -3232,20 +3143,21 @@ const RECIPES = [
       "salad",
       "bawang"
     ],
+    "kidFriendly": true,
     "ingredients": [
       "1-2 batang timun Jepun (simpan dalam peti sejuk dulu)",
       "1-2 ulas bawang putih (cincang halus)",
       "1 sudu kecil minyak bijan tulen",
       "1 sudu kecil kicap cair (atau secubit garam)",
-      "1/2 sudu kecil biji bijan sangai / cili flakes (pilihan)"
+      "1/2 sudu kecil biji bijan sangai (pilihan cili flakes untuk dewasa sahaja)"
     ],
     "steps": [
       "Letak timun Jepun sejuk atas papan pemotong, ketuk permukaan dengan belakang pisau lebar atau lesung batu perlahan-lahan sampai merekah berderai (jangan hancur lumat).",
       "Patah-patahkan atau potong kasar serong — permukaan merekah yang tak rata ni rahsia sos minyak bijan meresap masuk sampai ke dalam.",
       "Masukkan timun ke dalam mangkuk, masukkan bawang putih cincang, kicap cair, dan minyak bijan.",
-      "Gaul rata 10 saat, tabur bijan sangai atau cili flakes. Terus makan sejuk-sejuk — rangupnya tak boleh bincang!"
+      "Gaul rata 10 saat, tabur bijan sangai (asingkan bahagian anak sebelum letak cili flakes). Terus makan sejuk-sejuk — rangupnya tak boleh bincang!"
     ],
-    "chefTip": "Jangan potong timun guna pisau potong lurus rata. Ketuk bagi merekah (smashed) — permukaan kasar yang merekah tu perangkap minyak bijan & kicap supaya setiap gigitan rasa bersalut sedap."
+    "chefTip": "Jangan potong timun guna pisau potong lurus rata. Ketuk bagi merekah (smashed) — permukaan kasar yang merekah tu perangkap minyak bijan & kicap. Kalau untuk anak 3+ tahun, guna timun tanpa cili flakes."
   },
   {
     "id": "ice-plant-kristal-sejuk",
@@ -3348,7 +3260,7 @@ const RECIPES = [
     "time": "3 minit",
     "gear": "1 Mug & Microwave / Periuk Kecil",
     "bannerIcon": "🥣",
-    "image": "",
+    "image": "src/assets/images/nestum_susu_pisang_1797317220283.jpg",
     "bannerGradient": "linear-gradient(135deg, #fde68a 0%, #b45309 100%)",
     "desc": "Nestum Original (bukan 3-in-1) dimasak dengan susu panas sampai pekat berkrim, kemudian digaul dengan pisang masak yang dilenyek. Kita tak tambah gula pasir — manis datang dari pisang. Minuman bijirin panas yang lembut dan mengenyangkan sebelum tidur.",
     "vibe": "Panas, lembut, manis pisang semula jadi, wangi bijirin sangai",
@@ -3381,7 +3293,7 @@ const RECIPES = [
     "time": "10 minit",
     "gear": "Air Fryer / Kuali Leper",
     "bannerIcon": "🫘",
-    "image": "",
+    "image": "src/assets/images/tempe_goreng_kunyit_1797316944705.jpg",
     "bannerGradient": "linear-gradient(135deg, #f59e0b 0%, #78350f 100%)",
     "desc": "Tempe hiris nipis diperap kunyit, garam dan bawang putih, kemudian digoreng air fryer sampai rangup keemasan. Protein soya murah yang siap dalam 10 minit — makan dengan nasi panas atau cicah kicap/sambal.",
     "vibe": "Rangup luar, lembut dalam, wangi kunyit",
@@ -3414,7 +3326,7 @@ const RECIPES = [
     "time": "10 minit",
     "gear": "Air Fryer / Kuali Leper",
     "bannerIcon": "🥟",
-    "image": "",
+    "image": "src/assets/images/tauhu_bergedil_1797316946462.jpg",
     "bannerGradient": "linear-gradient(135deg, #d97706 0%, #78350f 100%)",
     "desc": "Tauhu bergedil (guna tauhu pok coklat berongga yang disumbat kentang lenyek berempah atau pek frozen sedia ada) dibakar dalam Air Fryer sampai kulit luarnya garing berkerak dan isi kentangnya panas gebu. Wajib banjir dengan sambal kicap cili padi bawang putih.",
     "vibe": "Kulit tauhu pok garing krup-krap, inti kentang empuk wangi bawang goreng, sambal kicap pedas manis",
@@ -3442,7 +3354,7 @@ const RECIPES = [
     "time": "8 minit",
     "gear": "Air Fryer",
     "bannerIcon": "🧆",
-    "image": "",
+    "image": "src/assets/images/tauhu_pok_telur_1797317221590.jpg",
     "bannerGradient": "linear-gradient(135deg, #f59e0b 0%, #92400e 100%)",
     "desc": "Poket tauhu pok coklat digunting muncungnya, kemudian dituang bancuhan telur pukul bersama hirisan bawang, sosej atau daging kisar, dan dibakar dalam Air Fryer. Luar garing macam keropok, dalam penuh telur gebu berempah.",
     "vibe": "Garing kenyal di luar, telur gebu berempah penuh di dalam, zero bau tauhu putih",
@@ -3472,7 +3384,7 @@ const RECIPES = [
     "time": "5 minit",
     "gear": "Air Fryer",
     "bannerIcon": "🔥",
-    "image": "",
+    "image": "src/assets/images/tauhu_pok_crispy_1797317754371.jpg",
     "bannerGradient": "linear-gradient(135deg, #fbbf24 0%, #b45309 100%)",
     "desc": "Tauhu pok coklat digunting tiga segi kecil, digaul secubit serbuk kari atau lada sulah dan dibakar 5 minit dalam Air Fryer. Teksturnya bertukar jadi kudapan super rangup krup-krap macam keropok kulit.",
     "vibe": "Krup-krap ringan, wangi rempah kari, sedap cicah sos cili atau sambal kicap",
@@ -3500,7 +3412,7 @@ const RECIPES = [
     "time": "3 minit",
     "gear": "1 Mug & Air Panas / Microwave",
     "bannerIcon": "🥣",
-    "image": "",
+    "image": "src/assets/images/nestum_telur_goyang_1797316947810.jpg",
     "bannerGradient": "linear-gradient(135deg, #facc15 0%, #a16207 100%)",
     "desc": "Siapa sangka Nestum Original boleh jadi bubur savoury? Bancuh Nestum dengan air mendidih sampai kembang pekat, titikkan kicap cair, lada sulah dan minyak bijan, kemudian pecahkan sebiji telur separuh masak di atasnya. Rasa lemak masin persis bubur ayam ekspres!",
     "vibe": "Panas berlemak masin, kuning telur cair meleleh gaul bijirin lembut, siap 3 minit",
@@ -3529,7 +3441,7 @@ const RECIPES = [
     "time": "3 minit",
     "gear": "1 Mangkuk & Air Panas / Microwave",
     "bannerIcon": "🍞",
-    "image": "",
+    "image": "src/assets/images/roti_banjir_nestum_1797317220963.jpg",
     "bannerGradient": "linear-gradient(135deg, #fef08a 0%, #ca8a04 100%)",
     "desc": "Dua keping roti putih dikoyak-koyak masuk dalam mangkuk, kemudian dicurah bancuhan susu panas dan Nestum Original yang pekat wangi. Roti menyerap kuah susu bijirin sampai jadi lembut gebu — suap panas-panas terus mengantuk.",
     "vibe": "Roti lembut lencun susu panas, wangi kepingan Nestum, comfort food zaman sekolah",
@@ -3557,7 +3469,7 @@ const RECIPES = [
     "time": "2 minit",
     "gear": "1 Pinggan & Garpu (Tanpa Masak)",
     "bannerIcon": "🍌",
-    "image": "",
+    "image": "src/assets/images/pisang_salut_nestum_1797317754984.jpg",
     "bannerGradient": "linear-gradient(135deg, #fde047 0%, #eab308 100%)",
     "desc": "Pisang masak ranum dihiris atau dilenyek kasar dengan garpu, kemudian ditabur tebal dengan kepingan Nestum Original kering. Manis semula jadi pisang yang melekit memegang kepingan Nestum yang rangup krup-krap — zero masak, zero gula tambahan.",
     "vibe": "Lembut manis pisang bertemu krup-krap bijirin Nestum wangi, siap 2 minit tanpa api",
@@ -3583,7 +3495,7 @@ const RECIPES = [
     "time": "10 minit",
     "gear": "Air Fryer + 1 Kuali Kecil",
     "bannerIcon": "🫘",
-    "image": "",
+    "image": "src/assets/images/tempe_bilis_kicap_1797317221556.jpg",
     "bannerGradient": "linear-gradient(135deg, #d97706 0%, #451a03 100%)",
     "desc": "Tempe hiris nipis dan segenggam ikan bilis digaringkan dulu dalam Air Fryer (jimat minyak & tak meletup), kemudian digaul kilat 1 minit dalam kuali bersama bawang merah hiris, cili padi dan kicap manis sehingga bersalut berkilat.",
     "vibe": "Rangup masin bilis, kenyal gurih tempe, manis pedas kicap bawang",
@@ -3612,7 +3524,7 @@ const RECIPES = [
     "time": "10 minit",
     "gear": "Air Fryer & Lesung / Mangkuk",
     "bannerIcon": "🌶️",
-    "image": "",
+    "image": "src/assets/images/tempe_penyet_sambal_1797316946587.jpg",
     "bannerGradient": "linear-gradient(135deg, #ef4444 0%, #78350f 100%)",
     "desc": "Tempe potong tebal diperap kunyit garam dan dibakar dalam Air Fryer sampai luar garing dan dalam masih empuk berasap, kemudian dipenyet kasar di atas sambal gesek cili padi bawang putih dan perahan limau kasturi.",
     "vibe": "Pedas berapi wangi bawang putih & limau, tempe panas empuk serap sambal",
@@ -3640,7 +3552,7 @@ const RECIPES = [
     "time": "6 minit",
     "gear": "1 Kuali Leper",
     "bannerIcon": "🍳",
-    "image": "",
+    "image": "src/assets/images/telur_dadar_tempe_1797317221442.jpg",
     "bannerGradient": "linear-gradient(135deg, #f59e0b 0%, #b45309 100%)",
     "desc": "Tempe dihiris nipis macam batang mancis, digoreng garing sekejap dengan bawang dan cili, kemudian dicurah bancuhan 2 biji telur pukul. Hasilnya telur dadar tebal yang penuh tekstur kacang tempe — makan ratah cicah sos/kicap pun dah kenyang.",
     "vibe": "Tepi telur garing berenda, dalam penuh kepingan tempe kenyal gurih, tinggi protein",
@@ -3668,7 +3580,7 @@ const RECIPES = [
     "time": "4 minit",
     "gear": "1 Kuali Kecil / Air Fryer",
     "bannerIcon": "🐟",
-    "image": "",
+    "image": "src/assets/images/bilis_bawang_limau_1797317222860.jpg",
     "bannerGradient": "linear-gradient(135deg, #fb923c 0%, #9a3412 100%)",
     "desc": "Lauk legenda penyelamat dapur bujang: segenggam ikan bilis digoreng garing, digaul dengan hirisan bawang besar yang manis layu dan cili padi ketuk, kemudian diperah asam limau kasturi masa masih berasap. Makan dengan nasi panas dan kicap memang tak pandang kiri kanan.",
     "vibe": "Masin rangup bilis, manis bawang layu, pedas masam limau kasturi pembuka selera",
@@ -3697,7 +3609,7 @@ const RECIPES = [
     "time": "2 minit",
     "gear": "1 Mangkuk & Sudu (Tanpa Masak)",
     "bannerIcon": "🥫",
-    "image": "",
+    "image": "src/assets/images/tuna_bawang_limau_1797317755801.jpg",
     "bannerGradient": "linear-gradient(135deg, #38bdf8 0%, #0369a1 100%)",
     "desc": "Buka setin tuna (dalam air mineral atau minyak zaitun), toskan dan gaul terus dengan hirisan bawang merah segar, cili padi dan perahan jus limau nipis tanpa setitik mayonis. Lauk protein tinggi yang segar, masam-pedas macam kerabu tuna ekspres.",
     "vibe": "Segar masam-pedas, tinggi protein bersih, zero kuali dan zero minyak goreng",
@@ -3726,7 +3638,7 @@ const RECIPES = [
     "time": "10 minit",
     "gear": "1 Periuk Kecil",
     "bannerIcon": "🍢",
-    "image": "",
+    "image": "src/assets/images/nasi_impit_kuah_sate_1797316947166.jpg",
     "bannerGradient": "linear-gradient(135deg, #d97706 0%, #7c2d12 100%)",
     "desc": "Nasi impit lembut dipotong dadu, disiram kuah sate pekat daripada mentega kacang, kicap manis dan sedikit cili boh. Tak perlu satay, daging atau rempah rumit — kuah berkrim siap dalam 10 minit dengan satu periuk kecil.",
     "vibe": "Kuah sate pekat manis pedas, nasi impit empuk, panas-panas",
@@ -3760,7 +3672,7 @@ const RECIPES = [
     "time": "2 minit",
     "gear": "1 Mangkuk & Sudu (Tanpa Masak)",
     "bannerIcon": "🍨",
-    "image": "",
+    "image": "src/assets/images/yogurt_pisang_1797316948005.jpg",
     "bannerGradient": "linear-gradient(135deg, #fef08a 0%, #eab308 100%)",
     "desc": "Yogurt plain sejuk dimakan bersama hirisan pisang masak. Dua bahan je, zero masak, siap dalam 2 minit — protein & kalsium yogurt + kalium & serat pisang.",
     "vibe": "Sejuk, lembut berkrim, manis semula jadi pisang",
@@ -3779,6 +3691,525 @@ const RECIPES = [
       "Makan terus sejuk — tak perlu gula, madu atau masak."
     ],
     "chefTip": "Guna yogurt plain tanpa gula; kalau yogurt berperisa, rasa manis datang dari gula tambahan. Pisang masak (berangan / cavendish) dah cukup manis. Nak lagi sejuk, sejukkan yogurt & pisang 10 minit dulu."
+  },
+  {
+    "id": "biskut-oat-pisang-air-fryer",
+    "name": "Biskut Oat Pisang Rangup Lembut (2 Bahan, Air Fryer)",
+    "category": "kudap",
+    "categoryLabel": "🍟 Geng Kudap & Goreng",
+    "time": "10 minit",
+    "gear": "Air Fryer",
+    "bannerIcon": "🍪",
+    "image": "src/assets/images/biskut_oat_pisang_1797320183376.jpg",
+    "bannerGradient": "linear-gradient(135deg, #f59e0b 0%, #92400e 100%)",
+    "desc": "Pisang ranum dilenyek dan digaul bersama oat penuh, dibentuk bulat leper dan dibakar 8 minit dalam Air Fryer. Tepi rangup ringan, tengah kenyal lembut tanpa setitik minyak atau gula tambahan — snek malam kegemaran budak 3 tahun.",
+    "vibe": "Tepi garing ringan, dalam lembut kenyal manis pisang semula jadi",
+    "cravingCall": "Nak biskut sihat untuk anak kunyah malam tanpa gula putih, mentega atau tepung.",
+    "pantryTags": ["pisang", "oat"],
+    "kidFriendly": true,
+    "ingredients": [
+      "1 biji pisang masak ranum (saiz besar)",
+      "3/4 cawan oat penuh / rolled oat",
+      "Pilihan: secubit kayu manis atau kismis cincang halus"
+    ],
+    "steps": [
+      "Lenyek pisang dalam mangkuk sampai lumat menggunakan garpu.",
+      "Masukkan oat dan gaul rata sehingga menjadi adunan pekat yang boleh dibentuk (biarkan 2 minit supaya oat serap lembap pisang).",
+      "Sudukan di atas kertas parchment dalam bakul Air Fryer dan tekan leper menjadi kepingan biskut kecil.",
+      "Bakar pada suhu 170°C selama 8–10 minit sehingga tepi keemasan. Sejukkan 2 minit sebelum diberi kepada anak."
+    ],
+    "chefTip": "Guna pisang yang betul-betul masak berbintik hitam supaya biskut manis semula jadi tanpa perlu tambah gula atau madu."
+  },
+  {
+    "id": "stik-keledek-air-fryer",
+    "name": "Stik Keledek Bakar Air Fryer (Sweet Potato Fries)",
+    "category": "lenyek",
+    "categoryLabel": "🥔 Geng Lenyek & Empuk",
+    "time": "12 minit",
+    "gear": "Air Fryer",
+    "bannerIcon": "🍠",
+    "image": "src/assets/images/stik_keledek_airfryer_1797320183909.jpg",
+    "bannerGradient": "linear-gradient(135deg, #fb923c 0%, #9a3412 100%)",
+    "desc": "Ubi keledek dipotong jejari tebal macam fries, disapu sedikit minyak zaitun/masak dan dibakar dalam Air Fryer. Luar keemasan garing lembut, dalam manis berkrim — anak 3 tahun senang pegang makan sendiri tanpa garam berlebihan.",
+    "vibe": "Manis karamel semula jadi, luar garing nipis, dalam lembut gebu",
+    "cravingCall": "Anak nak makan fries tapi tak mahu kentang goreng segera tinggi garam.",
+    "pantryTags": ["ubi"],
+    "kidFriendly": true,
+    "ingredients": [
+      "1 biji ubi keledek saiz sederhana (kupas & potong jejari tebal)",
+      "1 sudu kecil minyak zaitun / minyak masak",
+      "Secubit kecil garam halus (boleh skip untuk anak kecil)"
+    ],
+    "steps": [
+      "Potong keledek menjadi jejari tebal saiz jari supaya senang dipegang dan tidak terlalu keras.",
+      "Gaul rata dengan 1 sudu kecil minyak (dan secubit garam jika mahu).",
+      "Susun satu lapisan dalam Air Fryer dan bakar pada suhu 180°C selama 10–12 minit, goncang bakul separuh masa.",
+      "Angkat apabila luar keemasan dan dalam empuk bila dicucuk garpu. Boleh cicah yogurt plain."
+    ],
+    "chefTip": "Potong saiz seragam supaya semua stik masak sekata; keledek oren lebih manis dan cepat empuk untuk budak."
+  },
+  {
+    "id": "bebola-kentang-telur-air-fryer",
+    "name": "Bebola Kentang Telur Rangup (Mini Tater Bites)",
+    "category": "kudap",
+    "categoryLabel": "🍟 Geng Kudap & Goreng",
+    "time": "12 minit",
+    "gear": "Air Fryer",
+    "bannerIcon": "🥔",
+    "image": "src/assets/images/bebola_kentang_telur_1797320182793.jpg",
+    "bannerGradient": "linear-gradient(135deg, #fbbf24 0%, #b45309 100%)",
+    "desc": "Kentang rebus dilenyek bersama kuning telur, lobak merah parut halus dan sedikit oat/tepung, digentel menjadi bebola kecil dan dibakar Air Fryer. Luar rangup garing, dalam lembut berkrim — memang kegemaran anak kecil.",
+    "vibe": "Saiz sekali suap, luar rangup keemasan, dalam empuk manis kentang & lobak",
+    "cravingCall": "Nak snek berkanji rangup di luar tapi empuk di dalam yang anak 3 tahun boleh kunyah dengan gembira.",
+    "pantryTags": ["kentang", "telur", "sayur"],
+    "kidFriendly": true,
+    "ingredients": [
+      "2 biji kentang (rebus empuk atau microwave sampai lembut)",
+      "1 biji telur (atau kuning telur sahaja untuk lebih lembut)",
+      "2 sudu besar lobak merah diparut halus",
+      "2 sudu besar oat kisar / tepung gandum untuk ikat bentuk",
+      "Secubit garam & sedikit minyak untuk semburan"
+    ],
+    "steps": [
+      "Lenyek kentang yang dah empuk bersama lobak merah parut, telur, oat/tepung dan secubit garam.",
+      "Gentel menjadi bebola kecil saiz guli besar (sekali suap untuk anak).",
+      "Susun dalam bakul Air Fryer dan sapu/sembur sedikit minyak di permukaan.",
+      "Bakar pada suhu 180°C selama 10–12 minit sehingga keemasan garing di luar."
+    ],
+    "chefTip": "Jika adunan agak lembik untuk digentel, tambah 1 sudu oat kisar atau sejukkan 5 minit dalam peti ais sebelum dibakar."
+  },
+  {
+    "id": "egg-muffin-sayur-mini",
+    "name": "Egg Muffin Sayur & Jagung Mini (Air Fryer / Kukus)",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "10 minit",
+    "gear": "Air Fryer / Pengukus + Cawan Kertas",
+    "bannerIcon": "🧁",
+    "image": "src/assets/images/egg_muffin_sayur_1797320184469.jpg",
+    "bannerGradient": "linear-gradient(135deg, #facc15 0%, #ca8a04 100%)",
+    "desc": "Telur dipukul bersama susu, butir jagung manis dan lobak parut halus, kemudian dibakar dalam cawan muffin kertas selama 8 minit. Kembang gebu macam kek mini savoury — protein & sayur lengkap dalam satu genggaman anak.",
+    "vibe": "Gebu lembut macam kek telur, manis jagung dan berwarna-warni tarik perhatian anak",
+    "cravingCall": "Susah nak suruh anak makan sayur dan telur biasa — tukar jadi bentuk muffin mini yang comel!",
+    "pantryTags": ["telur", "jagung", "sayur", "susu"],
+    "kidFriendly": true,
+    "ingredients": [
+      "3 biji telur",
+      "2 sudu besar susu UHT",
+      "3 sudu besar jagung manis tin (toskan air)",
+      "2 sudu besar lobak merah parut halus / bayam cincang",
+      "Secubit kecil garam"
+    ],
+    "steps": [
+      "Pukul telur bersama susu dan secubit kecil garam hingga sebati.",
+      "Masukkan jagung manis dan lobak parut ke dalam cawan kertas muffin atau mangkuk silikon kecil.",
+      "Tuangkan bancuhan telur hingga 3/4 penuh.",
+      "Bakar dalam Air Fryer 160°C selama 8–10 minit (atau kukus 10 minit) hingga kembang dan set di tengah."
+    ],
+    "chefTip": "Guna suhu sederhana 160°C supaya egg muffin naik gebu lembut tanpa hangus di bahagian atas."
+  },
+  {
+    "id": "roti-gulung-pisang-bakar",
+    "name": "Roti Gulung Pisang Bakar Air Fryer",
+    "category": "roti",
+    "categoryLabel": "🍞 Geng Roti Gardenia",
+    "time": "7 minit",
+    "gear": "Air Fryer / Kuali Leper",
+    "bannerIcon": "🍌",
+    "image": "src/assets/images/roti_gulung_pisang_1797320184546.jpg",
+    "bannerGradient": "linear-gradient(135deg, #fde047 0%, #d97706 100%)",
+    "desc": "Roti Gardenia digelek nipis, digulung bersama hirisan pisang masak, disapu nipis mentega dan dibakar 5 minit dalam Air Fryer. Luar rangup krup-krap keemasan, dalam penuh inti pisang suam yang manis lembut tanpa perlu coklat atau gula.",
+    "vibe": "Luar rangup berbunyi, dalam lembut manis pisang karamel semula jadi",
+    "cravingCall": "Anak nak makanan pegang yang rangup tapi roti bakar biasa nampak bosan.",
+    "pantryTags": ["roti", "pisang", "mentega"],
+    "kidFriendly": true,
+    "ingredients": [
+      "2 keping roti putih Gardenia (buang kerak tepi jika anak suka lembut)",
+      "1 biji pisang masak (belah memanjang)",
+      "1/2 sudu besar mentega / Planta (untuk sapuan nipis)"
+    ],
+    "steps": [
+      "Gelek atau tekan kepingan roti dengan gelas/sudu supaya leper nipis.",
+      "Letakkan pisang di hujung roti, gulung kemas dan tekan hujung roti supaya melekat.",
+      "Sapu lapisan mentega nipis di bahagian luar gulungan roti.",
+      "Bakar dalam Air Fryer 180°C selama 5–6 minit (atau layur atas kuali leper) sehingga garing keemasan. Potong dua sebelum hidang."
+    ],
+    "chefTip": "Potong gulungan kepada saiz gigitan kecil supaya anak 3 tahun senang pegang dan inti pisang cepat suam sebelum digigit."
+  },
+  {
+    "id": "kobis-tumis-telur-bawang",
+    "name": "Kobis Tumis Telur & Bawang Putih",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "6 minit",
+    "gear": "1 Kuali Leper",
+    "bannerIcon": "🥬",
+    "image": "src/assets/images/kobis_tumis_telur_1797323098365.jpg",
+    "bannerGradient": "linear-gradient(135deg, #22c55e 0%, #15803d 100%)",
+    "desc": "Hirisan kubis manis ditumis kilat dengan bawang putih wangi dan digaul bersama telur hancur lembut. Side dish sayur paling murah, ringan, berkhasiat dan cepat siap dalam 6 minit.",
+    "vibe": "Manis rangup kubis segar bertemu lembut telur dan wangi bawang putih",
+    "cravingCall": "Nak lauk sayur ringan tanpa kuah berat atau santan untuk lengkapkan makan malam.",
+    "pantryTags": ["sayur", "telur", "bawang"],
+    "kidFriendly": true,
+    "ingredients": [
+      "2 genggam kubis bulat (hiris nipis)",
+      "2 biji telur",
+      "3 ulas bawang putih (hiris nipis)",
+      "1 sudu kecil sos tiram / kicap cair & secubit garam",
+      "1 sudu besar minyak masak"
+    ],
+    "steps": [
+      "Panaskan 1 sudu besar minyak dalam kuali dan tumis bawang putih hingga keemasan wangi.",
+      "Masukkan hirisan kubis dan kacau atas api sederhana besar 2 minit sehingga sedikit layu tetapi masih rangup.",
+      "Tolak kubis ke tepi, pecahkan 2 biji telur dan kacau hancur sebelum digaulkan rata bersama kubis.",
+      "Perasakan dengan sedikit sos tiram/kicap cair dan garam. Angkat dan hidang panas."
+    ],
+    "chefTip": "Jangan masak kubis terlalu lama supaya kekal manis rangup semula jadi dan tidak berair."
+  },
+  {
+    "id": "brokoli-bakar-air-fryer",
+    "name": "Brokoli Bakar Bawang Putih (Air Fryer)",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "8 minit",
+    "gear": "Air Fryer",
+    "bannerIcon": "🥦",
+    "image": "src/assets/images/brokoli_bakar_airfryer_1797323100731.jpg",
+    "bannerGradient": "linear-gradient(135deg, #16a34a 0%, #14532d 100%)",
+    "desc": "Kuntum brokoli digaul dengan sedikit minyak, bawang putih cincang dan secubit garam, lalu dibakar dalam Air Fryer sehingga hujungnya garing keperangan sementara batangnya kekal lembut berjus.",
+    "vibe": "Hujung garing beraroma bawang putih panggang, batang lembut manis semula jadi",
+    "cravingCall": "Bosan sayur rebus biasa — nak side dish sayur hijau yang ada tekstur rangup.",
+    "pantryTags": ["sayur", "bawang"],
+    "kidFriendly": true,
+    "ingredients": [
+      "1 kuntum kecil brokoli (potong saiz sekali suap)",
+      "2 ulas bawang putih (cincang halus)",
+      "1 sudu kecil minyak zaitun / minyak masak",
+      "Secubit garam & lada hitam (pilihan)"
+    ],
+    "steps": [
+      "Basuh brokoli dan lap atau toskan betul-betul kering supaya ia membakar garing, bukan berwap.",
+      "Gaul brokoli dalam mangkuk bersama minyak, bawang putih cincang dan secubit garam.",
+      "Susun dalam bakul Air Fryer dan bakar pada suhu 180°C selama 7–8 minit (goncang pada minit ke-4).",
+      "Angkat apabila hujung kuntum keperangan garing dan terus makan panas-panas."
+    ],
+    "chefTip": "Pastikan brokoli kering sebelum masuk Air Fryer — lebihan air akan buat ia lembik, bukan rangup."
+  },
+  {
+    "id": "cendawan-bakar-bawang-putih",
+    "name": "Cendawan Bakar Kicap Bawang Putih (Tanpa Tepung)",
+    "category": "kudap",
+    "categoryLabel": "🍟 Geng Kudap & Goreng",
+    "time": "7 minit",
+    "gear": "Air Fryer / Kuali Leper",
+    "bannerIcon": "🍄",
+    "image": "src/assets/images/cendawan_bakar_garlic_1797323101442.jpg",
+    "bannerGradient": "linear-gradient(135deg, #a16207 0%, #451a03 100%)",
+    "desc": "Cendawan tiram atau shitake disiat atau dihiris, disapu sedikit minyak, kicap cair dan bawang putih lalu dipanggang tanpa sebarang salutan tepung. Kenyal berjus umami dan jauh lebih ringan berbanding goreng tepung.",
+    "vibe": "Kenyal berjus semula jadi, aroma umami kicap bawang putih panggang, zero tepung",
+    "cravingCall": "Nak kunyah cendawan sedap sebagai side dish ringan tanpa goreng minyak banyak.",
+    "pantryTags": ["cendawan", "bawang"],
+    "kidFriendly": true,
+    "ingredients": [
+      "150g cendawan tiram / shitake / butang (lap bersih, jangan rendam air)",
+      "2 ulas bawang putih (cincang halus)",
+      "1 sudu kecil kicap cair + 1 sudu kecil minyak masak",
+      "Hirisan daun bawang untuk taburan (pilihan)"
+    ],
+    "steps": [
+      "Siat cendawan tiram atau hiris tebal cendawan shitake/butang.",
+      "Gaul rata bersama minyak, bawang putih cincang dan kicap cair.",
+      "Bakar dalam Air Fryer 180°C selama 6–7 minit (atau panggang atas kuali tanpa minyak berlebihan) sehingga tepi keperangan.",
+      "Tabur daun bawang dan hidangkan panas sebagai snek atau side dish."
+    ],
+    "chefTip": "Jangan basuh cendawan dengan merendamnya dalam air kerana ia menyerap air macam span; cukup lap dengan tisu lembap atau bilas cepat dan perah perlahan."
+  },
+  {
+    "id": "acar-timun-lobak-segera",
+    "name": "Acar Timun & Lobak Merah Segera (Zero Masak)",
+    "category": "salad",
+    "categoryLabel": "🥗 Geng Salad Fresh",
+    "time": "3 minit",
+    "gear": "1 Mangkuk (Tanpa Masak)",
+    "bannerIcon": "🥒",
+    "image": "src/assets/images/acar_timun_lobak_1797323100720.jpg",
+    "bannerGradient": "linear-gradient(135deg, #10b981 0%, #047857 100%)",
+    "desc": "Hirisan timun rangup, lobak merah dan bawang merah digaul segera dengan cuka makan atau perahan limau nipis, secubit gula dan garam. Side dish segar masam-manis untuk potong rasa muak tanpa perlu buka api.",
+    "vibe": "Rangup sejuk, masam manis menyegarkan mulut, zero minyak dan zero masak",
+    "cravingCall": "Rasa muak atau nak sesuatu yang rangup segar masam-manis sebagai pelengkap ringan malam.",
+    "pantryTags": ["salad", "sayur", "bawang"],
+    "kidFriendly": true,
+    "ingredients": [
+      "1/2 batang timun (hiris nipis)",
+      "1/2 batang lobak merah kecil (hiris halus memanjang)",
+      "1/2 biji bawang merah (hiris nipis)",
+      "1 sudu besar perahan limau nipis atau cuka makan",
+      "1 sudu kecil gula & secubit garam halus"
+    ],
+    "steps": [
+      "Masukkan hirisan timun, lobak merah dan bawang merah ke dalam mangkuk.",
+      "Campurkan jus limau/cuka, gula dan secubit garam sehingga larut.",
+      "Gaul sebati bersama sayur dan biarkan 2–3 minit (atau sejukkan sekejap) sebelum dihidang."
+    ],
+    "chefTip": "Kalau suka pedas sikit untuk dewasa, boleh tabur sedikit cili merah hiris selepas bahagian anak diasingkan."
+  },
+  {
+    "id": "lempeng-telur-susu-gulung",
+    "name": "Lempeng Telur Susu Gulung (Bancuhan 3 Bahan Mesra Budak)",
+    "category": "lempeng",
+    "categoryLabel": "🥞 Geng Lempeng & Cucur",
+    "time": "6 minit",
+    "gear": "1 Mangkuk & Kuali Non-Stick",
+    "bannerIcon": "🥞",
+    "image": "src/assets/images/lempeng_telur_susu_1797325221874.jpg",
+    "bannerGradient": "linear-gradient(135deg, #fbbf24 0%, #d97706 100%)",
+    "desc": "Trik ibu bapa untuk anak yang tak mahu makan telur rebus — hanya bancuh telur, tepung gandum dan susu atau air sehingga licin, masak nipis dan gulung potong kecil macam roti gulung.",
+    "vibe": "Lembut gebu macam crepes, bau wangi susu, senang anak pegang dan kunyah",
+    "cravingCall": "Anak tolak telur kosong tapi perlukan protein sebelum keluar atau sebelum tidur.",
+    "pantryTags": ["telur", "tepung", "susu"],
+    "kidFriendly": true,
+    "ingredients": [
+      "1 biji telur ayam",
+      "2 sudu besar tepung gandum",
+      "4 sudu besar susu segar / susu penuh krim (atau air suam)",
+      "Secubit sangat kecil garam (pilihan, boleh skip untuk anak kecil)",
+      "1/2 sudu kecil mentega atau sapuan minyak nipis pada kuali"
+    ],
+    "steps": [
+      "Pecahkan telur ke dalam mangkuk, masukkan tepung gandum dan susu sedikit demi sedikit sambil kacau dengan garfu atau whisk hingga sebati tanpa ketulan.",
+      "Panaskan kuali non-stick api kecil dan sapu sedikit mentega atau minyak.",
+      "Tuang bancuhan nipis-nipis, masak 1–2 minit hingga permukaan mula set dan perang lembut, kemudian terbalikkan 30 saat.",
+      "Angkat, gulung kemas dan potong kecil-kecil supaya anak 3 tahun mudah pegang."
+    ],
+    "chefTip": "Nak lagi menarik untuk anak, boleh masukkan hirisan pisang lenyek atau jagung manis sedikit dalam bancuhan — rasa manis semula jadi tanpa gula."
+  },
+  {
+    "id": "fries-kentang-asli-air-fryer",
+    "name": "Fries Kentang Asli Air Fryer (Pengganti French Fries Sihat)",
+    "category": "kudap",
+    "categoryLabel": "🍟 Geng Kudap & Goreng",
+    "time": "15 minit",
+    "gear": "Air Fryer",
+    "bannerIcon": "🍟",
+    "image": "src/assets/images/fries_kentang_homemade_1797325222135.jpg",
+    "bannerGradient": "linear-gradient(135deg, #f59e0b 0%, #b45309 100%)",
+    "desc": "Pengganti French Fries beku kedai yang jauh lebih sihat — guna kentang segar potong jejari sendiri, bilas kanji, gaul 1 sudu kecil minyak dan bakar dalam Air Fryer tanpa garam berlebihan atau pengawet.",
+    "vibe": "Luar keperangan garing manja, dalam empuk lembut macam fries sebenar tanpa minyak rendam",
+    "cravingCall": "Anak merengek nak makan French Fries malam-malam tapi mak ayah nak versi segar yang elok.",
+    "pantryTags": ["kentang"],
+    "kidFriendly": true,
+    "ingredients": [
+      "2 biji kentang saiz sederhana (kupas kulit & potong jejari fries)",
+      "Air sejuk untuk rendam sekejap (buang kanji berlebihan)",
+      "1 sudu kecil minyak masak atau minyak zaitun",
+      "Secubit serbuk bawang putih atau oregano (pilihan, skip garam untuk anak kecil)"
+    ],
+    "steps": [
+      "Potong kentang bentuk jejari French Fries yang sekata supaya masak sama rata.",
+      "Rendam dalam air sejuk 5 minit untuk kurangkan kanji, kemudian toskan dan lap betul-betul kering dengan tisu dapur.",
+      "Gaul rata jejari kentang dengan 1 sudu kecil minyak (dan secubit serbuk bawang putih jika suka).",
+      "Susun dalam bakul Air Fryer jangan bertindih terlalu tebal, bakar pada suhu 180°C selama 12–15 minit sambil goncang bakul di pertengahan masa hingga keperangan."
+    ],
+    "chefTip": "Rahsia fries kentang segar jadi garing tanpa goreng rendam ialah lap kentang betul-betul kering sebelum gaul minyak, dan jangan letak garam masa membakar supaya kentang tak berair."
+  },
+  {
+    "id": "stik-lobak-merah-fries",
+    "name": "Carrot Fries Air Fryer (Lobak Merah Bentuk Fries)",
+    "category": "kudap",
+    "categoryLabel": "🍟 Geng Kudap & Goreng",
+    "time": "12 minit",
+    "gear": "Air Fryer",
+    "bannerIcon": "🥕",
+    "image": "src/assets/images/carrot_fries_airfryer_1797325561302.jpg",
+    "bannerGradient": "linear-gradient(135deg, #f97316 0%, #c2410c 100%)",
+    "desc": "Lobak merah dipotong panjang macam French Fries, digaul 1 sudu kecil minyak zaitun dan dibakar Air Fryer hingga manis karamel semula jadi — cara mudah buat anak makan sayur dengan jari.",
+    "vibe": "Manis semula jadi lobak bakar, lembut di dalam, senang anak pegang macam fries",
+    "cravingCall": "Nak anak makan sayur tapi dia cuma nak pegang makanan bentuk jejari fries.",
+    "pantryTags": ["sayur"],
+    "kidFriendly": true,
+    "ingredients": [
+      "1–2 batang lobak merah (kupas & potong jejari saiz fries)",
+      "1 sudu kecil minyak zaitun atau minyak masak",
+      "Secubit serbuk bawang putih atau herba oregano (pilihan, tanpa garam untuk anak)"
+    ],
+    "steps": [
+      "Potong lobak merah bentuk jejari panjang sekata macam saiz French Fries.",
+      "Gaul sebati bersama 1 sudu kecil minyak (dan secubit oregano jika suka).",
+      "Bakar dalam Air Fryer pada suhu 180°C selama 10–12 minit (goncang di pertengahan masa) hingga tepi keperangan lembut dan manis."
+    ],
+    "chefTip": "Lobak merah yang dibakar suhu sederhana mengeluarkan rasa manis semula jadi, jadi anak 3 tahun mudah suka tanpa perlu garam atau sos."
+  },
+  {
+    "id": "stik-telur-dadar-fries",
+    "name": "Egg Fries: Jejari Telur Dadar Lembut (Bentuk Fries)",
+    "category": "kudap",
+    "categoryLabel": "🍟 Geng Kudap & Goreng",
+    "time": "6 minit",
+    "gear": "1 Mangkuk & Kuali Non-Stick",
+    "bannerIcon": "🥚",
+    "image": "src/assets/images/egg_omelette_fries_1797325562099.jpg",
+    "bannerGradient": "linear-gradient(135deg, #facc15 0%, #ca8a04 100%)",
+    "desc": "Telur dikocok bersama sedikit susu dan tepung/oat, dimasak dadar tebal gebu atas kuali non-stick, kemudian dipotong memanjang macam bentuk French Fries supaya anak makan protein tanpa sedar.",
+    "vibe": "Kuning keemasan macam fries tebal, gebu lembut, zero bau hanyir telur rebus",
+    "cravingCall": "Anak tolak telur rebus tapi suka pegang jejari fries waktu malam.",
+    "pantryTags": ["telur", "tepung", "susu"],
+    "kidFriendly": true,
+    "ingredients": [
+      "2 biji telur ayam",
+      "1 sudu besar tepung gandum (atau tepung jagung / oat kisar)",
+      "2 sudu besar susu segar (atau air)",
+      "1/2 sudu kecil mentega atau minyak untuk sapu kuali"
+    ],
+    "steps": [
+      "Kocok telur bersama tepung gandum dan susu hingga sebati tanpa ketulan.",
+      "Panaskan kuali non-stick kecil api perlahan dan sapu sedikit mentega.",
+      "Tuang bancuhan agak tebal, tutup kuali 2–3 minit hingga set gebu, kemudian terbalikkan 1 minit.",
+      "Angkat ke atas papan pemotong dan hiris memanjang menjadi jejari bentuk fries."
+    ],
+    "chefTip": "Potong saiz lebar jari telunjuk supaya tak mudah patah bila anak 3 tahun pegang — boleh cicah sedikit keju cair atau makan begitu saja."
+  },
+  {
+    "id": "stik-tempe-fries-air-fryer",
+    "name": "Tempe Fries Rangup Air Fryer (Bentuk Fries)",
+    "category": "kudap",
+    "categoryLabel": "🍟 Geng Kudap & Goreng",
+    "time": "12 minit",
+    "gear": "Air Fryer",
+    "bannerIcon": "🍟",
+    "image": "src/assets/images/tempe_fries_airfryer_1797325562175.jpg",
+    "bannerGradient": "linear-gradient(135deg, #d97706 0%, #92400e 100%)",
+    "desc": "Tempe segar dipotong jejari nipis persis French Fries, digaulkan kunyit dan bawang putih tanpa cili, lalu dibakar Air Fryer hingga rangup krup-krup — snek tinggi protein pengganti fries kedai.",
+    "vibe": "Rangup krup-krup di luar, empuk kekacang di dalam, bentuk sebiji macam fries",
+    "cravingCall": "Nak snek kunyah rangup bentuk fries yang tinggi protein dan bukan kentang proses.",
+    "pantryTags": ["tempe", "bawang"],
+    "kidFriendly": true,
+    "ingredients": [
+      "1 keping tempe segar (potong panjang nipis bentuk fries)",
+      "1 ulas bawang putih (tumbuk / parut halus)",
+      "1/4 sudu kecil serbuk kunyit",
+      "1 sudu kecil minyak masak & sedikit air"
+    ],
+    "steps": [
+      "Potong tempe memanjang nipis saiz French Fries.",
+      "Campur bawang putih parut, serbuk kunyit, sedikit air dan 1 sudu kecil minyak, kemudian gaul rata pada jejari tempe.",
+      "Susun sebaris dalam Air Fryer 180°C selama 10–12 minit sambil goncang bakul di pertengahan masa hingga garing keemasan."
+    ],
+    "chefTip": "Potong nipis dan jangan terlalu tebal supaya luar tempe jadi rangup ringan untuk anak kunyah; elakkan garam berlebihan atau cili."
+  },
+  {
+    "id": "stik-roti-telur-fries",
+    "name": "French Toast Fries: Jejari Roti Celup Telur Susu",
+    "category": "roti",
+    "categoryLabel": "🍞 Geng Roti Gardenia",
+    "time": "6 minit",
+    "gear": "Kuali Non-Stick / Air Fryer",
+    "bannerIcon": "🍞",
+    "image": "src/assets/images/french_toast_fries_1797325562805.jpg",
+    "bannerGradient": "linear-gradient(135deg, #f59e0b 0%, #9a3412 100%)",
+    "desc": "Roti keping dipotong jejari tebal bentuk fries, dicelup dalam bancuhan telur dan susu tanpa gula, kemudian dibakar keemasan atas kuali atau Air Fryer — senang anak pegang dan kenyang lena.",
+    "vibe": "Wangi roti bakar telur susu, luar perang garing lembut, dalam empuk macam bantal",
+    "cravingCall": "Anak nak snek pegang tangan macam fries tapi dapur cuma ada roti, telur dan susu.",
+    "pantryTags": ["roti", "telur", "susu", "mentega"],
+    "kidFriendly": true,
+    "ingredients": [
+      "2 keping roti putih atau wholemeal (potong 4–5 jalur memanjang setiap keping)",
+      "1 biji telur ayam",
+      "2 sudu besar susu segar",
+      "1/2 sudu kecil mentega (untuk oles kuali)"
+    ],
+    "steps": [
+      "Potong roti kepada jejari memanjang bentuk fries.",
+      "Kocok telur dan susu dalam mangkuk leper hingga sebati.",
+      "Celup cepat setiap jejari roti (jangan rendam terlalu lembik).",
+      "Bakar atas kuali non-stick bermentega nipis (atau Air Fryer 175°C selama 6–7 minit) sehingga keemasan semua sisi."
+    ],
+    "chefTip": "Celup sekejap saja supaya jejari roti kekal tegap dan tak lembik bila anak pegang; boleh letak sedikit pisang lenyek di tepi sebagai pencicah manis semula jadi."
+  },
+  {
+    "id": "telur-mata-kicap-bawang",
+    "name": "Telur Mata Kicap Bawang (Tanpa Nasi, Kenyang Protein)",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "4 minit",
+    "gear": "1 Kuali Non-Stick",
+    "bannerIcon": "🍳",
+    "image": "src/assets/images/telur_mata_kicap_bawang_1797326686347.jpg",
+    "bannerGradient": "linear-gradient(135deg, #f59e0b 0%, #451a03 100%)",
+    "desc": "Dua biji telur mata digoreng dengan minyak paling minimum atas kuali non-stick, disiram kicap manis/masin bersama bawang merah tumis wangi — menu penyelamat malam bila lapar waktu berpuasa tanpa perlu nasi.",
+    "vibe": "Kuning cair meleleh campur kicap manis gurih dan bawang layu karamel",
+    "cravingCall": "Lapar malam hari waktu berpuasa tapi nak lauk telur ringkas tinggi protein tanpa karbo berat.",
+    "pantryTags": ["telur", "bawang"],
+    "kidFriendly": true,
+    "ingredients": [
+      "2 biji telur ayam",
+      "1/2 biji bawang merah besar (hiris bulat atau nipis)",
+      "1 sudu kecil minyak masak (untuk kuali non-stick)",
+      "1–2 sudu kecil kicap manis & kicap cair secukup rasa",
+      "Pilihan dewasa: hirisan daun bawang atau cili padi (skip untuk anak)"
+    ],
+    "steps": [
+      "Panaskan kuali non-stick dengan 1 sudu kecil minyak, tumis hirisan bawang merah 1 minit hingga layu manis dan wangi.",
+      "Tolak bawang ke tepi kuali, pecahkan 2 biji telur dan masak dengan api sederhana perlahan (tutup kuali 1 minit jika mahu kuning lebih set).",
+      "Renjiskan kicap manis dan kicap cair di sekeliling telur selama 15 saat sehingga mendidih harum, tabur daun bawang dan makan terus."
+    ],
+    "chefTip": "Guna kuali non-stick supaya 1 sudu kecil minyak sudah cukup; makan terus tanpa nasi untuk rasa kenyang protein yang ringan sebelum tidur atau sahur."
+  },
+  {
+    "id": "telur-perap-kicap-ramen",
+    "name": "Telur Rebus Perap Kicap Ala Ramen (Ajitsuke Tamago)",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "10 minit",
+    "gear": "1 Periuk Kecil & Bekas Bertutup",
+    "bannerIcon": "🥚",
+    "image": "src/assets/images/telur_perap_ramen_kicap_1797326686021.jpg",
+    "bannerGradient": "linear-gradient(135deg, #b45309 0%, #292524 100%)",
+    "desc": "Telur rebus separa lembap atau penuh yang diperap sekejap dalam kuah kicap, bawang putih dan minyak bijan — simpan dalam peti ais dan sedia terus dicapai bila lapar malam atau sahur.",
+    "vibe": "Putih telur berperisa kicap umami, kuning berkrim, wangi minyak bijan dan bijan sangai",
+    "cravingCall": "Nak stok telur rebus dalam peti ais yang lebih padu rasanya berbanding telur rebus kosong.",
+    "pantryTags": ["telur", "bawang"],
+    "kidFriendly": true,
+    "ingredients": [
+      "4–6 biji telur ayam",
+      "3 sudu besar kicap manis + 2 sudu besar kicap cair",
+      "4 sudu besar air suam/masak",
+      "1 ulas bawang putih (diketuk) & 1/2 sudu kecil minyak bijan",
+      "Taburan pilihan: daun bawang & biji bijan sangai"
+    ],
+    "steps": [
+      "Rebus telur dalam air mendidih selama 7 minit (kuning jammy dewasa) atau 10–11 minit (masak penuh untuk anak/simpan lama), kemudian rendam dalam air ais 5 minit sebelum kupas.",
+      "Campurkan kicap manis, kicap cair, air, bawang putih ketuk dan minyak bijan dalam bekas bertutup.",
+      "Masukkan telur yang sudah dikupas ke dalam bekas perapan (atau gaul rata jika nak makan terus selepas 15 minit), simpan peti ais sehingga 3 hari."
+    ],
+    "chefTip": "Kalau tak sempat perap semalaman, belah dua telur rebus suam dan siram 1 sudu kecil kuah perapan kicap + minyak bijan terus atasnya — rasanya tetap padu!"
+  },
+  {
+    "id": "telur-kukus-kicap-bijan",
+    "name": "Telur Kukus Kicap & Minyak Bijan (Steamed Egg Lembut)",
+    "category": "bubur",
+    "categoryLabel": "🥣 Geng Bubur & Sup",
+    "time": "10 minit",
+    "gear": "1 Mangkuk Tahan Panas & Pengukus / Periuk",
+    "bannerIcon": "🥣",
+    "image": "src/assets/images/telur_kukus_kicap_bijan_1797326686820.jpg",
+    "bannerGradient": "linear-gradient(135deg, #fbbf24 0%, #78350f 100%)",
+    "desc": "Telur dikukus bersama air suam hingga jadi puding lembut tanpa setitik minyak goreng, kemudian disiram kicap cair dan minyak bijan wangi — sangat ringan untuk perut yang baru berbuka atau lapar malam.",
+    "vibe": "Licin selembut tauhu sutera, hangat menyelesakan perut, zero minyak goreng",
+    "cravingCall": "Perut sensitif bila makan lambat malam dan perlukan hidangan telur hangat yang sangat mudah hadam.",
+    "pantryTags": ["telur"],
+    "kidFriendly": true,
+    "ingredients": [
+      "2 biji telur ayam",
+      "1 cawan air suam (nisbah 1 telur : 1/2 cawan air)",
+      "1 sudu kecil kicap cair (atau kicap manis)",
+      "1/2 sudu kecil minyak bijan & hirisan daun bawang"
+    ],
+    "steps": [
+      "Kocok telur perlahan bersama air suam (elakkan berbuih terlalu banyak supaya permukaan kukusan licin).",
+      "Tutup mangkuk dengan piring kecil atau foil, kukus atas api perlahan selama 8–10 minit hingga set lembut.",
+      "Angkat, lorekkan permukaan dengan sudu dan tuang kicap cair, minyak bijan serta daun bawang sebelum dimakan panas."
+    ],
+    "chefTip": "Guna air suam dan kukus api perlahan supaya telur tak berlubang macam span — menu ni sesuai sekali untuk orang berpuasa dan juga anak 3 tahun."
   }
 ];
 const HEALTH_METRICS = {
@@ -3795,7 +4226,7 @@ const HEALTH_METRICS = {
   "puding-pisang-oat-kukus": {"level":"bagus","label":"🟢 Bagus & Sihat","desc":"Pisang manis semula jadi + oat serat tinggi & protein telur. Dikukus tanpa minyak, tanpa gula halus."},
   "puding-keledek-kukus": {"level":"bagus","label":"🟢 Bagus & Sihat","desc":"Karbo kompleks ubi + serat & beta-karoten, protein telur. Dikukus tanpa minyak & tanpa gula. Isi padat, bukan susu semata."},
   "sup-jagung-telur-sutera": {"level":"bagus","label":"🟢 Bagus & Sihat","desc":"Rendah kalori, zero minyak goreng, protein telur mudah hadam dan melegakan sistem penghadaman."},
-  "nasi-jagung-butter-wangi": {"level":"medium","label":"🟡 Sederhana","desc":"Karbohidrat bertenaga dengan serat bijirin jagung, wangi mentega tanpa sebarang bahan pengawet tiruan."},
+
 
   "kacang-pool-daging-kisar": {"level":"medium","label":"🟡 Sederhana","desc":"Protein & zat besi padu, tapi ada daging kisar berlemak, baked beans bergula dan 2 keping roti disapu mentega. Versi ringan: buang roti, kurangkan separuh daging dan tambah sayur biji."},
   "roti-puri-kembung-daging-kisar": {"level":"medium","label":"🟡 Sederhana","desc":"Doh gandum digoreng segar, kenyang bertenaga bersama lauk daging kisar berempah."},
@@ -3855,8 +4286,6 @@ const HEALTH_METRICS = {
   "piza-roti-segera": { level: "cheat", label: "🔴 Kurang Sihat (Cheat)", desc: "Sos, sosej & keju tinggi garam dan lemak. Puas hati, tapi jangan selalu." },
   "roti-planta-gula": { level: "medium", label: "🟡 Sederhana (Medium)", desc: "Roti bakar bermentega & gula pasir. Memuaskan selera manis santai malam." },
   "roti-tuna-mayo": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Tuna tinggi protein & omega-3, disapu mayo sederhana. Mengenyangkan & sihat." },
-  "nasi-bujang-telur-kicap": { level: "medium", label: "🟡 Sederhana (Medium)", desc: "Protein telur & karbohidrat nasi putih. Menu simple seimbang penepis lapar." },
-  "nasi-goreng-butter-egg": { level: "medium", label: "🟡 Sederhana (Medium)", desc: "Mentega wangi & telur goyang protein tinggi. Kenyang memuaskan." },
   "maggi-goreng-basah": { level: "cheat", label: "🔴 Kurang Sihat (Cheat)", desc: "Mi segera & sos tinggi sodium. Nikmat waktu craving, tapi jarakkan makan." },
   "roti-canai-cheese": { level: "cheat", label: "🔴 Kurang Sihat (Cheat)", desc: "Keju & roti canai tinggi kalori & lelemak. Sedap layan waktu teringin." },
   "roti-telur-cheese-leleh": { level: "cheat", label: "🔴 Kurang Sihat (Cheat)", desc: "Mentega, keju, dan sosej diproses agak tinggi kalori dan sodium. Makan bersederhana." },
@@ -3909,7 +4338,25 @@ const HEALTH_METRICS = {
   "bilis-bawang-cili-limau": { level: "medium", label: "🟡 Sederhana", desc: "Ikan bilis kaya kalsium & protein, bawang dan limau kasturi beri antioksidan & vitamin C. Bilis tinggi garam semula jadi, jadi tak perlu tambah garam lagi." },
   "tuna-tin-bawang-limau": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein bersih tinggi omega-3 tanpa sebarang mayonis atau minyak goreng. Bawang merah dan perahan limau segar membantu penghadaman waktu malam." },
   "nasi-impit-kuah-sate": { level: "medium", label: "🟡 Sederhana", desc: "Nasi impit = karbo ringkas; mentega kacang bagi lemak sihat & protein, tapi kicap manis dan cili boh tambah gula & sodium. Kawal portion kuah; tambah timun/tomato kalau ada." },
-  "yogurt-pisang-simple": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Yogurt plain bagi protein, kalsium & probiotik; pisang bagi kalium & serat. Zero masak, tanpa gula tambahan — pilih yogurt plain, bukan berperisa." }
+  "yogurt-pisang-simple": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Yogurt plain bagi protein, kalsium & probiotik; pisang bagi kalium & serat. Zero masak, tanpa gula tambahan — pilih yogurt plain, bukan berperisa." },
+  "biskut-oat-pisang-air-fryer": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Hanya oat bijirin penuh & pisang masak tanpa gula pasir, tepung putih atau minyak goreng. Tinggi serat dan lembut untuk perut anak." },
+  "stik-keledek-air-fryer": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Keledek kaya beta-karoten, serat & tenaga kompleks; dibakar Air Fryer dengan minyak minimum dan hampir tiada garam." },
+  "bebola-kentang-telur-air-fryer": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Kombinasi kentang, telur dan lobak merah dibakar tanpa goreng minyak. Snek berkhasiat rendah garam untuk anak kecil." },
+  "egg-muffin-sayur-mini": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein lengkap telur bersama kalsium susu, jagung dan lobak merah tanpa minyak goreng. Mudah hadam sebelum tidur." },
+  "roti-gulung-pisang-bakar": { level: "medium", label: "🟡 Sederhana", desc: "Karbohidrat roti dengan serat & kalium pisang serta sedikit mentega. Manis semula jadi buah tanpa coklat atau gula tambahan." },
+  "kobis-tumis-telur-bawang": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Kubis tinggi serat & vitamin C digabung protein telur dengan hanya 1 sudu minyak tumis. Rendah kalori dan ringan di perut." },
+  "brokoli-bakar-air-fryer": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Brokoli tinggi serat, vitamin C & antioksidan dibakar Air Fryer dengan minyak minimum tanpa goreng atau sos berat." },
+  "cendawan-bakar-bawang-putih": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Cendawan panggang tanpa tepung goreng; rendah kalori, kaya serat & mineral dengan rasa umami semula jadi." },
+  "acar-timun-lobak-segera": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Sayur segar mentah zero minyak; timun menghidrat dan lobak merah kaya beta-karoten untuk pencernaan ringan malam." },
+  "lempeng-telur-susu-gulung": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein telur, kalsium susu dan karbohidrat lembut tanpa gula pasir serta hampir sifar minyak goreng — sangat sesuai untuk anak 3+ tahun." },
+  "fries-kentang-asli-air-fryer": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "100% kentang segar asli tanpa pengawet fries beku, hanya 1 sudu kecil minyak dalam Air Fryer dan tiada garam tinggi." },
+  "stik-lobak-merah-fries": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Lobak merah kaya beta-karoten & serat dibakar Air Fryer tanpa gula atau garam berlebihan, sangat mesra untuk anak kecil." },
+  "stik-telur-dadar-fries": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein lengkap telur & kalsium susu dimasak lembut atas kuali non-stick hampir tanpa minyak." },
+  "stik-tempe-fries-air-fryer": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Tempe berfermentasi tinggi protein & probiotik dibakar Air Fryer tanpa goreng rendam dan tanpa garam tinggi." },
+  "stik-roti-telur-fries": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Roti bersalut telur & susu tanpa gula tambahan, dibakar ringan — tenaga seimbang bersama protein sebelum tidur." },
+  "telur-mata-kicap-bawang": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein tulen telur dengan 1 sudu kecil minyak atas kuali non-stick, bawang antioksidan dan tanpa nasi — kenyang lama dan rendah kalori." },
+  "telur-perap-kicap-ramen": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Telur rebus zero minyak goreng dengan perapan kicap umami; simpanan protein segera yang sangat baik bila lapar malam atau sahur." },
+  "telur-kukus-kicap-bijan": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "100% dikukus tanpa minyak goreng, tekstur sutera mudah hadam dengan rasa wangi kicap & minyak bijan." }
 };
 RECIPES.forEach(recipe => {
   recipe.health = HEALTH_METRICS[recipe.id] || {
@@ -3917,6 +4364,12 @@ RECIPES.forEach(recipe => {
     label: "🟡 Sederhana (Medium)",
     desc: "Kudapan santai seimbang untuk malam hari."
   };
+  if (typeof recipe.kidFriendly !== "boolean") {
+    const text = (recipe.name + " " + recipe.desc + " " + recipe.ingredients.join(" ")).toLowerCase();
+    recipe.kidFriendly =
+      recipe.health.level !== "cheat" &&
+      !/(cili|pedas|berapi|sambal|lada hitam|kopi|nescafe|tom ?yam|kari|maggi|mentah|sardin|belacan|gesek|sosej)/.test(text);
+  }
 });
 class SoundFX {
   constructor() {
@@ -3985,6 +4438,7 @@ const sfx = new SoundFX();
 const state = {
   activeCategory: "all",
   activeHealth: "all",
+  onlyKidFriendly: false,
   searchQuery: "",
   selectedPantry: new Set()
 };
@@ -3994,6 +4448,8 @@ const dom = {
   resultsCount: document.getElementById("resultsCount"),
   categoryTabs: document.querySelectorAll(".category-tab"),
   healthTabs: document.querySelectorAll(".health-tab"),
+  kidFriendlyBtn: document.getElementById("tabKidFriendly"),
+  resetAllTopBtn: document.getElementById("resetAllTopBtn"),
   pantryChips: document.querySelectorAll(".pantry-chip"),
   resetPantryBtn: document.getElementById("resetPantryBtn"),
   recipeModal: document.getElementById("recipeModal"),
@@ -4150,6 +4606,9 @@ function getFilteredRecipes() {
     if (state.activeHealth !== "all" && recipe.health && recipe.health.level !== state.activeHealth) {
       return false;
     }
+    if (state.onlyKidFriendly && !recipe.kidFriendly) {
+      return false;
+    }
     if (state.searchQuery.trim() !== "") {
       const q = state.searchQuery.toLowerCase();
       const matchName = recipe.name.toLowerCase().includes(q);
@@ -4166,16 +4625,68 @@ function getFilteredRecipes() {
     return true;
   });
 }
+function hasAnyActiveFilter() {
+  return (
+    state.activeCategory !== "all" ||
+    state.activeHealth !== "all" ||
+    state.onlyKidFriendly ||
+    state.searchQuery.trim() !== "" ||
+    state.selectedPantry.size > 0
+  );
+}
+function getActiveFilterLabels() {
+  const labels = [];
+  if (state.selectedPantry.size > 0) {
+    labels.push(`Bahan Dapur: ${[...state.selectedPantry].map(capitalize).join(", ")}`);
+  }
+  if (state.onlyKidFriendly) {
+    labels.push("👶 Mesra Budak (3+ Tahun)");
+  }
+  if (state.activeHealth !== "all") {
+    const activeHealthTab = [...dom.healthTabs].find(t => t.dataset.health === state.activeHealth);
+    labels.push(activeHealthTab ? activeHealthTab.textContent.trim() : state.activeHealth);
+  }
+  if (state.activeCategory !== "all") {
+    const activeCatTab = [...dom.categoryTabs].find(t => t.dataset.category === state.activeCategory);
+    labels.push(activeCatTab ? activeCatTab.textContent.trim() : state.activeCategory);
+  }
+  if (state.searchQuery.trim() !== "") {
+    labels.push(`Carian: "${state.searchQuery.trim()}"`);
+  }
+  return labels;
+}
+function syncFilterUI() {
+  dom.categoryTabs.forEach(t => t.classList.toggle("active", t.dataset.category === state.activeCategory));
+  dom.healthTabs.forEach(t => t.classList.toggle("active", t.dataset.health === state.activeHealth));
+  if (dom.kidFriendlyBtn) {
+    dom.kidFriendlyBtn.classList.toggle("active", state.onlyKidFriendly);
+    dom.kidFriendlyBtn.setAttribute("aria-pressed", String(state.onlyKidFriendly));
+    dom.kidFriendlyBtn.textContent = state.onlyKidFriendly
+      ? "✓ 👶 Mesra Budak Aktif (Klik Reset)"
+      : "👶 Mesra Budak (3+ Tahun)";
+  }
+  dom.pantryChips.forEach(c => c.classList.toggle("selected", state.selectedPantry.has(c.dataset.item)));
+  if (dom.resetAllTopBtn) {
+    dom.resetAllTopBtn.style.display = hasAnyActiveFilter() ? "inline-flex" : "none";
+  }
+}
 function renderMenuGrid() {
+  syncFilterUI();
   const filtered = getFilteredRecipes();
   dom.menuGrid.innerHTML = "";
   if (filtered.length === 0) {
+    const activeLabels = getActiveFilterLabels();
     dom.menuGrid.innerHTML = `
       <div class="empty-state">
         <div style="font-size: 3rem; margin-bottom: 0.5rem;">🍳</div>
         <h3 style="font-family: var(--font-heading); font-size: 1.3rem; margin-bottom: 0.5rem;">Tiada Menu Ditemui</h3>
-        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.25rem;">Cuba tukar pilihan bahan dapur, tahap kesihatan, atau sektor lain.</p>
-        <button class="btn-malam-cta" onclick="resetAllFilters()" style="padding: 0.6rem 1.5rem; font-size: 0.9rem;">Reset Saringan</button>
+        ${activeLabels.length > 0 ? `<p class="empty-active-filters">Penapis aktif sekarang: <strong>${activeLabels.join(" + ")}</strong></p>` : ""}
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1.25rem;">Gabungan penapis di atas tiada padanan. Reset penapis untuk lihat semula menu.</p>
+        <div class="empty-actions-row">
+          <button class="btn-malam-cta" onclick="resetAllFilters()" style="padding: 0.6rem 1.5rem; font-size: 0.9rem;">🔄 Reset Semua Penapis</button>
+          ${state.onlyKidFriendly ? `<button class="btn-secondary-filter" onclick="showAllKidFriendly()">👶 Tunjuk Semua Mesra Budak</button>` : ""}
+          ${state.onlyKidFriendly ? `<button class="btn-secondary-filter" onclick="clearKidFriendlyOnly()">❌ Tutup Filter Mesra Budak</button>` : ""}
+        </div>
       </div>
     `;
     dom.resultsCount.textContent = "0 menu";
@@ -4188,7 +4699,7 @@ function renderMenuGrid() {
     card.id = `card-${recipe.id}`;
     card.innerHTML = `
       <div class="food-card-banner" style="background: ${recipe.bannerGradient}">
-        ${recipe.image ? `<img src="${recipe.image}" alt="${recipe.name}" class="food-card-img" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">` : ''}
+        ${recipe.image ? `<img src="${recipe.image}" alt="${recipe.name}" class="food-card-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">` : ''}
         <div class="banner-icon" ${recipe.image ? 'style="display:none;"' : ''}>${recipe.bannerIcon}</div>
         <div class="card-badges">
           <span class="time-badge">⏱️ ${recipe.time}</span>
@@ -4210,9 +4721,12 @@ function renderMenuGrid() {
           <span style="font-size: 0.78rem; color: var(--text-dim);">
             🍳 ${recipe.gear}
           </span>
-          <span class="view-recipe-link">
-            Buka Resipi ➔
-          </span>
+          <div style="display: flex; align-items: center; gap: 0.45rem;">
+            ${recipe.kidFriendly ? '<span class="kid-badge">👶 Mesra Budak</span>' : ''}
+            <span class="view-recipe-link">
+              Buka Resipi ➔
+            </span>
+          </div>
         </div>
       </div>
     `;
@@ -4229,15 +4743,28 @@ function capitalize(str) {
 function resetAllFilters() {
   state.activeCategory = "all";
   state.activeHealth = "all";
+  state.onlyKidFriendly = false;
   state.searchQuery = "";
   state.selectedPantry.clear();
   dom.searchBar.value = "";
-  dom.categoryTabs.forEach(t => t.classList.toggle("active", t.dataset.category === "all"));
-  dom.healthTabs.forEach(t => t.classList.toggle("active", t.dataset.health === "all"));
-  dom.pantryChips.forEach(c => c.classList.remove("selected"));
+  renderMenuGrid();
+}
+function showAllKidFriendly() {
+  state.activeCategory = "all";
+  state.activeHealth = "all";
+  state.onlyKidFriendly = true;
+  state.searchQuery = "";
+  state.selectedPantry.clear();
+  dom.searchBar.value = "";
+  renderMenuGrid();
+}
+function clearKidFriendlyOnly() {
+  state.onlyKidFriendly = false;
   renderMenuGrid();
 }
 window.resetAllFilters = resetAllFilters;
+window.showAllKidFriendly = showAllKidFriendly;
+window.clearKidFriendlyOnly = clearKidFriendlyOnly;
 function setupEventListeners() {
   dom.closeModalBtn.addEventListener("click", closeRecipeModal);
   dom.recipeModal.addEventListener("click", (e) => {
@@ -4251,8 +4778,6 @@ function setupEventListeners() {
   dom.categoryTabs.forEach(tab => {
     tab.addEventListener("click", () => {
       sfx.playTick();
-      dom.categoryTabs.forEach(t => t.classList.remove("active"));
-      tab.classList.add("active");
       state.activeCategory = tab.dataset.category;
       renderMenuGrid();
     });
@@ -4260,30 +4785,57 @@ function setupEventListeners() {
   dom.healthTabs.forEach(tab => {
     tab.addEventListener("click", () => {
       sfx.playTick();
-      dom.healthTabs.forEach(t => t.classList.remove("active"));
-      tab.classList.add("active");
       state.activeHealth = tab.dataset.health;
       renderMenuGrid();
     });
   });
+  if (dom.kidFriendlyBtn) {
+    dom.kidFriendlyBtn.addEventListener("click", () => {
+      sfx.playTick();
+      state.onlyKidFriendly = !state.onlyKidFriendly;
+      if (state.onlyKidFriendly) {
+        if (state.activeHealth === "cheat") {
+          state.activeHealth = "all";
+        }
+        if (getFilteredRecipes().length === 0 && state.activeCategory !== "all") {
+          state.activeCategory = "all";
+        }
+        if (getFilteredRecipes().length === 0 && state.activeHealth !== "all") {
+          state.activeHealth = "all";
+        }
+      }
+      renderMenuGrid();
+    });
+  }
+  if (dom.resetAllTopBtn) {
+    dom.resetAllTopBtn.addEventListener("click", () => {
+      sfx.playTick();
+      resetAllFilters();
+    });
+  }
   dom.pantryChips.forEach(chip => {
     chip.addEventListener("click", () => {
       sfx.playTick();
       const item = chip.dataset.item;
       if (state.selectedPantry.has(item)) {
         state.selectedPantry.delete(item);
-        chip.classList.remove("selected");
       } else {
         state.selectedPantry.add(item);
-        chip.classList.add("selected");
       }
       renderMenuGrid();
     });
   });
   dom.resetPantryBtn.addEventListener("click", () => {
     sfx.playTick();
+    if (state.selectedPantry.size === 0) {
+      resetAllFilters();
+      return;
+    }
     state.selectedPantry.clear();
-    dom.pantryChips.forEach(c => c.classList.remove("selected"));
+    if (getFilteredRecipes().length === 0) {
+      resetAllFilters();
+      return;
+    }
     renderMenuGrid();
   });
   dom.searchBar.addEventListener("input", (e) => {

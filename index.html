@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Resepi Malam — Comfort Food Malam Mudah</title>
-  <meta name="description" content="126 resipi makan malam bujang bawah 20 minit: bubur lembut, lempeng gebu, cucur jagung manis, kentang air fryer, puding pejal dan sup panas. Tapis ikut bahan yang ada dalam dapur anda.">
+  <meta name="description" content="141 resipi makan malam bujang bawah 20 minit: bubur lembut, lempeng gebu, cucur jagung manis, kentang air fryer, puding pejal dan sup panas. Tapis ikut bahan yang ada dalam dapur anda.">
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌙</text></svg>">
 </head>
@@ -27,7 +27,7 @@
         Pening Nak Makan Apa? <span class="gradient-text">Ini Resepi Malam Untuk Kau.</span>
       </h1>
       <p class="hero-subtitle">
-        126 menu bujang bawah 20 minit — tick bahan yang ada dalam dapur, terus keluar yang ngam.
+        141 menu bujang bawah 20 minit — tick bahan yang ada dalam dapur, terus keluar yang ngam.
       </p>
     </section>
     <section class="pantry-section" id="pantrySection">
@@ -54,7 +54,10 @@
           <span class="check-icon">✓</span> 🍜 Maggi
         </button>
         <button class="pantry-chip" data-item="nasi" id="chipNasi">
-          <span class="check-icon">✓</span> 🍚 Nasi / Oat / Impit
+          <span class="check-icon">✓</span> 🍚 Nasi Impit
+        </button>
+        <button class="pantry-chip" data-item="oat" id="chipOat">
+          <span class="check-icon">✓</span> 🥣 Oat
         </button>
         <button class="pantry-chip" data-item="kudap" id="chipKudap">
           <span class="check-icon">✓</span> 🍗 Nuget / Lekor
@@ -125,6 +128,9 @@
         <button class="pantry-chip" data-item="kacang" id="chipKacang">
           <span class="check-icon">✓</span> 🫘 Kacang Lentis / Dhal
         </button>
+        <button class="pantry-chip" data-item="bakedbeans" id="chipBakedBeans">
+          <span class="check-icon">✓</span> 🥫 Baked Beans
+        </button>
         <button class="pantry-chip" data-item="tempe" id="chipTempe">
           <span class="check-icon">✓</span> 🫘 Tempe
         </button>
@@ -152,6 +158,14 @@
             </button>
             <button class="health-tab health-tab-cheat" data-health="cheat" id="tabHealthCheat">
               🔴 Kurang Sihat
+            </button>
+          </div>
+          <div class="health-right-actions">
+            <button class="kid-filter-btn" id="tabKidFriendly" type="button" aria-pressed="false">
+              👶 Mesra Budak (3+ Tahun)
+            </button>
+            <button class="reset-all-btn" id="resetAllTopBtn" type="button" style="display: none;">
+              🔄 Reset Semua Penapis
             </button>
           </div>
         </div>
@@ -220,7 +234,7 @@
     <div class="modal-content glass">
       <div class="modal-header-banner">
         <button class="modal-close-btn" id="closeModalBtn" aria-label="Tutup Paparan">&times;</button>
-        <img id="modalRecipeImage" class="modal-recipe-image" src="" alt="" style="display: none;">
+        <img id="modalRecipeImage" class="modal-recipe-image" src="" alt="" referrerpolicy="no-referrer" style="display: none;">
         <div class="modal-craving-badge" id="modalCravingBadge">
           🔥 Citarasa Khas: Geng Bubur Lembut
         </div>
