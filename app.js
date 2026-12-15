@@ -3717,6 +3717,40 @@ const RECIPES = [
       "Sedia dimakan terus dengan nasi panas, roti bakar atau diratah bersama hirisan timun."
     ],
     "chefTip": "Asid daripada perahan limau menghilangkan terus rasa hanyir tuna tin dan memberikan rasa segar ala kerabu Thai tanpa perlu sebarang sos berkalori tinggi."
+  },
+  {
+    "id": "nasi-impit-kuah-sate",
+    "name": "Nasi Impit Kuah Sate Simple (Mentega Kacang)",
+    "category": "maggi",
+    "categoryLabel": "🍜 Geng Maggi & Nasi Impit",
+    "time": "10 minit",
+    "gear": "1 Periuk Kecil",
+    "bannerIcon": "🍢",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #d97706 0%, #7c2d12 100%)",
+    "desc": "Nasi impit lembut dipotong dadu, disiram kuah sate pekat daripada mentega kacang, kicap manis dan sedikit cili boh. Tak perlu satay, daging atau rempah rumit — kuah berkrim siap dalam 10 minit dengan satu periuk kecil.",
+    "vibe": "Kuah sate pekat manis pedas, nasi impit empuk, panas-panas",
+    "cravingCall": "Nak rasa kuah sate tanpa perlu beli satay atau bakar daging — simple, panas dan mengenyangkan.",
+    "pantryTags": [
+      "nasi"
+    ],
+    "ingredients": [
+      "1-2 ketul nasi impit mini segera (atau nasi impit siap rebus)",
+      "3 sudu besar mentega kacang (peanut butter smooth)",
+      "2 sudu besar kicap manis",
+      "1 sudu kecil cili boh / sambal siap (atau serbuk cili)",
+      "1/2 cawan air",
+      "2 sudu besar santan / susu cair (pilihan, untuk kuah berkrim)",
+      "Secubit garam & 1 sudu kecil gula (ikut rasa)",
+      "Kacang tanah sangai cincang (pilihan, untuk tekstur)"
+    ],
+    "steps": [
+      "Rebus nasi impit dalam air mendidih 3–5 minit (atau ikut arahan pek) sampai empuk. Toskan dan potong dadu.",
+      "Dalam periuk kecil, masukkan mentega kacang, kicap manis, cili boh, air dan santan/susu. Kacau rata atas api kecil.",
+      "Reneh 3–4 minit sampai kuah pekat dan naik minyak sikit. Perasakan dengan garam dan gula.",
+      "Tuang kuah sate panas atas nasi impit, tabur kacang tanah cincang. Makan panas-panas."
+    ],
+    "chefTip": "Guna mentega kacang smooth supaya kuah tak berketul. Kalau terlalu pekat, tambah air sudu demi sudu; kalau nak lebih pekat, masak lebih lama. Tak perlu satay atau rempah serai."
   }
 ];
 const HEALTH_METRICS = {
@@ -3845,7 +3879,8 @@ const HEALTH_METRICS = {
   "tempe-penyet-sambal-gesek": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Tempe bakar Air Fryer kaya protein & probiotik serat, dipadankan dengan sambal gesek bawang putih & cili segar yang hampir sifar minyak." },
   "telur-dadar-tempe-rangup": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Kombo dua sumber protein lengkap (telur + tempe berfermentasi) yang buat perut kenyang lama tanpa perlu nasi putih yang banyak." },
   "bilis-bawang-cili-limau": { level: "medium", label: "🟡 Sederhana", desc: "Ikan bilis kaya kalsium & protein, bawang dan limau kasturi beri antioksidan & vitamin C. Bilis tinggi garam semula jadi, jadi tak perlu tambah garam lagi." },
-  "tuna-tin-bawang-limau": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein bersih tinggi omega-3 tanpa sebarang mayonis atau minyak goreng. Bawang merah dan perahan limau segar membantu penghadaman waktu malam." }
+  "tuna-tin-bawang-limau": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein bersih tinggi omega-3 tanpa sebarang mayonis atau minyak goreng. Bawang merah dan perahan limau segar membantu penghadaman waktu malam." },
+  "nasi-impit-kuah-sate": { level: "medium", label: "🟡 Sederhana", desc: "Nasi impit = karbo ringkas; mentega kacang bagi lemak sihat & protein, tapi kicap manis dan cili boh tambah gula & sodium. Kawal portion kuah; tambah timun/tomato kalau ada." }
 };
 RECIPES.forEach(recipe => {
   recipe.health = HEALTH_METRICS[recipe.id] || {

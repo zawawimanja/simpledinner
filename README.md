@@ -38,7 +38,7 @@ Direka untuk menyelesaikan dilema *"pening nak makan apa lewat malam"*: tick bah
 ## 🛠️ Teknologi
 
 - **HTML5 & Vanilla CSS3** — midnight dark mode, glassmorphism, responsif sepenuhnya untuk telefon.
-- **Vanilla JavaScript** — data `RECIPES` (124 menu) dan `HEALTH_METRICS` serta logik render/tapis dalam `app.js`. Tiada framework, tiada CDN.
+- **Vanilla JavaScript** — data `RECIPES` (125 menu) dan `HEALTH_METRICS` serta logik render/tapis dalam `app.js`. Tiada framework, tiada CDN.
 - **Web Audio API** — sintesis bunyi "tick" ringkas semasa interaksi.
 
 ---
