@@ -3751,6 +3751,34 @@ const RECIPES = [
       "Tuang kuah sate panas atas nasi impit, tabur kacang tanah cincang. Makan panas-panas."
     ],
     "chefTip": "Guna mentega kacang smooth supaya kuah tak berketul. Kalau terlalu pekat, tambah air sudu demi sudu; kalau nak lebih pekat, masak lebih lama. Tak perlu satay atau rempah serai."
+  },
+  {
+    "id": "yogurt-pisang-simple",
+    "name": "Yogurt Pisang Simple (2 Bahan, Zero Masak)",
+    "category": "salad",
+    "categoryLabel": "🥗 Geng Salad Fresh",
+    "time": "2 minit",
+    "gear": "1 Mangkuk & Sudu (Tanpa Masak)",
+    "bannerIcon": "🍨",
+    "image": "",
+    "bannerGradient": "linear-gradient(135deg, #fef08a 0%, #eab308 100%)",
+    "desc": "Yogurt plain sejuk dimakan bersama hirisan pisang masak. Dua bahan je, zero masak, siap dalam 2 minit — protein & kalsium yogurt + kalium & serat pisang.",
+    "vibe": "Sejuk, lembut berkrim, manis semula jadi pisang",
+    "cravingCall": "Nak sesuatu sejuk, lembut dan manis tanpa masak atau basuh periuk sebelum tidur.",
+    "pantryTags": [
+      "susu",
+      "pisang"
+    ],
+    "ingredients": [
+      "150g yogurt plain tanpa gula (Greek atau biasa)",
+      "1 biji pisang masak (hiris bulat)"
+    ],
+    "steps": [
+      "Masukkan yogurt plain ke dalam mangkuk.",
+      "Hiris pisang bulat dan susun atas yogurt.",
+      "Makan terus sejuk — tak perlu gula, madu atau masak."
+    ],
+    "chefTip": "Guna yogurt plain tanpa gula; kalau yogurt berperisa, rasa manis datang dari gula tambahan. Pisang masak (berangan / cavendish) dah cukup manis. Nak lagi sejuk, sejukkan yogurt & pisang 10 minit dulu."
   }
 ];
 const HEALTH_METRICS = {
@@ -3880,7 +3908,8 @@ const HEALTH_METRICS = {
   "telur-dadar-tempe-rangup": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Kombo dua sumber protein lengkap (telur + tempe berfermentasi) yang buat perut kenyang lama tanpa perlu nasi putih yang banyak." },
   "bilis-bawang-cili-limau": { level: "medium", label: "🟡 Sederhana", desc: "Ikan bilis kaya kalsium & protein, bawang dan limau kasturi beri antioksidan & vitamin C. Bilis tinggi garam semula jadi, jadi tak perlu tambah garam lagi." },
   "tuna-tin-bawang-limau": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein bersih tinggi omega-3 tanpa sebarang mayonis atau minyak goreng. Bawang merah dan perahan limau segar membantu penghadaman waktu malam." },
-  "nasi-impit-kuah-sate": { level: "medium", label: "🟡 Sederhana", desc: "Nasi impit = karbo ringkas; mentega kacang bagi lemak sihat & protein, tapi kicap manis dan cili boh tambah gula & sodium. Kawal portion kuah; tambah timun/tomato kalau ada." }
+  "nasi-impit-kuah-sate": { level: "medium", label: "🟡 Sederhana", desc: "Nasi impit = karbo ringkas; mentega kacang bagi lemak sihat & protein, tapi kicap manis dan cili boh tambah gula & sodium. Kawal portion kuah; tambah timun/tomato kalau ada." },
+  "yogurt-pisang-simple": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Yogurt plain bagi protein, kalsium & probiotik; pisang bagi kalium & serat. Zero masak, tanpa gula tambahan — pilih yogurt plain, bukan berperisa." }
 };
 RECIPES.forEach(recipe => {
   recipe.health = HEALTH_METRICS[recipe.id] || {
