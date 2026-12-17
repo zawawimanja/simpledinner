@@ -4210,6 +4210,156 @@ const RECIPES = [
       "Angkat, lorekkan permukaan dengan sudu dan tuang kicap cair, minyak bijan serta daun bawang sebelum dimakan panas."
     ],
     "chefTip": "Guna air suam dan kukus api perlahan supaya telur tak berlubang macam span — menu ni sesuai sekali untuk orang berpuasa dan juga anak 3 tahun."
+  },
+  {
+    "id": "telur-rebus-goreng",
+    "name": "Telur Rebus Goreng Kulit Berkedut (Garing Luar, Lemak Dalam)",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "12 minit",
+    "gear": "1 Periuk Kecil & Kuali / Air Fryer",
+    "bannerIcon": "🥚",
+    "image": "src/assets/images/telur_rebus_goreng_1797469474620.jpg",
+    "bannerGradient": "linear-gradient(135deg, #d97706 0%, #451a03 100%)",
+    "desc": "Telur rebus dikupas, dilap kering dan digoreng atau dibakar Air Fryer hingga kulit luarnya berkedut keemasan garing sementara kuning di dalam kekal berlemak lembut — cicah kicap manis + bawang goreng memang ketagih!",
+    "vibe": "Kulit luar berkedut rangup kenyal, kuning berlemak gebu, padu bila kena kicap & bawang goreng",
+    "cravingCall": "Nak telur yang tekstur luarnya garing kenyal tapi malas makan telur goreng biasa.",
+    "pantryTags": ["telur", "bawang"],
+    "kidFriendly": true,
+    "ingredients": [
+      "3–4 biji telur rebus penuh (masak 10–11 minit & kupas)",
+      "2 sudu besar minyak masak (untuk goreng cetek) atau 1 sudu kecil minyak jika guna Air Fryer",
+      "1/2 biji bawang merah (hiris nipis untuk bawang goreng segera)",
+      "1–2 sudu kecil kicap manis atau kicap cair",
+      "Pilihan: daun bawang & secubit serbuk kunyit / garam nipis"
+    ],
+    "steps": [
+      "Lap telur rebus yang sudah dikupas betul-betul kering dengan tisu dapur (penting supaya minyak tak meletup).",
+      "Panaskan minyak api sederhana dan goreng telur sambil digolekkan 2–3 minit hingga kulit luar berkedut perang keemasan (atau sapu minyak nipis & masuk Air Fryer 190°C selama 6–7 minit).",
+      "Angkat telur, goreng sekejap hirisan bawang merah dalam baki minyak jika suka, kemudian belah dua telur.",
+      "Renjiskan kicap manis/cair di atas telur goreng, tabur bawang goreng & daun bawang — sedia terus dimakan!"
+    ],
+    "chefTip": "Rahsia wajib supaya tak meletup dalam kuali: lap telur rebus sampai betul-betul kering atau cucuk 2–3 lubang halus guna garfu. Kalau nak versi lagi ringan kalori, sapu 1 sudu kecil minyak dan bakar dalam Air Fryer 190°C 6 minit."
+  },
+  {
+    "id": "telur-dadar-gulung-sayur",
+    "name": "Telur Dadar Gulung Sayur (Tamagoyaki / Gyeran Mari)",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "7 minit",
+    "gear": "1 Kuali Non-Stick",
+    "bannerIcon": "🥚",
+    "image": "src/assets/images/telur_dadar_gulung_sayur_1797470465959.jpg",
+    "bannerGradient": "linear-gradient(135deg, #facc15 0%, #ea580c 100%)",
+    "desc": "Telur dikocok bersama lobak merah dadu halus dan daun bawang, dimasak nipis selapis demi selapis lalu digulung kemas dan dipotong bulat macam sushi — tinggi protein untuk puasa dan senang anak 3 tahun pegang.",
+    "vibe": "Berlapis lembut gebu, warna ceria lobak & daun bawang, potong comel sekali ngap",
+    "cravingCall": "Nak makan telur gaya lain yang comel untuk anak 3 tahun dan kenyang protein untuk orang berpuasa.",
+    "pantryTags": ["telur", "sayur", "bawang"],
+    "kidFriendly": true,
+    "ingredients": [
+      "3 biji telur ayam",
+      "2 sudu besar lobak merah (cincang dadu paling halus)",
+      "1 tangkai daun bawang (hiris halus)",
+      "1 sudu besar susu segar atau air (bagi tekstur gebu)",
+      "1/2 sudu kecil minyak untuk oles kuali & secubit garam"
+    ],
+    "steps": [
+      "Kocok telur bersama susu/air, lobak merah cincang, daun bawang dan secubit garam hingga sebati.",
+      "Panaskan kuali non-stick api kecil, sapu minyak nipis dan tuang 1/3 bancuhan telur secara rata.",
+      "Bila separuh set, gulung dari satu hujung ke hujung sebelah, tolak ke tepi kuali, tuang lagi 1/3 bancuhan di ruang kosong dan sambung gulung (ulang hingga habis).",
+      "Angkat, tunggu 1 minit supaya kemas dan potong bulat tebal 1.5 cm."
+    ],
+    "chefTip": "Pastikan lobak merah dicincang betul-betul halus supaya cepat lembut dan mudah digulung kemas tanpa koyak."
+  },
+  {
+    "id": "sup-tomato-telur-bersarang",
+    "name": "Sup Tomato Telur Bersarang (5 Minit Zero Minyak)",
+    "category": "bubur",
+    "categoryLabel": "🥣 Geng Bubur & Sup",
+    "time": "5 minit",
+    "gear": "1 Periuk Kecil",
+    "bannerIcon": "🍅",
+    "image": "src/assets/images/sup_tomato_telur_1797470464706.jpg",
+    "bannerGradient": "linear-gradient(135deg, #ef4444 0%, #b45309 100%)",
+    "desc": "Tomato masak direneh sekejap dalam air jernih hingga manis masam semula jadi, lalu dituang kocokan telur sambil dikacau perlahan supaya menjadi benang sutera lembut — super ringan untuk perut lepas puasa atau anak kecil.",
+    "vibe": "Kuah merah jernih masam manis segar, benang telur sutera halus, menghangatkan badan",
+    "cravingCall": "Perut lapar malam tapi nak sup panas masam manis ringan tanpa goreng dan tanpa nasi.",
+    "pantryTags": ["telur", "sayur", "bawang"],
+    "kidFriendly": true,
+    "ingredients": [
+      "2 biji tomato masak merah (potong dadu)",
+      "2 biji telur ayam (dikocok ringan)",
+      "2 cawan air (atau stok ayam tanpa MSG)",
+      "1 ulas bawang putih ketuk & hirisan daun bawang",
+      "Secubit garam & 1/2 sudu kecil minyak bijan (pilihan)"
+    ],
+    "steps": [
+      "Didihkan air bersama bawang putih ketuk dan tomato dadu selama 3 minit hingga tomato lembut dan keluarkan jus masam manis.",
+      "Perasakan dengan secubit garam (dan 1/2 sudu kecil kicap cair jika suka).",
+      "Kecilkan api, tuang telur kocok secara berpusing perlahan sambil kacau ringan dengan garfu supaya jadi helaian sutera.",
+      "Tutup api, renjiskan minyak bijan dan tabur daun bawang sebelum dihidang panas."
+    ],
+    "chefTip": "Lagi masak ranum tomato yang digunakan, lagi sedap kuah sup tanpa perlu gula atau perasa tambahan — sangat sesuai juga untuk anak 3 tahun hirup kuah."
+  },
+  {
+    "id": "bendi-kacang-tumis-telur",
+    "name": "Bendi & Kacang Panjang Tumis Telur Bawang",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "6 minit",
+    "gear": "1 Kuali Non-Stick",
+    "bannerIcon": "🥬",
+    "image": "src/assets/images/bendi_tumis_telur_1797470467211.jpg",
+    "bannerGradient": "linear-gradient(135deg, #16a34a 0%, #ca8a04 100%)",
+    "desc": "Hirisan bendi dan kacang panjang ditumis ringkas dengan bawang putih, kemudian digaul bersama telur dadar hancur yang gebu — lauk kampung rendah karbo 6 minit yang sedap diratah terus tanpa nasi.",
+    "vibe": "Sayur hijau rangup manis, bawang putih wangi, bersalut telur gebu gurih",
+    "cravingCall": "Nak makan sayur dan telur dalam satu kuali yang cukup mengenyangkan waktu malam tanpa nasi.",
+    "pantryTags": ["sayur", "telur", "bawang"],
+    "kidFriendly": true,
+    "ingredients": [
+      "6–8 batang bendi atau 5 batang kacang panjang (hiris serong nipis)",
+      "2 biji telur ayam",
+      "2 ulas bawang putih (hiris atau cincang)",
+      "1 sudu kecil minyak masak",
+      "Secubit garam atau 1 sudu kecil kicap cair (cili hiris pilihan dewasa sahaja)"
+    ],
+    "steps": [
+      "Panaskan 1 sudu kecil minyak dalam kuali non-stick, tumis bawang putih hingga naik bau wangi.",
+      "Masukkan hirisan bendi dan kacang panjang, kacau atas api sederhana besar selama 2–3 minit hingga sayur empuk rangup.",
+      "Tolak sayur ke tepi, pecahkan 2 biji telur dan kacau hancur separuh masak sebelum gaul sebati bersama sayur selama 1 minit.",
+      "Perasakan dengan secubit garam atau kicap cair (asingkan untuk anak jika mahu tambah cili)."
+    ],
+    "chefTip": "Hiris bendi nipis dan masak api sederhana kuat supaya tidak berlendir; gabungan serat bendi + protein telur buat perut tahan lapar lebih lama."
+  },
+  {
+    "id": "telur-rebus-berlada-ekspres",
+    "name": "Telur Rebus Goreng Berlada / Sambal Ekspres",
+    "category": "lauk",
+    "categoryLabel": "🍛 Geng Lauk & Masak",
+    "time": "12 minit",
+    "gear": "1 Periuk Kecil & Kuali",
+    "bannerIcon": "🌶️",
+    "image": "src/assets/images/telur_rebus_berlada_1797470467048.jpg",
+    "bannerGradient": "linear-gradient(135deg, #dc2626 0%, #7f1d1d 100%)",
+    "desc": "Versi pedas berapi kegemaran ramai — telur rebus yang digoreng hingga kulit luarnya berkedut keemasan, kemudian disalut dengan tumisan cili kisar, bawang merah dan perahan limau nipis yang padu.",
+    "vibe": "Kulit telur garing serap kuah sambal berlada pedas masam manis, membangkitkan selera",
+    "cravingCall": "Lepas puasa atau malam hari tekak teringin lauk telur pedas berlada yang betul-betul kick.",
+    "pantryTags": ["telur", "bawang"],
+    "kidFriendly": false,
+    "ingredients": [
+      "4 biji telur rebus penuh (kupas & lap kering)",
+      "2 sudu besar cili kisar / cili boh (atau tumbuk cili merah + cili padi)",
+      "3 biji bawang merah & 2 ulas bawang putih (tumbuk / hiris)",
+      "2 sudu besar minyak masak",
+      "1/2 sudu kecil gula merah/pasir, secubit garam & perahan jus limau nipis"
+    ],
+    "steps": [
+      "Lap telur rebus betul-betul kering, goreng dalam minyak panas sambil digolekkan hingga kulit luar berkedut keemasan, kemudian angkat.",
+      "Kurangkan minyak dalam kuali hingga tinggal ~1 sudu besar, tumis bawang dan cili kisar atas api kecil hingga pecah minyak.",
+      "Masukkan secubit garam, gula dan sedikit air supaya kuah berlada berkilat.",
+      "Masukkan telur goreng (boleh belah dua), gaul rata dengan sambal berlada dan perah sedikit limau nipis sebelum tutup api."
+    ],
+    "chefTip": "Perahan sedikit limau nipis atau asam jawa di langkah akhir menaikkan rasa berlada supaya tak muak walaupun dimakan begitu saja tanpa nasi."
   }
 ];
 const HEALTH_METRICS = {
@@ -4356,7 +4506,12 @@ const HEALTH_METRICS = {
   "stik-roti-telur-fries": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Roti bersalut telur & susu tanpa gula tambahan, dibakar ringan — tenaga seimbang bersama protein sebelum tidur." },
   "telur-mata-kicap-bawang": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein tulen telur dengan 1 sudu kecil minyak atas kuali non-stick, bawang antioksidan dan tanpa nasi — kenyang lama dan rendah kalori." },
   "telur-perap-kicap-ramen": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Telur rebus zero minyak goreng dengan perapan kicap umami; simpanan protein segera yang sangat baik bila lapar malam atau sahur." },
-  "telur-kukus-kicap-bijan": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "100% dikukus tanpa minyak goreng, tekstur sutera mudah hadam dengan rasa wangi kicap & minyak bijan." }
+  "telur-kukus-kicap-bijan": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "100% dikukus tanpa minyak goreng, tekstur sutera mudah hadam dengan rasa wangi kicap & minyak bijan." },
+  "telur-rebus-goreng": { level: "medium", label: "🟡 Sederhana", desc: "Protein tulen tinggi dari telur; goreng minyak cetek tambah sedikit kalori lemak, tapi tetap rendah karbohidrat. Versi lebih sihat: bakar dalam Air Fryer 190°C dengan sapuan minyak nipis." },
+  "telur-dadar-gulung-sayur": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Protein telur, serat lobak merah dan hanya sapuan minyak nipis atas kuali non-stick — sesuai untuk puasa dan anak 3+ tahun." },
+  "sup-tomato-telur-bersarang": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Zero minyak goreng, tinggi likopena tomato dan protein telur mudah hadam — sangat ringan di perut." },
+  "bendi-kacang-tumis-telur": { level: "bagus", label: "🟢 Bagus & Sihat", desc: "Serat prebiotik bendi & kacang panjang digabung protein telur dengan hanya 1 sudu kecil minyak tumis, tanpa nasi." },
+  "telur-rebus-berlada-ekspres": { level: "medium", label: "🟡 Sederhana", desc: "Protein tinggi dari telur tanpa karbo nasi, cuma ada minyak tumisan cili dan sedikit gula dalam sambal berlada." }
 };
 RECIPES.forEach(recipe => {
   recipe.health = HEALTH_METRICS[recipe.id] || {
